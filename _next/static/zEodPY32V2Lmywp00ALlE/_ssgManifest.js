@@ -1,0 +1,1 @@
+self.__SSG_MANIFEST=new Set(["\u002Fcau-lac-bo\u002F[lang]","\u002Fcau-lac-bo\u002Fcalisthenics\u002F[buoi]","\u002Fkhoa\u002F[slug]","\u002Fmang\u002F[key]","\u002Fposts\u002F[slug]","\u002Ftruong-hoc\u002F[lop]"]);self.__SSG_MANIFEST_CB&&self.__SSG_MANIFEST_CB()

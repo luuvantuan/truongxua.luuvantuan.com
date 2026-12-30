@@ -1,0 +1,66 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/2z2vo1lybdy_3.js"
+3:"/_next/static/chunks/2t-3uhg1pvzdb.js"
+4:"/_next/static/chunks/1j5p9rzlac4y7.js"
+5:"/_next/static/chunks/029j7cf7sz3-b.js"
+6:"/_next/static/chunks/3_zso_rkk3i6o.js"
+7:"/_next/static/chunks/08hp28n918boe.js"
+8:I[79520,["$2","$3","$4","$5","$6","$7"],""]
+9:"/_next/static/chunks/2x0d5qsyswqhf.js"
+a:"/_next/static/chunks/267cghra8gdse.js"
+b:"/_next/static/chunks/0yoyejmq5mblt.js"
+c:"/_next/static/chunks/3p7x8ykkv3_o8.js"
+d:I[22016,["$2","$3","$4","$5","$6","$7","$9","$a","$b","$c"],""]
+e:I[65617,["$2","$3","$4","$5","$6","$7"],"default"]
+f:I[8366,["$2","$3","$4","$5","$6","$7"],"default"]
+10:I[13567,["$2","$3","$4","$5","$6","$7"],"default"]
+11:I[62474,["$2","$3","$4","$5","$6","$7"],"default"]
+12:I[39756,["$2","$3","$4","$5","$6","$7"],"default"]
+13:I[37457,["$2","$3","$4","$5","$6","$7"],"default"]
+14:"/_next/static/chunks/1c9kst75mglia.js"
+15:I[49135,["$2","$3","$4","$5","$6","$7","$14"],"default"]
+16:I[73951,["$2","$3","$4","$5","$6","$7"],"default"]
+17:I[10867,["$2","$3","$4","$5","$6","$7"],"default"]
+18:I[99787,["$2","$3","$4","$5","$6","$7"],"default"]
+19:I[60717,["$2","$3","$4","$5","$6","$7"],"default"]
+1a:I[93517,["$2","$3","$4","$5","$6","$7"],"default"]
+2d:"ViewportBoundary"
+2e:I[97367,["$2","$3","$4","$5","$6","$7"],"$2d"]
+2f:"MetadataBoundary"
+30:I[97367,["$2","$3","$4","$5","$6","$7"],"$2f"]
+31:"$Sreact.suspense"
+:HL["/_next/static/chunks/2qut91fl4j7qn.css","style"]
+:HL["/_next/static/chunks/3e_i34e5rzdow.css","style"]
+1c:X
+1f:X
+1f:C
+22:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","div",null,{"className":"wrap gt-page gt-lesson area-pho-thong","children":[["$","p",null,{"className":"small","children":["$","$Ld",null,{"href":"/khoa/tieng-anh-lop-3/","children":["← ","Tiếng Anh lớp 3"]}]}],"$L23","$L24","$L25","$L26"]}],["$L27","$L28","$L29","$L2a"],"$L2b"]}],"p":"$@2c","v":null,"s":"$1c"}}]]
+20:[["children",{"s":{"n":"slug","t":"d","k":"pt-lop-3-tieng-anh-11","s":[]},"h":65632,"d":{"r":["$","$1","c",{"children":[null,["$","$L12",null,{"parallelRouterKey":"children","template":["$","$L13",null,{}]}]]}],"p":"$@21","v":"$1f","s":"$1c"},"c":"$Q22"}]]
+1d:[["children",{"s":"posts","h":131168,"d":{"r":["$","$1","c",{"children":[null,["$","$L12",null,{"parallelRouterKey":"children","template":["$","$L13",null,{}]}]]}],"p":"$@1e","v":"$1f","s":"$1c"},"c":"$Q20"}]]
+0:{"t":{"t":{"s":"","h":131152,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2qut91fl4j7qn.css","precedence":"next"}],["$","link","1",{"rel":"stylesheet","href":"/_next/static/chunks/3e_i34e5rzdow.css","precedence":"next"}],["$","script","script-0",{"src":"/_next/static/chunks/2z2vo1lybdy_3.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/2t-3uhg1pvzdb.js","async":true}],["$","script","script-2",{"src":"/_next/static/chunks/1j5p9rzlac4y7.js","async":true}],["$","script","script-3",{"src":"/_next/static/chunks/029j7cf7sz3-b.js","async":true}],["$","script","script-4",{"src":"/_next/static/chunks/3_zso_rkk3i6o.js","async":true}],["$","script","script-5",{"src":"/_next/static/chunks/08hp28n918boe.js","async":true}]],["$","html",null,{"lang":"vi","suppressHydrationWarning":true,"children":[["$","head",null,{"children":["$","script",null,{"dangerouslySetInnerHTML":{"__html":"try{var t=localStorage.getItem(\"theme\");if(!t)t=matchMedia(\"(prefers-color-scheme: dark)\").matches?\"dark\":\"light\";document.documentElement.dataset.theme=t}catch(e){}"}}]}],["$","body",null,{"children":[["$","$L8",null,{"id":"google-tag-manager","strategy":"afterInteractive","children":"(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s);j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-PMQ7QDZH');"}],["$","header",null,{"className":"top","children":["$","div",null,{"className":"wrap","children":[["$","$Ld",null,{"href":"/","className":"logo","children":"Học cùng Tuấn"}],["$","$Le",null,{"children":[["$","$Ld",null,{"href":"/truong-hoc/","children":"🏫 Trường học"}],["$","$Ld",null,{"href":"/lo-luyen/","children":"🔥 Lò luyện"}],["$","$Ld",null,{"href":"/cau-lac-bo/","children":"🌏 Câu lạc bộ"}],["$","$Ld",null,{"href":"/lop-gia-toc/","children":"🚀 Lớp gia tốc"}],["$","$Ld",null,{"href":"/on-tap/","children":"🔁 Ôn tập"}],["$","$Ld",null,{"href":"/vuon/","children":"🌳 Vườn"}],["$","$Lf",null,{}]]}],["$","$L10",null,{}],["$","$L11",null,{}]]}]}],["$","main",null,{"children":["$","$L12",null,{"parallelRouterKey":"children","template":["$","$L13",null,{}],"notFound":[["$","div",null,{"className":"wrap gt-page","children":[["$","$L15",null,{}],["$","h1",null,{"children":"Không tìm thấy trang"}],["$","p",null,{"className":"muted","children":["Trang này không có hoặc đã đổi chỗ. ",["$","$Ld",null,{"href":"/","children":"Về trang chủ"}]]}]]}],[]]}]}],["$","footer",null,{"children":["$","div",null,{"className":"wrap gt-foot","children":[["$","span",null,{"children":["© ",2026," ","Học cùng Tuấn"," · ",["$","$Ld",null,{"href":"/mien-tru-trach-nhiem/","children":"Miễn trừ trách nhiệm"}]]}],["$","$L16",null,{"ds":[{"icon":"home","ten":"Trang chủ luuvantuan.com","url":"https://luuvantuan.com"},{"icon":"facebook","ten":"Facebook @luuvantuandotcom","url":"https://www.facebook.com/luuvantuandotcom"},{"icon":"youtube","ten":"YouTube @luuvantuandotcom","url":"https://www.youtube.com/@luuvantuandotcom"},{"icon":"tiktok","ten":"TikTok @luuvantuandotcom","url":"https://www.tiktok.com/@luuvantuandotcom"},{"icon":"instagram","ten":"Instagram @luuvantuandotcom","url":"https://www.instagram.com/luuvantuandotcom"},{"icon":"threads","ten":"Threads @luuvantuandotcom","url":"https://www.threads.com/@luuvantuandotcom"},{"icon":"x","ten":"X @luuvantuan_com","url":"https://x.com/luuvantuan_com"},{"icon":"linkedin","ten":"LinkedIn @luuvantuan","url":"https://www.linkedin.com/in/luuvantuan"},{"icon":"shop","ten":"Shop LVT shop.luuvantuan.com","url":"https://shop.luuvantuan.com"},{"icon":"zalo","ten":"Zalo 0982310892","url":"https://zalo.me/0982310892"}],"nhan":"Theo dõi:"}]]}]}],["$","$L17",null,{}],["$","$L18",null,{}],["$","$L19",null,{}],["$","script",null,{"type":"application/json","id":"cau-cua-anh","dangerouslySetInnerHTML":{"__html":"{\"cau\":[],\"rieng\":false}"}}],["$","$L1a",null,{}]]}]]}]]}],"p":"$@1b","v":null,"s":"$1c"},"c":"$Q1d"},"h":{"r":["$","$1","h",{"children":[null,["$","$L2e",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L30",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$31",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Unit 10. Break time activities · Tiếng Anh lớp 3 | Học cùng Tuấn"}],["$","meta","1",{"name":"description","content":"Global Success 3 – Unit 10: hoạt động giờ ra chơi; \"What do you do at break time? – I play chess.\"."}],"$L32","$L33","$L34","$L35"]}]}],null]}],null]}],"p":"$@36","v":null,"s":"$1c"}},"a":"$@37","u":"$@38","b":"SeWKk7tbV2BYhxuB1fnZb"}
+39:I[590,["$2","$3","$4","$5","$6","$7","$9","$a","$b","$c"],"default"]
+3a:I[97367,["$2","$3","$4","$5","$6","$7"],"OutletBoundary"]
+3c:I[27201,["$2","$3","$4","$5","$6","$7"],"IconMark"]
+23:["$","h1",null,{"children":["Bài"," ",11,": ","Unit 10. Break time activities"]}]
+24:["$","p",null,{"className":"muted","children":"Global Success 3 – Unit 10: hoạt động giờ ra chơi; \"What do you do at break time? – I play chess.\"."}]
+25:["$","$L39",null,{"slug":"pt-lop-3-tieng-anh-11","courseSlug":"tieng-anh-lop-3","title":"Bài 11: Unit 10. Break time activities","courseName":"Tiếng Anh lớp 3","shortTitle":"Unit 10. Break time activities","grade":3,"slugs":["pt-lop-3-tieng-anh","pt-lop-3-tieng-anh-2","pt-lop-3-tieng-anh-3","pt-lop-3-tieng-anh-4","pt-lop-3-tieng-anh-5","pt-lop-3-tieng-anh-6","pt-lop-3-tieng-anh-7","pt-lop-3-tieng-anh-8","pt-lop-3-tieng-anh-9","pt-lop-3-tieng-anh-10","pt-lop-3-tieng-anh-11","pt-lop-3-tieng-anh-12","pt-lop-3-tieng-anh-13","pt-lop-3-tieng-anh-14","pt-lop-3-tieng-anh-15","pt-lop-3-tieng-anh-16","pt-lop-3-tieng-anh-17","pt-lop-3-tieng-anh-18","pt-lop-3-tieng-anh-19","pt-lop-3-tieng-anh-20","pt-lop-3-tieng-anh-21","pt-lop-3-tieng-anh-22"],"courseHref":"/khoa/tieng-anh-lop-3/","isLast":false,"lang":"anh-truong"}]
+26:["$","nav",null,{"className":"gt-prevnext","children":[["$","$Ld",null,{"className":"btn ghost","href":"/posts/pt-lop-3-tieng-anh-10/","children":["← ","Bài"," ",10]}],["$","$Ld",null,{"className":"btn","href":"/posts/pt-lop-3-tieng-anh-12/","children":["Bài"," ",12," →"]}]]}]
+27:["$","script","script-0",{"src":"/_next/static/chunks/2x0d5qsyswqhf.js","async":true}]
+28:["$","script","script-1",{"src":"/_next/static/chunks/267cghra8gdse.js","async":true}]
+29:["$","script","script-2",{"src":"/_next/static/chunks/0yoyejmq5mblt.js","async":true}]
+2a:["$","script","script-3",{"src":"/_next/static/chunks/3p7x8ykkv3_o8.js","async":true}]
+2b:["$","$L3a",null,{"children":["$","$31",null,{"name":"Next.MetadataOutlet","children":"$@3b"}]}]
+32:["$","meta","2",{"name":"application-name","content":"Học cùng Tuấn"}]
+33:["$","link","3",{"rel":"icon","href":"/icons/icon-192.png"}]
+34:["$","link","4",{"rel":"apple-touch-icon","href":"/icons/apple-180.png"}]
+35:["$","$L3c","5",{}]
+1c:300
+3b:null
+38:true
+1c:C
+37:0
+21:"$undefined"
+1e:"$undefined"
+1b:"$undefined"
+36:"$undefined"
+2c:"$undefined"

@@ -1,0 +1,7 @@
+Từ điển Tây Ban Nha trên luuvantuan.com/tu-dien-tbn
+
+Nội dung lấy từ Wiktionary tiếng Anh (https://en.wiktionary.org), qua bản trích xuất của kaikki.org (wiktextract, Tatu Ylonen).
+Giấy phép: Creative Commons Attribution-ShareAlike 4.0 (CC BY-SA 4.0) — https://creativecommons.org/licenses/by-sa/4.0/
+Đã rút gọn: chỉ giữ từ thông dụng, tối đa vài nghĩa mỗi từ; thêm nghĩa tiếng Việt gợi ý tự động từ từ điển Anh – Việt OVDP (GPL v2).
+Bản rút gọn này (public/tu-dien/es/*.json) được phát hành theo cùng giấy phép CC BY-SA 4.0.
+Danh sách tần suất dùng để chọn từ: FrequencyWords (Hermit Dave, OpenSubtitles 2018), CC BY-SA 4.0.

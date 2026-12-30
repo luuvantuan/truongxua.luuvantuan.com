@@ -1,0 +1,5 @@
+Dữ liệu Việt – Anh (public/tu-dien/vi-en) có phần lấy từ Wiktionary tiếng Anh, mục tiếng Việt,
+qua bản trích của kaikki.org (https://kaikki.org/dictionary/Vietnamese/).
+Giấy phép: Creative Commons Attribution-ShareAlike 4.0 (CC BY-SA 4.0) và GFDL.
+https://creativecommons.org/licenses/by-sa/4.0/
+Đã lọc, rút gọn và gộp với từ điển Việt – Anh OVDP (GPL v2).

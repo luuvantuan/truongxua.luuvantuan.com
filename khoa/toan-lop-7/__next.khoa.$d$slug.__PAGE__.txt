@@ -1,0 +1,74 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/2z2vo1lybdy_3.js"
+3:"/_next/static/chunks/2t-3uhg1pvzdb.js"
+4:"/_next/static/chunks/1j5p9rzlac4y7.js"
+5:"/_next/static/chunks/029j7cf7sz3-b.js"
+6:"/_next/static/chunks/3_zso_rkk3i6o.js"
+7:"/_next/static/chunks/08hp28n918boe.js"
+8:I[79520,["$2","$3","$4","$5","$6","$7"],""]
+9:"/_next/static/chunks/23vbwzye7nhrp.js"
+a:"/_next/static/chunks/305e0p3zvuuqk.js"
+b:I[22016,["$2","$3","$4","$5","$6","$7","$9","$a"],""]
+c:I[65617,["$2","$3","$4","$5","$6","$7"],"default"]
+d:I[8366,["$2","$3","$4","$5","$6","$7"],"default"]
+e:I[13567,["$2","$3","$4","$5","$6","$7"],"default"]
+f:I[62474,["$2","$3","$4","$5","$6","$7"],"default"]
+10:I[39756,["$2","$3","$4","$5","$6","$7"],"default"]
+11:I[37457,["$2","$3","$4","$5","$6","$7"],"default"]
+12:"/_next/static/chunks/1c9kst75mglia.js"
+13:I[49135,["$2","$3","$4","$5","$6","$7","$12"],"default"]
+14:I[73951,["$2","$3","$4","$5","$6","$7"],"default"]
+15:I[10867,["$2","$3","$4","$5","$6","$7"],"default"]
+16:I[99787,["$2","$3","$4","$5","$6","$7"],"default"]
+17:I[60717,["$2","$3","$4","$5","$6","$7"],"default"]
+18:I[93517,["$2","$3","$4","$5","$6","$7"],"default"]
+2c:"ViewportBoundary"
+2d:I[97367,["$2","$3","$4","$5","$6","$7"],"$2c"]
+2e:"MetadataBoundary"
+2f:I[97367,["$2","$3","$4","$5","$6","$7"],"$2e"]
+30:"$Sreact.suspense"
+:HL["/_next/static/chunks/2qut91fl4j7qn.css","style"]
+:HL["/_next/static/chunks/3e_i34e5rzdow.css","style"]
+1a:X
+1d:X
+1d:C
+20:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","div",null,{"className":"wrap gt-page area-pho-thong","children":[["$","p",null,{"className":"small","children":["$","$Lb",null,{"href":"/truong-hoc/lop-7/","children":["← ","Phòng học lớp 7"]}]}],["$","section",null,{"className":"gt-hero","children":[false,"$L21","$L22","$L23","$L24","$L25"]}],"$L26",false,"$L27"]}],["$L28","$L29"],"$L2a"]}],"p":"$@2b","v":null,"s":"$1a"}}]]
+1e:[["children",{"s":{"n":"slug","t":"d","k":"toan-lop-7","s":[]},"h":65632,"d":{"r":["$","$1","c",{"children":[null,["$","$L10",null,{"parallelRouterKey":"children","template":["$","$L11",null,{}]}]]}],"p":"$@1f","v":"$1d","s":"$1a"},"c":"$Q20"}]]
+1b:[["children",{"s":"khoa","h":131168,"d":{"r":["$","$1","c",{"children":[null,["$","$L10",null,{"parallelRouterKey":"children","template":["$","$L11",null,{}]}]]}],"p":"$@1c","v":"$1d","s":"$1a"},"c":"$Q1e"}]]
+0:{"t":{"t":{"s":"","h":131152,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2qut91fl4j7qn.css","precedence":"next"}],["$","link","1",{"rel":"stylesheet","href":"/_next/static/chunks/3e_i34e5rzdow.css","precedence":"next"}],["$","script","script-0",{"src":"/_next/static/chunks/2z2vo1lybdy_3.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/2t-3uhg1pvzdb.js","async":true}],["$","script","script-2",{"src":"/_next/static/chunks/1j5p9rzlac4y7.js","async":true}],["$","script","script-3",{"src":"/_next/static/chunks/029j7cf7sz3-b.js","async":true}],["$","script","script-4",{"src":"/_next/static/chunks/3_zso_rkk3i6o.js","async":true}],["$","script","script-5",{"src":"/_next/static/chunks/08hp28n918boe.js","async":true}]],["$","html",null,{"lang":"vi","suppressHydrationWarning":true,"children":[["$","head",null,{"children":["$","script",null,{"dangerouslySetInnerHTML":{"__html":"try{var t=localStorage.getItem(\"theme\");if(!t)t=matchMedia(\"(prefers-color-scheme: dark)\").matches?\"dark\":\"light\";document.documentElement.dataset.theme=t}catch(e){}"}}]}],["$","body",null,{"children":[["$","$L8",null,{"id":"google-tag-manager","strategy":"afterInteractive","children":"(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s);j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-PMQ7QDZH');"}],["$","header",null,{"className":"top","children":["$","div",null,{"className":"wrap","children":[["$","$Lb",null,{"href":"/","className":"logo","children":"Học cùng Tuấn"}],["$","$Lc",null,{"children":[["$","$Lb",null,{"href":"/truong-hoc/","children":"🏫 Trường học"}],["$","$Lb",null,{"href":"/lo-luyen/","children":"🔥 Lò luyện"}],["$","$Lb",null,{"href":"/cau-lac-bo/","children":"🌏 Câu lạc bộ"}],["$","$Lb",null,{"href":"/lop-gia-toc/","children":"🚀 Lớp gia tốc"}],["$","$Lb",null,{"href":"/on-tap/","children":"🔁 Ôn tập"}],["$","$Lb",null,{"href":"/vuon/","children":"🌳 Vườn"}],["$","$Ld",null,{}]]}],["$","$Le",null,{}],["$","$Lf",null,{}]]}]}],["$","main",null,{"children":["$","$L10",null,{"parallelRouterKey":"children","template":["$","$L11",null,{}],"notFound":[["$","div",null,{"className":"wrap gt-page","children":[["$","$L13",null,{}],["$","h1",null,{"children":"Không tìm thấy trang"}],["$","p",null,{"className":"muted","children":["Trang này không có hoặc đã đổi chỗ. ",["$","$Lb",null,{"href":"/","children":"Về trang chủ"}]]}]]}],[]]}]}],["$","footer",null,{"children":["$","div",null,{"className":"wrap gt-foot","children":[["$","span",null,{"children":["© ",2026," ","Học cùng Tuấn"," · ",["$","$Lb",null,{"href":"/mien-tru-trach-nhiem/","children":"Miễn trừ trách nhiệm"}]]}],["$","$L14",null,{"ds":[{"icon":"home","ten":"Trang chủ luuvantuan.com","url":"https://luuvantuan.com"},{"icon":"facebook","ten":"Facebook @luuvantuandotcom","url":"https://www.facebook.com/luuvantuandotcom"},{"icon":"youtube","ten":"YouTube @luuvantuandotcom","url":"https://www.youtube.com/@luuvantuandotcom"},{"icon":"tiktok","ten":"TikTok @luuvantuandotcom","url":"https://www.tiktok.com/@luuvantuandotcom"},{"icon":"instagram","ten":"Instagram @luuvantuandotcom","url":"https://www.instagram.com/luuvantuandotcom"},{"icon":"threads","ten":"Threads @luuvantuandotcom","url":"https://www.threads.com/@luuvantuandotcom"},{"icon":"x","ten":"X @luuvantuan_com","url":"https://x.com/luuvantuan_com"},{"icon":"linkedin","ten":"LinkedIn @luuvantuan","url":"https://www.linkedin.com/in/luuvantuan"},{"icon":"shop","ten":"Shop LVT shop.luuvantuan.com","url":"https://shop.luuvantuan.com"},{"icon":"zalo","ten":"Zalo 0982310892","url":"https://zalo.me/0982310892"}],"nhan":"Theo dõi:"}]]}]}],["$","$L15",null,{}],["$","$L16",null,{}],["$","$L17",null,{}],["$","script",null,{"type":"application/json","id":"cau-cua-anh","dangerouslySetInnerHTML":{"__html":"{\"cau\":[],\"rieng\":false}"}}],["$","$L18",null,{}]]}]]}]]}],"p":"$@19","v":null,"s":"$1a"},"c":"$Q1b"},"h":{"r":["$","$1","h",{"children":[null,["$","$L2d",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L2f",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$30",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Toán lớp 7 | Học cùng Tuấn"}],["$","meta","1",{"name":"description","content":"Tóm tắt kiến thức trọng tâm môn Toán lớp 7 theo chương trình giáo dục phổ thông 2018."}],["$","meta","2",{"name":"application-name","content":"Học cùng Tuấn"}],"$L31","$L32","$L33"]}]}],null]}],null]}],"p":"$@34","v":null,"s":"$1a"}},"a":"$@35","u":"$@36","b":"SeWKk7tbV2BYhxuB1fnZb"}
+37:I[64150,["$2","$3","$4","$5","$6","$7","$9","$a"],"default"]
+38:I[17875,["$2","$3","$4","$5","$6","$7","$9","$a"],"CourseToolLinks"]
+39:I[79544,["$2","$3","$4","$5","$6","$7","$9","$a"],"CourseAdmin"]
+3a:I[79544,["$2","$3","$4","$5","$6","$7","$9","$a"],"Sortable"]
+41:I[97367,["$2","$3","$4","$5","$6","$7"],"OutletBoundary"]
+43:I[27201,["$2","$3","$4","$5","$6","$7"],"IconMark"]
+21:["$","h1",null,{"children":"Toán lớp 7"}]
+22:["$","p",null,{"className":"muted","children":"Tóm tắt kiến thức trọng tâm môn Toán lớp 7 theo chương trình giáo dục phổ thông 2018."}]
+23:["$","$Lb",null,{"className":"btn","href":"/posts/pt-lop-7-toan/","children":"Bắt đầu học"}]
+24:["$","$L37",null,{"slugs":["pt-lop-7-toan","pt-lop-7-toan-2","pt-lop-7-toan-3","pt-lop-7-toan-4","pt-lop-7-toan-5","pt-lop-7-toan-6","pt-lop-7-toan-7","pt-lop-7-toan-8","pt-lop-7-toan-9","pt-lop-7-toan-10","pt-lop-7-toan-11","pt-lop-7-toan-12","pt-lop-7-toan-13","pt-lop-7-toan-14","pt-lop-7-toan-15","pt-lop-7-toan-16","pt-lop-7-toan-17","pt-lop-7-toan-18"]}]
+25:["$","$L38",null,{"slug":"toan-lop-7","school":true,"grade":7}]
+26:["$","$L39",null,{"slug":"toan-lop-7","name":"Toán lớp 7","subtitle":"Tóm tắt kiến thức trọng tâm môn Toán lớp 7 theo chương trình giáo dục phổ thông 2018.","image":"","hidden":false}]
+27:["$","section",null,{"className":"gt-section","children":[["$","h2",null,{"children":"Các bài học (18)"}],["$","$L3a",null,{"listKey":"khoa:toan-lop-7","ids":["pt-lop-7-toan","pt-lop-7-toan-2","pt-lop-7-toan-3","pt-lop-7-toan-4","pt-lop-7-toan-5","pt-lop-7-toan-6","pt-lop-7-toan-7","pt-lop-7-toan-8","pt-lop-7-toan-9","pt-lop-7-toan-10","pt-lop-7-toan-11","pt-lop-7-toan-12","pt-lop-7-toan-13","pt-lop-7-toan-14","pt-lop-7-toan-15","pt-lop-7-toan-16","pt-lop-7-toan-17","pt-lop-7-toan-18"],"as":"ol","className":"gt-lessons","numberBase":1,"children":[["$","li","pt-lop-7-toan",{"children":["$","$Lb",null,{"href":"/posts/pt-lop-7-toan/","children":[["$","span",null,{"className":"gt-step","children":["Bài"," ",1]}],["$","span",null,{"children":"Tổng quan Toán lớp 7"}]]}]}],["$","li","pt-lop-7-toan-2",{"children":["$","$Lb",null,{"href":"/posts/pt-lop-7-toan-2/","children":[["$","span",null,{"className":"gt-step","children":["Bài"," ",2]}],["$","span",null,{"children":"Số hữu tỉ và trục số (Chương I, Bài 1)"}]]}]}],["$","li","pt-lop-7-toan-3",{"children":["$","$Lb",null,{"href":"/posts/pt-lop-7-toan-3/","children":[["$","span",null,{"className":"gt-step","children":["Bài"," ",3]}],["$","span",null,{"children":"Cộng, trừ, nhân, chia số hữu tỉ; quy tắc chuyển vế (Bài 2, 4)"}]]}]}],["$","li","pt-lop-7-toan-4",{"children":["$","$Lb",null,{"href":"/posts/pt-lop-7-toan-4/","children":[["$","span",null,{"className":"gt-step","children":["Bài"," ",4]}],["$","span",null,{"children":"Lũy thừa của số hữu tỉ (Bài 3)"}]]}]}],["$","li","pt-lop-7-toan-5",{"children":["$","$Lb",null,{"href":"/posts/pt-lop-7-toan-5/","children":[["$","span",null,{"className":"gt-step","children":["Bài"," ",5]}],["$","span",null,{"children":"Số thập phân vô hạn tuần hoàn; căn bậc hai, số vô tỉ, số thực (Bài 5; Chương II, Bài 6–7)"}]]}]}],["$","li","pt-lop-7-toan-6",{"children":["$","$Lb",null,{"href":"/posts/pt-lop-7-toan-6/","children":[["$","span",null,{"className":"gt-step","children":["Bài"," ",6]}],["$","span",null,{"children":"Góc ở vị trí đặc biệt; tia phân giác (Chương III, Bài 8)"}]]}]}],["$","li","pt-lop-7-toan-7",{"children":["$","$Lb",null,{"href":"/posts/pt-lop-7-toan-7/","children":[["$","span",null,{"className":"gt-step","children":["Bài"," ",7]}],["$","span",null,{"children":"Hai đường thẳng song song; tiên đề Euclid; định lí (Bài 9–11)"}]]}]}],["$","li","pt-lop-7-toan-8",{"children":["$","$Lb",null,{"href":"/posts/pt-lop-7-toan-8/","children":[["$","span",null,{"className":"gt-step","children":["Bài"," ",8]}],["$","span",null,{"children":"Tổng ba góc trong tam giác; các trường hợp bằng nhau của tam giác (Chương IV, Bài 12–15)"}]]}]}],["$","li","pt-lop-7-toan-9",{"children":["$","$Lb",null,{"href":"/posts/pt-lop-7-toan-9/","children":[["$","span",null,{"className":"gt-step","children":["Bài"," ",9]}],["$","span",null,{"children":"Tam giác cân, đường trung trực (Bài 16); quan hệ cạnh – góc, đường vuông góc – đường xiên, bất đẳng thức tam giác (Chương IX, Bài 31–33)"}]]}]}],["$","li","pt-lop-7-toan-10",{"children":["$","$Lb",null,{"href":"/posts/pt-lop-7-toan-10/","children":[["$","span",null,{"className":"gt-step","children":["Bài"," ",10]}],["$","span",null,{"children":"Thu thập, phân loại dữ liệu; biểu đồ hình quạt tròn, biểu đồ đoạn thẳng (Chương V, Bài 17–19)"}]]}]}],["$","li","pt-lop-7-toan-11",{"children":["$","$Lb",null,{"href":"/posts/pt-lop-7-toan-11/","children":[["$","span",null,{"className":"gt-step","children":["Bài"," ",11]}],["$","span",null,{"children":"Tỉ lệ thức và dãy tỉ số bằng nhau (Chương VI, Bài 20–21)"}]]}]}],["$","li","pt-lop-7-toan-12",{"children":["$","$Lb",null,{"href":"/posts/pt-lop-7-toan-12/","children":[["$","span",null,{"className":"gt-step","children":["Bài"," ",12]}],["$","span",null,{"children":"Đại lượng tỉ lệ thuận và tỉ lệ nghịch (Bài 22–23)"}]]}]}],["$","li","pt-lop-7-toan-13",{"children":["$","$Lb",null,{"href":"/posts/pt-lop-7-toan-13/","children":[["$","span",null,{"className":"gt-step","children":["Bài"," ",13]}],["$","span",null,{"children":"Biểu thức đại số, đa thức một biến; cộng, trừ đa thức (Chương VII, Bài 24–26)"}]]}]}],["$","li","pt-lop-7-toan-14",{"children":["$","$Lb",null,{"href":"/posts/pt-lop-7-toan-14/","children":[["$","span",null,{"className":"gt-step","children":["Bài"," ",14]}],["$","span",null,{"children":"Nhân, chia đa thức một biến; nghiệm của đa thức (Bài 25, 27–28)"}]]}]}],["$","li","pt-lop-7-toan-15",{"children":["$","$Lb",null,{"href":"/posts/pt-lop-7-toan-15/","children":["$L3b","$L3c"]}]}],"$L3d","$L3e","$L3f"]}],"$L40"]}]
+28:["$","script","script-0",{"src":"/_next/static/chunks/23vbwzye7nhrp.js","async":true}]
+29:["$","script","script-1",{"src":"/_next/static/chunks/305e0p3zvuuqk.js","async":true}]
+2a:["$","$L41",null,{"children":["$","$30",null,{"name":"Next.MetadataOutlet","children":"$@42"}]}]
+31:["$","link","3",{"rel":"icon","href":"/icons/icon-192.png"}]
+32:["$","link","4",{"rel":"apple-touch-icon","href":"/icons/apple-180.png"}]
+33:["$","$L43","5",{}]
+44:I[79544,["$2","$3","$4","$5","$6","$7","$9","$a"],"AddLesson"]
+1a:300
+3b:["$","span",null,{"className":"gt-step","children":["Bài"," ",15]}]
+3c:["$","span",null,{"children":"Làm quen với biến cố và xác suất của biến cố (Chương VIII, Bài 29–30)"}]
+3d:["$","li","pt-lop-7-toan-16",{"children":["$","$Lb",null,{"href":"/posts/pt-lop-7-toan-16/","children":[["$","span",null,{"className":"gt-step","children":["Bài"," ",16]}],["$","span",null,{"children":"Sự đồng quy của các đường trong tam giác (Chương IX, Bài 34–35)"}]]}]}]
+3e:["$","li","pt-lop-7-toan-17",{"children":["$","$Lb",null,{"href":"/posts/pt-lop-7-toan-17/","children":[["$","span",null,{"className":"gt-step","children":["Bài"," ",17]}],["$","span",null,{"children":"Hình hộp chữ nhật, hình lập phương, lăng trụ đứng (Chương X, Bài 36–37)"}]]}]}]
+3f:["$","li","pt-lop-7-toan-18",{"children":["$","$Lb",null,{"href":"/posts/pt-lop-7-toan-18/","children":[["$","span",null,{"className":"gt-step","children":["Bài"," ",18]}],["$","span",null,{"children":"Ôn tập cuối năm — đề tự kiểm tra"}]]}]}]
+40:["$","$L44",null,{"courseNo":1701,"courseName":"Toán lớp 7","courseSlug":"toan-lop-7","nextNo":19}]
+42:null
+36:true
+1a:C
+35:0
+1f:"$undefined"
+1c:"$undefined"
+19:"$undefined"
+34:"$undefined"
+2b:"$undefined"

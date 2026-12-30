@@ -1,0 +1,66 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/2z2vo1lybdy_3.js"
+3:"/_next/static/chunks/2t-3uhg1pvzdb.js"
+4:"/_next/static/chunks/1j5p9rzlac4y7.js"
+5:"/_next/static/chunks/029j7cf7sz3-b.js"
+6:"/_next/static/chunks/3_zso_rkk3i6o.js"
+7:"/_next/static/chunks/08hp28n918boe.js"
+8:I[79520,["$2","$3","$4","$5","$6","$7"],""]
+9:"/_next/static/chunks/23vbwzye7nhrp.js"
+a:"/_next/static/chunks/305e0p3zvuuqk.js"
+b:I[22016,["$2","$3","$4","$5","$6","$7","$9","$a"],""]
+c:I[65617,["$2","$3","$4","$5","$6","$7"],"default"]
+d:I[8366,["$2","$3","$4","$5","$6","$7"],"default"]
+e:I[13567,["$2","$3","$4","$5","$6","$7"],"default"]
+f:I[62474,["$2","$3","$4","$5","$6","$7"],"default"]
+10:I[39756,["$2","$3","$4","$5","$6","$7"],"default"]
+11:I[37457,["$2","$3","$4","$5","$6","$7"],"default"]
+12:"/_next/static/chunks/1c9kst75mglia.js"
+13:I[49135,["$2","$3","$4","$5","$6","$7","$12"],"default"]
+14:I[73951,["$2","$3","$4","$5","$6","$7"],"default"]
+15:I[10867,["$2","$3","$4","$5","$6","$7"],"default"]
+16:I[99787,["$2","$3","$4","$5","$6","$7"],"default"]
+17:I[60717,["$2","$3","$4","$5","$6","$7"],"default"]
+18:I[93517,["$2","$3","$4","$5","$6","$7"],"default"]
+29:"ViewportBoundary"
+2a:I[97367,["$2","$3","$4","$5","$6","$7"],"$29"]
+2b:"MetadataBoundary"
+2c:I[97367,["$2","$3","$4","$5","$6","$7"],"$2b"]
+2d:"$Sreact.suspense"
+:HL["/_next/static/chunks/2qut91fl4j7qn.css","style"]
+:HL["/_next/static/chunks/3e_i34e5rzdow.css","style"]
+1a:X
+1d:X
+1d:C
+20:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","div",null,{"className":"wrap gt-page area-tu-duy-ky-nang-song","children":[["$","p",null,{"className":"small","children":["$","$Lb",null,{"href":"/lop-gia-toc/","children":["← ","Lớp học gia tốc"]}]}],"$L21","$L22","$L23","$L24"]}],["$L25","$L26"],"$L27"]}],"p":"$@28","v":null,"s":"$1a"}}]]
+1e:[["children",{"s":{"n":"slug","t":"d","k":"hoc-cach-hoc-ky-nang-tu-hoc-hieu-qua","s":[]},"h":65632,"d":{"r":["$","$1","c",{"children":[null,["$","$L10",null,{"parallelRouterKey":"children","template":["$","$L11",null,{}]}]]}],"p":"$@1f","v":"$1d","s":"$1a"},"c":"$Q20"}]]
+1b:[["children",{"s":"khoa","h":131168,"d":{"r":["$","$1","c",{"children":[null,["$","$L10",null,{"parallelRouterKey":"children","template":["$","$L11",null,{}]}]]}],"p":"$@1c","v":"$1d","s":"$1a"},"c":"$Q1e"}]]
+0:{"t":{"t":{"s":"","h":131152,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2qut91fl4j7qn.css","precedence":"next"}],["$","link","1",{"rel":"stylesheet","href":"/_next/static/chunks/3e_i34e5rzdow.css","precedence":"next"}],["$","script","script-0",{"src":"/_next/static/chunks/2z2vo1lybdy_3.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/2t-3uhg1pvzdb.js","async":true}],["$","script","script-2",{"src":"/_next/static/chunks/1j5p9rzlac4y7.js","async":true}],["$","script","script-3",{"src":"/_next/static/chunks/029j7cf7sz3-b.js","async":true}],["$","script","script-4",{"src":"/_next/static/chunks/3_zso_rkk3i6o.js","async":true}],["$","script","script-5",{"src":"/_next/static/chunks/08hp28n918boe.js","async":true}]],["$","html",null,{"lang":"vi","suppressHydrationWarning":true,"children":[["$","head",null,{"children":["$","script",null,{"dangerouslySetInnerHTML":{"__html":"try{var t=localStorage.getItem(\"theme\");if(!t)t=matchMedia(\"(prefers-color-scheme: dark)\").matches?\"dark\":\"light\";document.documentElement.dataset.theme=t}catch(e){}"}}]}],["$","body",null,{"children":[["$","$L8",null,{"id":"google-tag-manager","strategy":"afterInteractive","children":"(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s);j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-PMQ7QDZH');"}],["$","header",null,{"className":"top","children":["$","div",null,{"className":"wrap","children":[["$","$Lb",null,{"href":"/","className":"logo","children":"Học cùng Tuấn"}],["$","$Lc",null,{"children":[["$","$Lb",null,{"href":"/truong-hoc/","children":"🏫 Trường học"}],["$","$Lb",null,{"href":"/lo-luyen/","children":"🔥 Lò luyện"}],["$","$Lb",null,{"href":"/cau-lac-bo/","children":"🌏 Câu lạc bộ"}],["$","$Lb",null,{"href":"/lop-gia-toc/","children":"🚀 Lớp gia tốc"}],["$","$Lb",null,{"href":"/on-tap/","children":"🔁 Ôn tập"}],["$","$Lb",null,{"href":"/vuon/","children":"🌳 Vườn"}],["$","$Ld",null,{}]]}],["$","$Le",null,{}],["$","$Lf",null,{}]]}]}],["$","main",null,{"children":["$","$L10",null,{"parallelRouterKey":"children","template":["$","$L11",null,{}],"notFound":[["$","div",null,{"className":"wrap gt-page","children":[["$","$L13",null,{}],["$","h1",null,{"children":"Không tìm thấy trang"}],["$","p",null,{"className":"muted","children":["Trang này không có hoặc đã đổi chỗ. ",["$","$Lb",null,{"href":"/","children":"Về trang chủ"}]]}]]}],[]]}]}],["$","footer",null,{"children":["$","div",null,{"className":"wrap gt-foot","children":[["$","span",null,{"children":["© ",2026," ","Học cùng Tuấn"," · ",["$","$Lb",null,{"href":"/mien-tru-trach-nhiem/","children":"Miễn trừ trách nhiệm"}]]}],["$","$L14",null,{"ds":[{"icon":"home","ten":"Trang chủ luuvantuan.com","url":"https://luuvantuan.com"},{"icon":"facebook","ten":"Facebook @luuvantuandotcom","url":"https://www.facebook.com/luuvantuandotcom"},{"icon":"youtube","ten":"YouTube @luuvantuandotcom","url":"https://www.youtube.com/@luuvantuandotcom"},{"icon":"tiktok","ten":"TikTok @luuvantuandotcom","url":"https://www.tiktok.com/@luuvantuandotcom"},{"icon":"instagram","ten":"Instagram @luuvantuandotcom","url":"https://www.instagram.com/luuvantuandotcom"},{"icon":"threads","ten":"Threads @luuvantuandotcom","url":"https://www.threads.com/@luuvantuandotcom"},{"icon":"x","ten":"X @luuvantuan_com","url":"https://x.com/luuvantuan_com"},{"icon":"linkedin","ten":"LinkedIn @luuvantuan","url":"https://www.linkedin.com/in/luuvantuan"},{"icon":"shop","ten":"Shop LVT shop.luuvantuan.com","url":"https://shop.luuvantuan.com"},{"icon":"zalo","ten":"Zalo 0982310892","url":"https://zalo.me/0982310892"}],"nhan":"Theo dõi:"}]]}]}],["$","$L15",null,{}],["$","$L16",null,{}],["$","$L17",null,{}],["$","script",null,{"type":"application/json","id":"cau-cua-anh","dangerouslySetInnerHTML":{"__html":"{\"cau\":[],\"rieng\":false}"}}],["$","$L18",null,{}]]}]]}]]}],"p":"$@19","v":null,"s":"$1a"},"c":"$Q1b"},"h":{"r":["$","$1","h",{"children":[null,["$","$L2a",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L2c",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$2d",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Học cách học — kỹ năng tự học hiệu quả | Học cùng Tuấn"}],["$","meta","1",{"name":"description","content":"Học ít mà nhớ lâu: đường cong quên lãng, tự kiểm tra và ôn ngắt quãng, kỹ thuật Feynman, ghi chép Cornell và sơ đồ tư duy, Pomodoro, ma trận ưu tiên và cách vượt trì hoãn."}],"$L2e","$L2f","$L30","$L31"]}]}],null]}],null]}],"p":"$@32","v":null,"s":"$1a"}},"a":"$@33","u":"$@34","b":"SeWKk7tbV2BYhxuB1fnZb"}
+35:I[64150,["$2","$3","$4","$5","$6","$7","$9","$a"],"default"]
+36:I[17875,["$2","$3","$4","$5","$6","$7","$9","$a"],"CourseToolLinks"]
+37:I[79544,["$2","$3","$4","$5","$6","$7","$9","$a"],"CourseAdmin"]
+38:I[79544,["$2","$3","$4","$5","$6","$7","$9","$a"],"Sortable"]
+39:I[79544,["$2","$3","$4","$5","$6","$7","$9","$a"],"AddLesson"]
+3a:I[97367,["$2","$3","$4","$5","$6","$7"],"OutletBoundary"]
+3c:I[27201,["$2","$3","$4","$5","$6","$7"],"IconMark"]
+21:["$","section",null,{"className":"gt-hero gt-accel-hero","children":[["$","span",null,{"className":"gt-tag","children":["Lớp học gia tốc · ",6," chặng"]}],["$","h1",null,{"children":"Học cách học — kỹ năng tự học hiệu quả"}],["$","p",null,{"className":"","children":"Học ít mà nhớ lâu: đường cong quên lãng, tự kiểm tra và ôn ngắt quãng, kỹ thuật Feynman, ghi chép Cornell và sơ đồ tư duy, Pomodoro, ma trận ưu tiên và cách vượt trì hoãn."}],["$","$Lb",null,{"className":"btn","href":"/posts/td-k30-1-nao-nho-the-nao/","children":"Bắt đầu chặng 1"}],["$","$L35",null,{"slugs":["td-k30-1-nao-nho-the-nao","td-k30-2-tu-kiem-tra-va-on-ngat-quang","td-k30-3-ky-thuat-feynman","td-k30-4-ghi-chep-cornell-va-so-do-tu-duy","td-k30-5-quan-ly-thoi-gian","td-k30-6-vuot-tri-hoan"]}],["$","$L36",null,{"slug":"hoc-cach-hoc-ky-nang-tu-hoc-hieu-qua","school":false}]]}]
+22:["$","$L37",null,{"slug":"hoc-cach-hoc-ky-nang-tu-hoc-hieu-qua","name":"Học cách học — kỹ năng tự học hiệu quả","subtitle":"Học ít mà nhớ lâu: đường cong quên lãng, tự kiểm tra và ôn ngắt quãng, kỹ thuật Feynman, ghi chép Cornell và sơ đồ tư duy, Pomodoro, ma trận ưu tiên và cách vượt trì hoãn.","image":"","hidden":false}]
+23:["$","section",null,{"className":"gt-section","children":[["$","h2",null,{"children":"Những điều em học được"}],["$","ul",null,{"className":"gt-learn","children":[["$","li","0",{"children":"Bộ não nhớ và quên thế nào"}],["$","li","1",{"children":"Tự kiểm tra và lịch ôn 1–3–7–14–30 ngày"}],["$","li","2",{"children":"Kỹ thuật Feynman: hiểu thật bằng cách giảng lại"}],["$","li","3",{"children":"Ghi chép Cornell và sơ đồ tư duy"}],["$","li","4",{"children":"Pomodoro, ma trận Eisenhower, kế hoạch tuần"}],["$","li","5",{"children":"Vượt trì hoãn và giữ tập trung"}]]}]]}]
+24:["$","section",null,{"className":"gt-section","children":[["$","h2",null,{"children":"Hành trình 6 chặng"}],["$","$L38",null,{"listKey":"khoa:hoc-cach-hoc-ky-nang-tu-hoc-hieu-qua","ids":["td-k30-1-nao-nho-the-nao","td-k30-2-tu-kiem-tra-va-on-ngat-quang","td-k30-3-ky-thuat-feynman","td-k30-4-ghi-chep-cornell-va-so-do-tu-duy","td-k30-5-quan-ly-thoi-gian","td-k30-6-vuot-tri-hoan"],"as":"ol","className":"gt-journey","numberBase":1,"children":[["$","li","td-k30-1-nao-nho-the-nao",{"children":["$","$Lb",null,{"href":"/posts/td-k30-1-nao-nho-the-nao/","children":[["$","span",null,{"className":"gt-step","children":["Chặng"," ",1]}],["$","span",null,{"children":"Bộ não nhớ và quên thế nào"}]]}]}],["$","li","td-k30-2-tu-kiem-tra-va-on-ngat-quang",{"children":["$","$Lb",null,{"href":"/posts/td-k30-2-tu-kiem-tra-va-on-ngat-quang/","children":[["$","span",null,{"className":"gt-step","children":["Chặng"," ",2]}],["$","span",null,{"children":"Tự kiểm tra và lịch ôn ngắt quãng"}]]}]}],["$","li","td-k30-3-ky-thuat-feynman",{"children":["$","$Lb",null,{"href":"/posts/td-k30-3-ky-thuat-feynman/","children":[["$","span",null,{"className":"gt-step","children":["Chặng"," ",3]}],["$","span",null,{"children":"Kỹ thuật Feynman — hiểu thật bằng cách giảng lại"}]]}]}],["$","li","td-k30-4-ghi-chep-cornell-va-so-do-tu-duy",{"children":["$","$Lb",null,{"href":"/posts/td-k30-4-ghi-chep-cornell-va-so-do-tu-duy/","children":[["$","span",null,{"className":"gt-step","children":["Chặng"," ",4]}],["$","span",null,{"children":"Ghi chép Cornell và sơ đồ tư duy"}]]}]}],["$","li","td-k30-5-quan-ly-thoi-gian",{"children":["$","$Lb",null,{"href":"/posts/td-k30-5-quan-ly-thoi-gian/","children":[["$","span",null,{"className":"gt-step","children":["Chặng"," ",5]}],["$","span",null,{"children":"Quản lý thời gian — Pomodoro, ma trận ưu tiên, kế hoạch tuần"}]]}]}],["$","li","td-k30-6-vuot-tri-hoan",{"children":["$","$Lb",null,{"href":"/posts/td-k30-6-vuot-tri-hoan/","children":[["$","span",null,{"className":"gt-step","children":["Chặng"," ",6]}],["$","span",null,{"children":"Vượt trì hoãn và giữ tập trung"}]]}]}]]}],["$","$L39",null,{"courseNo":30,"courseName":"Học cách học — kỹ năng tự học hiệu quả","courseSlug":"hoc-cach-hoc-ky-nang-tu-hoc-hieu-qua","nextNo":7}]]}]
+25:["$","script","script-0",{"src":"/_next/static/chunks/23vbwzye7nhrp.js","async":true}]
+26:["$","script","script-1",{"src":"/_next/static/chunks/305e0p3zvuuqk.js","async":true}]
+27:["$","$L3a",null,{"children":["$","$2d",null,{"name":"Next.MetadataOutlet","children":"$@3b"}]}]
+2e:["$","meta","2",{"name":"application-name","content":"Học cùng Tuấn"}]
+2f:["$","link","3",{"rel":"icon","href":"/icons/icon-192.png"}]
+30:["$","link","4",{"rel":"apple-touch-icon","href":"/icons/apple-180.png"}]
+31:["$","$L3c","5",{}]
+1a:300
+3b:null
+34:true
+1a:C
+33:0
+1f:"$undefined"
+1c:"$undefined"
+19:"$undefined"
+32:"$undefined"
+28:"$undefined"

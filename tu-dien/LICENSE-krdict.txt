@@ -1,0 +1,10 @@
+Dữ liệu từ điển Hàn – Việt (public/tu-dien/ko*):
+- Từ, phát âm, chữ Hán, cấp độ, nghĩa tiếng Việt và tiếng Anh: Từ điển tiếng Hàn cơ bản (한국어기초사전,
+  https://krdict.korean.go.kr) của Viện Quốc ngữ Hàn Quốc (국립국어원), giấy phép CC BY-SA 2.0 KR:
+  https://creativecommons.org/licenses/by-sa/2.0/kr/ . Bản XML: https://github.com/spellcheck-ko/korean-dict-nikl-krdict
+  Đã đổi: chọn trường, gộp từ đồng âm, thêm phiên âm Latinh và âm Hán Việt.
+- Từ bổ sung và nghĩa tiếng Anh của chúng: kengdic của Joe Speigle (https://github.com/garfieldnate/kengdic),
+  dùng theo Mozilla Public License 2.0.
+- Âm Hán Việt: suy từ CVDICT (CC BY-SA 4.0) và hanviet-pinyin-words (MIT), xem LICENSE-hanviet-pinyin-words.txt.
+- Một số câu giao tiếp cơ bản (đánh dấu c) do trang Học cùng Tuấn tự biên soạn.
+Phần dữ liệu này được phân phối lại theo cùng giấy phép CC BY-SA.

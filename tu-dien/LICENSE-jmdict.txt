@@ -1,0 +1,6 @@
+Dữ liệu từ điển Nhật – Việt (public/tu-dien/ja*):
+- Từ, cách đọc, nghĩa tiếng Anh: JMdict, thuộc Electronic Dictionary Research and Development Group (EDRDG),
+  dùng theo giấy phép của nhóm (CC BY-SA 4.0): https://www.edrdg.org/edrdg/licence.html
+  Bản JSON: https://github.com/scriptin/jmdict-simplified
+- Nghĩa tiếng Việt: Wiktionary tiếng Việt qua https://kaikki.org (CC BY-SA 4.0).
+- Nghĩa tiếng Việt gợi ý cho một phần mục từ lấy từ từ điển Anh – Việt OVDP (GPL v2), xem LICENSE-ovdp-anh-viet.txt.

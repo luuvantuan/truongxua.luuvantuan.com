@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+Disallow: /quan-tri/
+Disallow: /account/
+Disallow: /auth/
+
+Sitemap: https://truongxua.luuvantuan.com/sitemap.xml

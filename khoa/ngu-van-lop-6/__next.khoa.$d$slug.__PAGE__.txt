@@ -1,0 +1,73 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/2z2vo1lybdy_3.js"
+3:"/_next/static/chunks/2t-3uhg1pvzdb.js"
+4:"/_next/static/chunks/1j5p9rzlac4y7.js"
+5:"/_next/static/chunks/029j7cf7sz3-b.js"
+6:"/_next/static/chunks/3_zso_rkk3i6o.js"
+7:"/_next/static/chunks/08hp28n918boe.js"
+8:I[79520,["$2","$3","$4","$5","$6","$7"],""]
+9:"/_next/static/chunks/23vbwzye7nhrp.js"
+a:"/_next/static/chunks/305e0p3zvuuqk.js"
+b:I[22016,["$2","$3","$4","$5","$6","$7","$9","$a"],""]
+c:I[65617,["$2","$3","$4","$5","$6","$7"],"default"]
+d:I[8366,["$2","$3","$4","$5","$6","$7"],"default"]
+e:I[13567,["$2","$3","$4","$5","$6","$7"],"default"]
+f:I[62474,["$2","$3","$4","$5","$6","$7"],"default"]
+10:I[39756,["$2","$3","$4","$5","$6","$7"],"default"]
+11:I[37457,["$2","$3","$4","$5","$6","$7"],"default"]
+12:"/_next/static/chunks/1c9kst75mglia.js"
+13:I[49135,["$2","$3","$4","$5","$6","$7","$12"],"default"]
+14:I[73951,["$2","$3","$4","$5","$6","$7"],"default"]
+15:I[10867,["$2","$3","$4","$5","$6","$7"],"default"]
+16:I[99787,["$2","$3","$4","$5","$6","$7"],"default"]
+17:I[60717,["$2","$3","$4","$5","$6","$7"],"default"]
+18:I[93517,["$2","$3","$4","$5","$6","$7"],"default"]
+2c:"ViewportBoundary"
+2d:I[97367,["$2","$3","$4","$5","$6","$7"],"$2c"]
+2e:"MetadataBoundary"
+2f:I[97367,["$2","$3","$4","$5","$6","$7"],"$2e"]
+30:"$Sreact.suspense"
+:HL["/_next/static/chunks/2qut91fl4j7qn.css","style"]
+:HL["/_next/static/chunks/3e_i34e5rzdow.css","style"]
+1a:X
+1d:X
+1d:C
+20:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","div",null,{"className":"wrap gt-page area-pho-thong","children":[["$","p",null,{"className":"small","children":["$","$Lb",null,{"href":"/truong-hoc/lop-6/","children":["← ","Phòng học lớp 6"]}]}],["$","section",null,{"className":"gt-hero","children":[false,"$L21","$L22","$L23","$L24","$L25"]}],"$L26",false,"$L27"]}],["$L28","$L29"],"$L2a"]}],"p":"$@2b","v":null,"s":"$1a"}}]]
+1e:[["children",{"s":{"n":"slug","t":"d","k":"ngu-van-lop-6","s":[]},"h":65632,"d":{"r":["$","$1","c",{"children":[null,["$","$L10",null,{"parallelRouterKey":"children","template":["$","$L11",null,{}]}]]}],"p":"$@1f","v":"$1d","s":"$1a"},"c":"$Q20"}]]
+1b:[["children",{"s":"khoa","h":131168,"d":{"r":["$","$1","c",{"children":[null,["$","$L10",null,{"parallelRouterKey":"children","template":["$","$L11",null,{}]}]]}],"p":"$@1c","v":"$1d","s":"$1a"},"c":"$Q1e"}]]
+0:{"t":{"t":{"s":"","h":131152,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2qut91fl4j7qn.css","precedence":"next"}],["$","link","1",{"rel":"stylesheet","href":"/_next/static/chunks/3e_i34e5rzdow.css","precedence":"next"}],["$","script","script-0",{"src":"/_next/static/chunks/2z2vo1lybdy_3.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/2t-3uhg1pvzdb.js","async":true}],["$","script","script-2",{"src":"/_next/static/chunks/1j5p9rzlac4y7.js","async":true}],["$","script","script-3",{"src":"/_next/static/chunks/029j7cf7sz3-b.js","async":true}],["$","script","script-4",{"src":"/_next/static/chunks/3_zso_rkk3i6o.js","async":true}],["$","script","script-5",{"src":"/_next/static/chunks/08hp28n918boe.js","async":true}]],["$","html",null,{"lang":"vi","suppressHydrationWarning":true,"children":[["$","head",null,{"children":["$","script",null,{"dangerouslySetInnerHTML":{"__html":"try{var t=localStorage.getItem(\"theme\");if(!t)t=matchMedia(\"(prefers-color-scheme: dark)\").matches?\"dark\":\"light\";document.documentElement.dataset.theme=t}catch(e){}"}}]}],["$","body",null,{"children":[["$","$L8",null,{"id":"google-tag-manager","strategy":"afterInteractive","children":"(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s);j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-PMQ7QDZH');"}],["$","header",null,{"className":"top","children":["$","div",null,{"className":"wrap","children":[["$","$Lb",null,{"href":"/","className":"logo","children":"Học cùng Tuấn"}],["$","$Lc",null,{"children":[["$","$Lb",null,{"href":"/truong-hoc/","children":"🏫 Trường học"}],["$","$Lb",null,{"href":"/lo-luyen/","children":"🔥 Lò luyện"}],["$","$Lb",null,{"href":"/cau-lac-bo/","children":"🌏 Câu lạc bộ"}],["$","$Lb",null,{"href":"/lop-gia-toc/","children":"🚀 Lớp gia tốc"}],["$","$Lb",null,{"href":"/on-tap/","children":"🔁 Ôn tập"}],["$","$Lb",null,{"href":"/vuon/","children":"🌳 Vườn"}],["$","$Ld",null,{}]]}],["$","$Le",null,{}],["$","$Lf",null,{}]]}]}],["$","main",null,{"children":["$","$L10",null,{"parallelRouterKey":"children","template":["$","$L11",null,{}],"notFound":[["$","div",null,{"className":"wrap gt-page","children":[["$","$L13",null,{}],["$","h1",null,{"children":"Không tìm thấy trang"}],["$","p",null,{"className":"muted","children":["Trang này không có hoặc đã đổi chỗ. ",["$","$Lb",null,{"href":"/","children":"Về trang chủ"}]]}]]}],[]]}]}],["$","footer",null,{"children":["$","div",null,{"className":"wrap gt-foot","children":[["$","span",null,{"children":["© ",2026," ","Học cùng Tuấn"," · ",["$","$Lb",null,{"href":"/mien-tru-trach-nhiem/","children":"Miễn trừ trách nhiệm"}]]}],["$","$L14",null,{"ds":[{"icon":"home","ten":"Trang chủ luuvantuan.com","url":"https://luuvantuan.com"},{"icon":"facebook","ten":"Facebook @luuvantuandotcom","url":"https://www.facebook.com/luuvantuandotcom"},{"icon":"youtube","ten":"YouTube @luuvantuandotcom","url":"https://www.youtube.com/@luuvantuandotcom"},{"icon":"tiktok","ten":"TikTok @luuvantuandotcom","url":"https://www.tiktok.com/@luuvantuandotcom"},{"icon":"instagram","ten":"Instagram @luuvantuandotcom","url":"https://www.instagram.com/luuvantuandotcom"},{"icon":"threads","ten":"Threads @luuvantuandotcom","url":"https://www.threads.com/@luuvantuandotcom"},{"icon":"x","ten":"X @luuvantuan_com","url":"https://x.com/luuvantuan_com"},{"icon":"linkedin","ten":"LinkedIn @luuvantuan","url":"https://www.linkedin.com/in/luuvantuan"},{"icon":"shop","ten":"Shop LVT shop.luuvantuan.com","url":"https://shop.luuvantuan.com"},{"icon":"zalo","ten":"Zalo 0982310892","url":"https://zalo.me/0982310892"}],"nhan":"Theo dõi:"}]]}]}],["$","$L15",null,{}],["$","$L16",null,{}],["$","$L17",null,{}],["$","script",null,{"type":"application/json","id":"cau-cua-anh","dangerouslySetInnerHTML":{"__html":"{\"cau\":[],\"rieng\":false}"}}],["$","$L18",null,{}]]}]]}]]}],"p":"$@19","v":null,"s":"$1a"},"c":"$Q1b"},"h":{"r":["$","$1","h",{"children":[null,["$","$L2d",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L2f",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$30",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Ngữ văn lớp 6 | Học cùng Tuấn"}],["$","meta","1",{"name":"description","content":"Tóm tắt kiến thức trọng tâm môn Ngữ văn lớp 6 theo chương trình giáo dục phổ thông 2018."}],["$","meta","2",{"name":"application-name","content":"Học cùng Tuấn"}],"$L31","$L32","$L33"]}]}],null]}],null]}],"p":"$@34","v":null,"s":"$1a"}},"a":"$@35","u":"$@36","b":"SeWKk7tbV2BYhxuB1fnZb"}
+37:I[64150,["$2","$3","$4","$5","$6","$7","$9","$a"],"default"]
+38:I[17875,["$2","$3","$4","$5","$6","$7","$9","$a"],"CourseToolLinks"]
+39:I[79544,["$2","$3","$4","$5","$6","$7","$9","$a"],"CourseAdmin"]
+3a:I[79544,["$2","$3","$4","$5","$6","$7","$9","$a"],"Sortable"]
+40:I[97367,["$2","$3","$4","$5","$6","$7"],"OutletBoundary"]
+42:I[27201,["$2","$3","$4","$5","$6","$7"],"IconMark"]
+21:["$","h1",null,{"children":"Ngữ văn lớp 6"}]
+22:["$","p",null,{"className":"muted","children":"Tóm tắt kiến thức trọng tâm môn Ngữ văn lớp 6 theo chương trình giáo dục phổ thông 2018."}]
+23:["$","$Lb",null,{"className":"btn","href":"/posts/pt-lop-6-ngu-van/","children":"Bắt đầu học"}]
+24:["$","$L37",null,{"slugs":["pt-lop-6-ngu-van","pt-lop-6-ngu-van-2","pt-lop-6-ngu-van-3","pt-lop-6-ngu-van-4","pt-lop-6-ngu-van-5","pt-lop-6-ngu-van-6","pt-lop-6-ngu-van-7","pt-lop-6-ngu-van-8","pt-lop-6-ngu-van-9","pt-lop-6-ngu-van-10","pt-lop-6-ngu-van-11","pt-lop-6-ngu-van-12","pt-lop-6-ngu-van-13","pt-lop-6-ngu-van-14","pt-lop-6-ngu-van-15","pt-lop-6-ngu-van-16","pt-lop-6-ngu-van-17"]}]
+25:["$","$L38",null,{"slug":"ngu-van-lop-6","school":true,"grade":6}]
+26:["$","$L39",null,{"slug":"ngu-van-lop-6","name":"Ngữ văn lớp 6","subtitle":"Tóm tắt kiến thức trọng tâm môn Ngữ văn lớp 6 theo chương trình giáo dục phổ thông 2018.","image":"","hidden":false}]
+27:["$","section",null,{"className":"gt-section","children":[["$","h2",null,{"children":"Các bài học (17)"}],["$","$L3a",null,{"listKey":"khoa:ngu-van-lop-6","ids":["pt-lop-6-ngu-van","pt-lop-6-ngu-van-2","pt-lop-6-ngu-van-3","pt-lop-6-ngu-van-4","pt-lop-6-ngu-van-5","pt-lop-6-ngu-van-6","pt-lop-6-ngu-van-7","pt-lop-6-ngu-van-8","pt-lop-6-ngu-van-9","pt-lop-6-ngu-van-10","pt-lop-6-ngu-van-11","pt-lop-6-ngu-van-12","pt-lop-6-ngu-van-13","pt-lop-6-ngu-van-14","pt-lop-6-ngu-van-15","pt-lop-6-ngu-van-16","pt-lop-6-ngu-van-17"],"as":"ol","className":"gt-lessons","numberBase":1,"children":[["$","li","pt-lop-6-ngu-van",{"children":["$","$Lb",null,{"href":"/posts/pt-lop-6-ngu-van/","children":[["$","span",null,{"className":"gt-step","children":["Bài"," ",1]}],["$","span",null,{"children":"Tổng quan Ngữ văn lớp 6"}]]}]}],["$","li","pt-lop-6-ngu-van-2",{"children":["$","$Lb",null,{"href":"/posts/pt-lop-6-ngu-van-2/","children":[["$","span",null,{"className":"gt-step","children":["Bài"," ",2]}],["$","span",null,{"children":"Bài 1. Tôi và các bạn — truyện đồng thoại, ngôi kể; từ đơn và từ phức"}]]}]}],["$","li","pt-lop-6-ngu-van-3",{"children":["$","$Lb",null,{"href":"/posts/pt-lop-6-ngu-van-3/","children":[["$","span",null,{"className":"gt-step","children":["Bài"," ",3]}],["$","span",null,{"children":"Bài 2. Gõ cửa trái tim — thơ có yếu tố tự sự, miêu tả"}]]}]}],["$","li","pt-lop-6-ngu-van-4",{"children":["$","$Lb",null,{"href":"/posts/pt-lop-6-ngu-van-4/","children":[["$","span",null,{"className":"gt-step","children":["Bài"," ",4]}],["$","span",null,{"children":"Bài 3. Yêu thương và chia sẻ — truyện: người kể chuyện, nhân vật"}]]}]}],["$","li","pt-lop-6-ngu-van-5",{"children":["$","$Lb",null,{"href":"/posts/pt-lop-6-ngu-van-5/","children":[["$","span",null,{"className":"gt-step","children":["Bài"," ",5]}],["$","span",null,{"children":"Bài 4. Quê hương yêu dấu — thơ lục bát"}]]}]}],["$","li","pt-lop-6-ngu-van-6",{"children":["$","$Lb",null,{"href":"/posts/pt-lop-6-ngu-van-6/","children":[["$","span",null,{"className":"gt-step","children":["Bài"," ",6]}],["$","span",null,{"children":"Bài 5. Những nẻo đường xứ sở — kí, du kí"}]]}]}],["$","li","pt-lop-6-ngu-van-7",{"children":["$","$Lb",null,{"href":"/posts/pt-lop-6-ngu-van-7/","children":[["$","span",null,{"className":"gt-step","children":["Bài"," ",7]}],["$","span",null,{"children":"Bài 6. Chuyện kể về những người anh hùng — truyền thuyết; nghĩa của từ ngữ"}]]}]}],["$","li","pt-lop-6-ngu-van-8",{"children":["$","$Lb",null,{"href":"/posts/pt-lop-6-ngu-van-8/","children":[["$","span",null,{"className":"gt-step","children":["Bài"," ",8]}],["$","span",null,{"children":"Bài 7. Thế giới cổ tích — truyện cổ tích; nghĩa của từ ngữ"}]]}]}],["$","li","pt-lop-6-ngu-van-9",{"children":["$","$Lb",null,{"href":"/posts/pt-lop-6-ngu-van-9/","children":[["$","span",null,{"className":"gt-step","children":["Bài"," ",9]}],["$","span",null,{"children":"Bài 8. Khác biệt và gần gũi — văn bản nghị luận; trạng ngữ"}]]}]}],["$","li","pt-lop-6-ngu-van-10",{"children":["$","$Lb",null,{"href":"/posts/pt-lop-6-ngu-van-10/","children":[["$","span",null,{"className":"gt-step","children":["Bài"," ",10]}],["$","span",null,{"children":"Bài 9. Trái Đất – ngôi nhà chung — văn bản thông tin"}]]}]}],["$","li","pt-lop-6-ngu-van-11",{"children":["$","$Lb",null,{"href":"/posts/pt-lop-6-ngu-van-11/","children":[["$","span",null,{"className":"gt-step","children":["Bài"," ",11]}],["$","span",null,{"children":"Bài 10. Cuốn sách tôi yêu — dự án đọc sách"}]]}]}],["$","li","pt-lop-6-ngu-van-12",{"children":["$","$Lb",null,{"href":"/posts/pt-lop-6-ngu-van-12/","children":[["$","span",null,{"className":"gt-step","children":["Bài"," ",12]}],["$","span",null,{"children":"Tổng hợp Tiếng Việt — từ đơn, từ phức, thành ngữ, nghĩa của từ"}]]}]}],["$","li","pt-lop-6-ngu-van-13",{"children":["$","$Lb",null,{"href":"/posts/pt-lop-6-ngu-van-13/","children":[["$","span",null,{"className":"gt-step","children":["Bài"," ",13]}],["$","span",null,{"children":"Tổng hợp Tiếng Việt — biện pháp tu từ: so sánh, nhân hoá, ẩn dụ, hoán dụ, điệp ngữ"}]]}]}],["$","li","pt-lop-6-ngu-van-14",{"children":["$","$Lb",null,{"href":"/posts/pt-lop-6-ngu-van-14/","children":[["$","span",null,{"className":"gt-step","children":["Bài"," ",14]}],["$","span",null,{"children":"Tổng hợp Tiếng Việt — mở rộng thành phần câu bằng cụm từ; dấu chấm phẩy"}]]}]}],["$","li","pt-lop-6-ngu-van-15",{"children":["$","$Lb",null,{"href":"/posts/pt-lop-6-ngu-van-15/","children":["$L3b","$L3c"]}]}],"$L3d","$L3e"]}],"$L3f"]}]
+28:["$","script","script-0",{"src":"/_next/static/chunks/23vbwzye7nhrp.js","async":true}]
+29:["$","script","script-1",{"src":"/_next/static/chunks/305e0p3zvuuqk.js","async":true}]
+2a:["$","$L40",null,{"children":["$","$30",null,{"name":"Next.MetadataOutlet","children":"$@41"}]}]
+31:["$","link","3",{"rel":"icon","href":"/icons/icon-192.png"}]
+32:["$","link","4",{"rel":"apple-touch-icon","href":"/icons/apple-180.png"}]
+33:["$","$L42","5",{}]
+43:I[79544,["$2","$3","$4","$5","$6","$7","$9","$a"],"AddLesson"]
+1a:300
+3b:["$","span",null,{"className":"gt-step","children":["Bài"," ",15]}]
+3c:["$","span",null,{"children":"Tổng hợp Viết — kể lại một trải nghiệm của bản thân"}]
+3d:["$","li","pt-lop-6-ngu-van-16",{"children":["$","$Lb",null,{"href":"/posts/pt-lop-6-ngu-van-16/","children":[["$","span",null,{"className":"gt-step","children":["Bài"," ",16]}],["$","span",null,{"children":"Tổng hợp Viết — tả cảnh sinh hoạt; trình bày ý kiến; biên bản"}]]}]}]
+3e:["$","li","pt-lop-6-ngu-van-17",{"children":["$","$Lb",null,{"href":"/posts/pt-lop-6-ngu-van-17/","children":[["$","span",null,{"className":"gt-step","children":["Bài"," ",17]}],["$","span",null,{"children":"Ôn tập cuối năm — đề tự kiểm tra"}]]}]}]
+3f:["$","$L43",null,{"courseNo":1600,"courseName":"Ngữ văn lớp 6","courseSlug":"ngu-van-lop-6","nextNo":18}]
+41:null
+36:true
+1a:C
+35:0
+1f:"$undefined"
+1c:"$undefined"
+19:"$undefined"
+34:"$undefined"
+2b:"$undefined"

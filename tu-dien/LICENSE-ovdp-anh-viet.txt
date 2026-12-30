@@ -1,0 +1,12 @@
+Dữ liệu trong /tu-dien/vi/ và /tu-dien/vi-cum/ (nghĩa tiếng Việt của từ và cụm từ tiếng Anh)
+
+Nguồn: Từ điển Anh – Việt (AnhViet, định dạng StarDict) của Dự án Từ điển Mở / Open Vietnamese
+Dictionary Project (OVDP), Hồ Ngọc Đức và cộng sự — https://sourceforge.net/projects/ovdp/
+Giấy phép: GNU General Public License, phiên bản 2 (GPL-2.0) — https://www.gnu.org/licenses/old-licenses/gpl-2.0.html
+
+Thay đổi: chỉ giữ từ đơn và các cụm từ / thành ngữ phần nghĩa chung (bỏ phần chuyên ngành), tối đa 4 nghĩa mỗi từ loại,
+chia thành tệp JSON theo 2 chữ cái đầu. Mã chuyển đổi: scripts/tu-dien/anh-viet.py.
+Bổ sung khoảng 260 cụm từ thông dụng trong chương trình phổ thông với nghĩa hiện đại (scripts/tu-dien/cum-tu-bo-sung.txt),
+phát hành theo cùng giấy phép GPL-2.0.
+
+Dữ liệu được phân phối KHÔNG KÈM BẢO ĐẢM, theo điều khoản của GPL-2.0.

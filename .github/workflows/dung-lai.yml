@@ -1,0 +1,57 @@
+# Dựng lại trang học khi admin bấm "Đưa lên web" trên truongxua.luuvantuan.com (hàm Supabase dung-trang-hoc ghi .dung-lai/lan-cuoi.json).
+# Bấm tay cũng được: tab Actions → "Dựng lại trang học" → Run workflow. Không dựng tự động hằng đêm.
+# Không dùng khoá bí mật nào: máy dựng tự chứng minh là repo này (OIDC) để lấy mã nguồn. Repo công khai nên không tốn phút Actions.
+name: Dựng lại trang học
+on:
+  push:
+    branches: [main]
+    paths: [".dung-lai/**"]
+  workflow_dispatch:
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+concurrency:
+  group: dung-lai
+  cancel-in-progress: false
+jobs:
+  dung:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          path: hoc
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Lấy mã nguồn, cấu hình và danh sách bài
+        run: |
+          the=$(curl -fsS -H "Authorization: bearer $ACTIONS_ID_TOKEN_REQUEST_TOKEN" "$ACTIONS_ID_TOKEN_REQUEST_URL&audience=dung-trang-hoc" | jq -r .value)
+          echo "::add-mask::$the"
+          curl -fsS --retry 3 -H "Authorization: Bearer $the" https://gncrtwkdjihtwyfnudxw.supabase.co/functions/v1/dung-trang-hoc/lay -o "$RUNNER_TEMP/lay.json"
+          goi=$(jq -r .nguon "$RUNNER_TEMP/lay.json"); echo "::add-mask::$goi"
+          curl -fsS --retry 3 "$goi" -o "$RUNNER_TEMP/nguon.tgz"
+          mkdir -p nguon && tar xzf "$RUNNER_TEMP/nguon.tgz" -C nguon
+          mkdir -p nguon/tinh/data nguon/tinh/public nguon/data/zh
+          jq -r .cauHinh "$RUNNER_TEMP/lay.json" > nguon/tinh/data/cau-hinh.json
+          jq -e . nguon/tinh/data/cau-hinh.json > /dev/null
+          cp -r hoc/icons hoc/minh-hoa hoc/tu-dien hoc/qr.png nguon/tinh/public/
+          cp hoc/tu-dien/zh-dict.json nguon/data/zh/dict.json
+          jq -r '"NEXT_PUBLIC_SUPABASE_URL=" + .url, "NEXT_PUBLIC_SUPABASE_ANON_KEY=" + .anon' "$RUNNER_TEMP/lay.json" >> "$GITHUB_ENV"
+      - name: Cài thư viện
+        run: npm ci --no-audit --no-fund --ignore-scripts
+        working-directory: nguon
+      - name: Dựng trang
+        run: |
+          node scripts/lay-du-lieu.mjs
+          ../node_modules/.bin/next build
+          node scripts/sitemap.mjs
+        working-directory: nguon/tinh
+      - name: Đưa lên web
+        run: bash nguon/tinh/scripts/day-len-hoc.sh "$PWD/hoc" "Dựng lại trang học (anh bấm Đưa lên web)"
+      - name: Gọi GitHub Pages
+        run: gh api -X POST "repos/$GITHUB_REPOSITORY/pages/builds" --silent
+        env:
+          GH_TOKEN: ${{ github.token }}

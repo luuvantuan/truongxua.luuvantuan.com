@@ -1,0 +1,65 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/2z2vo1lybdy_3.js"
+3:"/_next/static/chunks/2t-3uhg1pvzdb.js"
+4:"/_next/static/chunks/1j5p9rzlac4y7.js"
+5:"/_next/static/chunks/029j7cf7sz3-b.js"
+6:"/_next/static/chunks/3_zso_rkk3i6o.js"
+7:"/_next/static/chunks/08hp28n918boe.js"
+8:I[79520,["$2","$3","$4","$5","$6","$7"],""]
+9:I[22016,["$2","$3","$4","$5","$6","$7"],""]
+a:I[65617,["$2","$3","$4","$5","$6","$7"],"default"]
+b:I[8366,["$2","$3","$4","$5","$6","$7"],"default"]
+c:I[13567,["$2","$3","$4","$5","$6","$7"],"default"]
+d:I[62474,["$2","$3","$4","$5","$6","$7"],"default"]
+e:I[39756,["$2","$3","$4","$5","$6","$7"],"default"]
+f:I[37457,["$2","$3","$4","$5","$6","$7"],"default"]
+10:"/_next/static/chunks/1c9kst75mglia.js"
+11:I[49135,["$2","$3","$4","$5","$6","$7","$10"],"default"]
+12:I[73951,["$2","$3","$4","$5","$6","$7"],"default"]
+13:I[10867,["$2","$3","$4","$5","$6","$7"],"default"]
+14:I[99787,["$2","$3","$4","$5","$6","$7"],"default"]
+15:I[60717,["$2","$3","$4","$5","$6","$7"],"default"]
+16:I[93517,["$2","$3","$4","$5","$6","$7"],"default"]
+2d:"ViewportBoundary"
+2e:I[97367,["$2","$3","$4","$5","$6","$7"],"$2d"]
+2f:"MetadataBoundary"
+30:I[97367,["$2","$3","$4","$5","$6","$7"],"$2f"]
+31:"$Sreact.suspense"
+:HL["/_next/static/chunks/2qut91fl4j7qn.css","style"]
+:HL["/_next/static/chunks/3e_i34e5rzdow.css","style"]
+18:X
+1b:X
+1b:C
+20:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","div",null,{"className":"wrap gt-page gt-cali","children":[["$","p",null,{"className":"small","children":"$L21"}],"$L22",["$L23","$L24","$L25","$L26","$L27","$L28"],"$L29","$L2a"]}],null,"$L2b"]}],"p":"$@2c","v":null,"s":"$18"}}]]
+1e:[["children",{"s":{"n":"buoi","t":"d","k":"buoi-5","s":[]},"h":65632,"d":{"r":["$","$1","c",{"children":[null,["$","$Le",null,{"parallelRouterKey":"children","template":["$","$Lf",null,{}]}]]}],"p":"$@1f","v":"$1b","s":"$18"},"c":"$Q20"}]]
+1c:[["children",{"s":"calisthenics","h":131168,"d":{"r":["$","$1","c",{"children":[null,["$","$Le",null,{"parallelRouterKey":"children","template":["$","$Lf",null,{}]}]]}],"p":"$@1d","v":"$1b","s":"$18"},"c":"$Q1e"}]]
+19:[["children",{"s":"cau-lac-bo","h":131168,"d":{"r":["$","$1","c",{"children":[null,["$","$Le",null,{"parallelRouterKey":"children","template":["$","$Lf",null,{}]}]]}],"p":"$@1a","v":"$1b","s":"$18"},"c":"$Q1c"}]]
+0:{"t":{"t":{"s":"","h":131152,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2qut91fl4j7qn.css","precedence":"next"}],["$","link","1",{"rel":"stylesheet","href":"/_next/static/chunks/3e_i34e5rzdow.css","precedence":"next"}],["$","script","script-0",{"src":"/_next/static/chunks/2z2vo1lybdy_3.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/2t-3uhg1pvzdb.js","async":true}],["$","script","script-2",{"src":"/_next/static/chunks/1j5p9rzlac4y7.js","async":true}],["$","script","script-3",{"src":"/_next/static/chunks/029j7cf7sz3-b.js","async":true}],["$","script","script-4",{"src":"/_next/static/chunks/3_zso_rkk3i6o.js","async":true}],["$","script","script-5",{"src":"/_next/static/chunks/08hp28n918boe.js","async":true}]],["$","html",null,{"lang":"vi","suppressHydrationWarning":true,"children":[["$","head",null,{"children":["$","script",null,{"dangerouslySetInnerHTML":{"__html":"try{var t=localStorage.getItem(\"theme\");if(!t)t=matchMedia(\"(prefers-color-scheme: dark)\").matches?\"dark\":\"light\";document.documentElement.dataset.theme=t}catch(e){}"}}]}],["$","body",null,{"children":[["$","$L8",null,{"id":"google-tag-manager","strategy":"afterInteractive","children":"(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s);j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-PMQ7QDZH');"}],["$","header",null,{"className":"top","children":["$","div",null,{"className":"wrap","children":[["$","$L9",null,{"href":"/","className":"logo","children":"Học cùng Tuấn"}],["$","$La",null,{"children":[["$","$L9",null,{"href":"/truong-hoc/","children":"🏫 Trường học"}],["$","$L9",null,{"href":"/lo-luyen/","children":"🔥 Lò luyện"}],["$","$L9",null,{"href":"/cau-lac-bo/","children":"🌏 Câu lạc bộ"}],["$","$L9",null,{"href":"/lop-gia-toc/","children":"🚀 Lớp gia tốc"}],["$","$L9",null,{"href":"/on-tap/","children":"🔁 Ôn tập"}],["$","$L9",null,{"href":"/vuon/","children":"🌳 Vườn"}],["$","$Lb",null,{}]]}],["$","$Lc",null,{}],["$","$Ld",null,{}]]}]}],["$","main",null,{"children":["$","$Le",null,{"parallelRouterKey":"children","template":["$","$Lf",null,{}],"notFound":[["$","div",null,{"className":"wrap gt-page","children":[["$","$L11",null,{}],["$","h1",null,{"children":"Không tìm thấy trang"}],["$","p",null,{"className":"muted","children":["Trang này không có hoặc đã đổi chỗ. ",["$","$L9",null,{"href":"/","children":"Về trang chủ"}]]}]]}],[]]}]}],["$","footer",null,{"children":["$","div",null,{"className":"wrap gt-foot","children":[["$","span",null,{"children":["© ",2026," ","Học cùng Tuấn"," · ",["$","$L9",null,{"href":"/mien-tru-trach-nhiem/","children":"Miễn trừ trách nhiệm"}]]}],["$","$L12",null,{"ds":[{"icon":"home","ten":"Trang chủ luuvantuan.com","url":"https://luuvantuan.com"},{"icon":"facebook","ten":"Facebook @luuvantuandotcom","url":"https://www.facebook.com/luuvantuandotcom"},{"icon":"youtube","ten":"YouTube @luuvantuandotcom","url":"https://www.youtube.com/@luuvantuandotcom"},{"icon":"tiktok","ten":"TikTok @luuvantuandotcom","url":"https://www.tiktok.com/@luuvantuandotcom"},{"icon":"instagram","ten":"Instagram @luuvantuandotcom","url":"https://www.instagram.com/luuvantuandotcom"},{"icon":"threads","ten":"Threads @luuvantuandotcom","url":"https://www.threads.com/@luuvantuandotcom"},{"icon":"x","ten":"X @luuvantuan_com","url":"https://x.com/luuvantuan_com"},{"icon":"linkedin","ten":"LinkedIn @luuvantuan","url":"https://www.linkedin.com/in/luuvantuan"},{"icon":"shop","ten":"Shop LVT shop.luuvantuan.com","url":"https://shop.luuvantuan.com"},{"icon":"zalo","ten":"Zalo 0982310892","url":"https://zalo.me/0982310892"}],"nhan":"Theo dõi:"}]]}]}],["$","$L13",null,{}],["$","$L14",null,{}],["$","$L15",null,{}],["$","script",null,{"type":"application/json","id":"cau-cua-anh","dangerouslySetInnerHTML":{"__html":"{\"cau\":[],\"rieng\":false}"}}],["$","$L16",null,{}]]}]]}]]}],"p":"$@17","v":null,"s":"$18"},"c":"$Q19"},"h":{"r":["$","$1","h",{"children":[null,["$","$L2e",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L30",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$31",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Buổi 5: Chân 20 phút · CLB Calisthenics | Học cùng Tuấn"}],["$","meta","1",{"name":"description","content":"Học cùng Tuấn bằng tiếng Việt: trường học lớp 1–12, câu lạc bộ ngoại ngữ, Calisthenics, Gym, Yoga, Thiền, Y học cổ truyền, lớp học gia tốc tư duy, kinh doanh, marketing. Miễn phí."}],"$L32","$L33","$L34","$L35"]}]}],null]}],null]}],"p":"$@36","v":null,"s":"$18"}},"a":"$@37","u":"$@38","b":"SeWKk7tbV2BYhxuB1fnZb"}
+39:I[97367,["$2","$3","$4","$5","$6","$7"],"OutletBoundary"]
+3b:I[27201,["$2","$3","$4","$5","$6","$7"],"IconMark"]
+21:["$","$L9",null,{"href":"/cau-lac-bo/calisthenics/","children":"← CLB Calisthenics"}]
+22:["$","h1",null,{"children":["Buổi ",5,": ","Chân 20 phút"]}]
+23:["$","p",null,{"className":"muted","children":"Một bàn hay cột chắc để vịn, một chỗ móc dây thấp gần sàn, tấm thảm. Dây kháng lực."}]
+24:["$","h2",null,{"children":"Khởi động"}]
+25:["$","ol",null,{"className":"gt-path","children":[["$","li","Ngồi xổm sâu với dây quanh cổ chân",{"children":[["$","span",null,{"className":"gt-step","children":1}],["$","div",null,{"className":"card gt-course","children":[["$","b",null,{"children":"Ngồi xổm sâu với dây quanh cổ chân"}],["$","span",null,{"className":"small","children":"Quấn dây quanh hai cẳng chân, ngay trên mắt cá. Đứng rộng chân khoảng gấp rưỡi vai. Ngồi xuống tự nhiên, lưng thẳng, dừng 1 giây ở dưới rồi đứng lên."}],["$","span",null,{"className":"muted small","children":"4 hiệp, mỗi hiệp 10 lần, nghỉ 30 giây."}],["$","span",null,{"className":"small gt-band","children":["🎗️ ","Dây nhẹ quấn vài vòng quanh cổ chân (trong video dây màu cam)."]}]]}]]}]]}]
+26:["$","h2",null,{"children":"Bài chính"}]
+27:["$","ol",null,{"className":"gt-path","children":[["$","li","Ngồi xổm ngả người ra sau, vịn bàn",{"children":[["$","span",null,{"className":"gt-step","children":1}],["$","div",null,{"className":"card gt-course","children":[["$","b",null,{"children":"Ngồi xổm ngả người ra sau, vịn bàn"}],["$","span",null,{"className":"small","children":"Đứng đối diện bàn chắc, tay vịn giữ thăng bằng. Đẩy gối ra trước và xuống, người ngả ra sau, từ gối tới vai giữ thành một đường thẳng, hông không gập, lưng không ưỡn. Đùi trước làm việc chính."}],["$","span",null,{"className":"muted small","children":"3 hiệp, mỗi hiệp 10 lần, làm có kiểm soát, nghỉ 30 giây."}],"$undefined"]}]]}],["$","li","Gập hông với dây",{"children":[["$","span",null,{"className":"gt-step","children":2}],["$","div",null,{"className":"card gt-course","children":[["$","b",null,{"children":"Gập hông với dây"}],["$","span",null,{"className":"small","children":"Đứng lên dây, hai chân rộng bằng vai, hai đầu dây bắt chéo và giữ trước ngực. Lưng thẳng, gập hông đưa người ra trước, dừng 1 giây ở dưới, rồi đạp gót xuống sàn đứng thẳng dậy, siết mông và đùi sau."}],["$","span",null,{"className":"muted small","children":"3 hiệp: 8, 8 rồi 11 lần, nghỉ 30 giây."}],["$","span",null,{"className":"small gt-band","children":["🎗️ ","Dây nặng: trong video chồng hai dây xanh và tím."]}]]}]]}],["$","li","Ngồi xổm một chân, vịn cột",{"children":[["$","span",null,{"className":"gt-step","children":3}],["$","div",null,{"className":"card gt-course","children":[["$","b",null,{"children":"Ngồi xổm một chân, vịn cột"}],["$","span",null,{"className":"small","children":"Đứng một chân, một tay vịn cột hay khung cửa cho vững, chân kia duỗi ra trước. Hạ người xuống thật sâu trên chân trụ rồi đẩy lên. Tay chỉ để giữ thăng bằng, sức đẩy lên là của chân."}],["$","span",null,{"className":"muted small","children":"3 hiệp, mỗi hiệp 11–12 lần, các hiệp đổi chân luân phiên, nghỉ 30 giây."}],"$undefined"]}]]}],["$","li","Nằm sấp co chân với dây",{"children":[["$","span",null,{"className":"gt-step","children":4}],["$","div",null,{"className":"card gt-course","children":[["$","b",null,{"children":"Nằm sấp co chân với dây"}],["$","span",null,{"className":"small","children":"Móc dây vào chỗ chắc thấp gần sàn, vòng đầu kia quanh một cổ chân. Nằm sấp, chống cẳng tay, thân trên giữ yên. Co gót về phía mông, siết đùi sau ở cuối, rồi hạ chậm."}],["$","span",null,{"className":"muted small","children":"Mỗi chân 2 hiệp, mỗi hiệp 10 lần, nghỉ 30 giây."}],["$","span",null,{"className":"small gt-band","children":["🎗️ ","Dây đen."]}]]}]]}]]}]
+28:["$","p",null,{"children":[["$","b",null,{"children":"Tự kiểm:"}]," ","Lưng luôn thẳng khi ngồi xổm và gập hông. Đau nhói ở gối thì giảm độ sâu; mỏi đùi, mỏi mông là đúng."]}]
+29:["$","p",null,{"className":"muted small","children":"Hôm nay mỏi nhiều thì giảm còn một nửa số hiệp. Thấy đau nhói thì dừng. Xem dây trước khi tập, dây nứt hay sờn thì thay. Đang bị chấn thương, mang thai hay có bệnh mạn tính thì hỏi bác sĩ trước khi tập."}]
+2a:["$","nav",null,{"className":"gt-prevnext","children":[["$","$L9",null,{"className":"btn ghost","href":"/cau-lac-bo/calisthenics/","children":"Lịch 6 buổi"}],["$","$L9",null,{"className":"btn","href":"/cau-lac-bo/calisthenics/buoi-6/","children":["Ngày mai: Buổi ",6," →"]}]]}]
+2b:["$","$L39",null,{"children":["$","$31",null,{"name":"Next.MetadataOutlet","children":"$@3a"}]}]
+32:["$","meta","2",{"name":"application-name","content":"Học cùng Tuấn"}]
+33:["$","link","3",{"rel":"icon","href":"/icons/icon-192.png"}]
+34:["$","link","4",{"rel":"apple-touch-icon","href":"/icons/apple-180.png"}]
+35:["$","$L3b","5",{}]
+18:300
+3a:null
+38:true
+18:C
+37:0
+1f:"$undefined"
+1d:"$undefined"
+1a:"$undefined"
+17:"$undefined"
+36:"$undefined"
+2c:"$undefined"

@@ -1,0 +1,70 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/2z2vo1lybdy_3.js"
+3:"/_next/static/chunks/2t-3uhg1pvzdb.js"
+4:"/_next/static/chunks/1j5p9rzlac4y7.js"
+5:"/_next/static/chunks/029j7cf7sz3-b.js"
+6:"/_next/static/chunks/3_zso_rkk3i6o.js"
+7:"/_next/static/chunks/08hp28n918boe.js"
+8:I[79520,["$2","$3","$4","$5","$6","$7"],""]
+9:"/_next/static/chunks/23vbwzye7nhrp.js"
+a:"/_next/static/chunks/305e0p3zvuuqk.js"
+b:I[22016,["$2","$3","$4","$5","$6","$7","$9","$a"],""]
+c:I[65617,["$2","$3","$4","$5","$6","$7"],"default"]
+d:I[8366,["$2","$3","$4","$5","$6","$7"],"default"]
+e:I[13567,["$2","$3","$4","$5","$6","$7"],"default"]
+f:I[62474,["$2","$3","$4","$5","$6","$7"],"default"]
+10:I[39756,["$2","$3","$4","$5","$6","$7"],"default"]
+11:I[37457,["$2","$3","$4","$5","$6","$7"],"default"]
+12:"/_next/static/chunks/1c9kst75mglia.js"
+13:I[49135,["$2","$3","$4","$5","$6","$7","$12"],"default"]
+14:I[73951,["$2","$3","$4","$5","$6","$7"],"default"]
+15:I[10867,["$2","$3","$4","$5","$6","$7"],"default"]
+16:I[99787,["$2","$3","$4","$5","$6","$7"],"default"]
+17:I[60717,["$2","$3","$4","$5","$6","$7"],"default"]
+18:I[93517,["$2","$3","$4","$5","$6","$7"],"default"]
+2d:"ViewportBoundary"
+2e:I[97367,["$2","$3","$4","$5","$6","$7"],"$2d"]
+2f:"MetadataBoundary"
+30:I[97367,["$2","$3","$4","$5","$6","$7"],"$2f"]
+31:"$Sreact.suspense"
+:HL["/_next/static/chunks/2qut91fl4j7qn.css","style"]
+:HL["/_next/static/chunks/3e_i34e5rzdow.css","style"]
+1a:X
+1d:X
+1d:C
+20:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","div",null,{"className":"wrap gt-page area-yoga","children":[["$","p",null,{"className":"small","children":["$","$Lb",null,{"href":"/cau-lac-bo/yoga/","children":["← ","CLB Yoga"]}]}],["$","section",null,{"className":"gt-hero","children":[false,"$L21","$L22","$L23","$L24","$L25"]}],"$L26","$L27","$L28"]}],["$L29","$L2a"],"$L2b"]}],"p":"$@2c","v":null,"s":"$1a"}}]]
+1e:[["children",{"s":{"n":"slug","t":"d","k":"yoga-mo-hong-va-phuc-hoi","s":[]},"h":65632,"d":{"r":["$","$1","c",{"children":[null,["$","$L10",null,{"parallelRouterKey":"children","template":["$","$L11",null,{}]}]]}],"p":"$@1f","v":"$1d","s":"$1a"},"c":"$Q20"}]]
+1b:[["children",{"s":"khoa","h":131168,"d":{"r":["$","$1","c",{"children":[null,["$","$L10",null,{"parallelRouterKey":"children","template":["$","$L11",null,{}]}]]}],"p":"$@1c","v":"$1d","s":"$1a"},"c":"$Q1e"}]]
+0:{"t":{"t":{"s":"","h":131152,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2qut91fl4j7qn.css","precedence":"next"}],["$","link","1",{"rel":"stylesheet","href":"/_next/static/chunks/3e_i34e5rzdow.css","precedence":"next"}],["$","script","script-0",{"src":"/_next/static/chunks/2z2vo1lybdy_3.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/2t-3uhg1pvzdb.js","async":true}],["$","script","script-2",{"src":"/_next/static/chunks/1j5p9rzlac4y7.js","async":true}],["$","script","script-3",{"src":"/_next/static/chunks/029j7cf7sz3-b.js","async":true}],["$","script","script-4",{"src":"/_next/static/chunks/3_zso_rkk3i6o.js","async":true}],["$","script","script-5",{"src":"/_next/static/chunks/08hp28n918boe.js","async":true}]],["$","html",null,{"lang":"vi","suppressHydrationWarning":true,"children":[["$","head",null,{"children":["$","script",null,{"dangerouslySetInnerHTML":{"__html":"try{var t=localStorage.getItem(\"theme\");if(!t)t=matchMedia(\"(prefers-color-scheme: dark)\").matches?\"dark\":\"light\";document.documentElement.dataset.theme=t}catch(e){}"}}]}],["$","body",null,{"children":[["$","$L8",null,{"id":"google-tag-manager","strategy":"afterInteractive","children":"(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s);j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-PMQ7QDZH');"}],["$","header",null,{"className":"top","children":["$","div",null,{"className":"wrap","children":[["$","$Lb",null,{"href":"/","className":"logo","children":"Học cùng Tuấn"}],["$","$Lc",null,{"children":[["$","$Lb",null,{"href":"/truong-hoc/","children":"🏫 Trường học"}],["$","$Lb",null,{"href":"/lo-luyen/","children":"🔥 Lò luyện"}],["$","$Lb",null,{"href":"/cau-lac-bo/","children":"🌏 Câu lạc bộ"}],["$","$Lb",null,{"href":"/lop-gia-toc/","children":"🚀 Lớp gia tốc"}],["$","$Lb",null,{"href":"/on-tap/","children":"🔁 Ôn tập"}],["$","$Lb",null,{"href":"/vuon/","children":"🌳 Vườn"}],["$","$Ld",null,{}]]}],["$","$Le",null,{}],["$","$Lf",null,{}]]}]}],["$","main",null,{"children":["$","$L10",null,{"parallelRouterKey":"children","template":["$","$L11",null,{}],"notFound":[["$","div",null,{"className":"wrap gt-page","children":[["$","$L13",null,{}],["$","h1",null,{"children":"Không tìm thấy trang"}],["$","p",null,{"className":"muted","children":["Trang này không có hoặc đã đổi chỗ. ",["$","$Lb",null,{"href":"/","children":"Về trang chủ"}]]}]]}],[]]}]}],["$","footer",null,{"children":["$","div",null,{"className":"wrap gt-foot","children":[["$","span",null,{"children":["© ",2026," ","Học cùng Tuấn"," · ",["$","$Lb",null,{"href":"/mien-tru-trach-nhiem/","children":"Miễn trừ trách nhiệm"}]]}],["$","$L14",null,{"ds":[{"icon":"home","ten":"Trang chủ luuvantuan.com","url":"https://luuvantuan.com"},{"icon":"facebook","ten":"Facebook @luuvantuandotcom","url":"https://www.facebook.com/luuvantuandotcom"},{"icon":"youtube","ten":"YouTube @luuvantuandotcom","url":"https://www.youtube.com/@luuvantuandotcom"},{"icon":"tiktok","ten":"TikTok @luuvantuandotcom","url":"https://www.tiktok.com/@luuvantuandotcom"},{"icon":"instagram","ten":"Instagram @luuvantuandotcom","url":"https://www.instagram.com/luuvantuandotcom"},{"icon":"threads","ten":"Threads @luuvantuandotcom","url":"https://www.threads.com/@luuvantuandotcom"},{"icon":"x","ten":"X @luuvantuan_com","url":"https://x.com/luuvantuan_com"},{"icon":"linkedin","ten":"LinkedIn @luuvantuan","url":"https://www.linkedin.com/in/luuvantuan"},{"icon":"shop","ten":"Shop LVT shop.luuvantuan.com","url":"https://shop.luuvantuan.com"},{"icon":"zalo","ten":"Zalo 0982310892","url":"https://zalo.me/0982310892"}],"nhan":"Theo dõi:"}]]}]}],["$","$L15",null,{}],["$","$L16",null,{}],["$","$L17",null,{}],["$","script",null,{"type":"application/json","id":"cau-cua-anh","dangerouslySetInnerHTML":{"__html":"{\"cau\":[],\"rieng\":false}"}}],["$","$L18",null,{}]]}]]}]]}],"p":"$@19","v":null,"s":"$1a"},"c":"$Q1b"},"h":{"r":["$","$1","h",{"children":[null,["$","$L2e",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L30",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$31",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Yoga mở hông và phục hồi | Học cùng Tuấn"}],["$","meta","1",{"name":"description","content":"Gỡ hông bó vì ngồi nhiều, ngồi xổm lại được và học cách thả lỏng thật sự với gối, chăn, sách ở nhà"}],"$L32","$L33","$L34","$L35"]}]}],null]}],null]}],"p":"$@36","v":null,"s":"$1a"}},"a":"$@37","u":"$@38","b":"SeWKk7tbV2BYhxuB1fnZb"}
+39:I[64150,["$2","$3","$4","$5","$6","$7","$9","$a"],"default"]
+3a:I[17875,["$2","$3","$4","$5","$6","$7","$9","$a"],"CourseToolLinks"]
+3b:I[79544,["$2","$3","$4","$5","$6","$7","$9","$a"],"CourseAdmin"]
+3c:I[79544,["$2","$3","$4","$5","$6","$7","$9","$a"],"Sortable"]
+3d:I[79544,["$2","$3","$4","$5","$6","$7","$9","$a"],"AddLesson"]
+3e:I[97367,["$2","$3","$4","$5","$6","$7"],"OutletBoundary"]
+40:I[27201,["$2","$3","$4","$5","$6","$7"],"IconMark"]
+21:["$","h1",null,{"children":"Yoga mở hông và phục hồi"}]
+22:["$","p",null,{"className":"muted","children":"Gỡ hông bó vì ngồi nhiều, ngồi xổm lại được và học cách thả lỏng thật sự với gối, chăn, sách ở nhà"}]
+23:["$","$Lb",null,{"className":"btn","href":"/posts/yoga-k67-1-hong-va-mo-hong-an-toan/","children":"Bắt đầu học"}]
+24:["$","$L39",null,{"slugs":["yoga-k67-1-hong-va-mo-hong-an-toan","yoga-k67-2-mo-hong-khi-ngoi","yoga-k67-3-mo-hong-khi-quy-va-chung-chan","yoga-k67-4-ngoi-xom-yoga","yoga-k67-5-yoga-phuc-hoi","yoga-k67-6-buoi-25-phut"]}]
+25:["$","$L3a",null,{"slug":"yoga-mo-hong-va-phuc-hoi","school":false}]
+26:["$","$L3b",null,{"slug":"yoga-mo-hong-va-phuc-hoi","name":"Yoga mở hông và phục hồi","subtitle":"Gỡ hông bó vì ngồi nhiều, ngồi xổm lại được và học cách thả lỏng thật sự với gối, chăn, sách ở nhà","image":"","hidden":false}]
+27:["$","section",null,{"className":"gt-section","children":[["$","h2",null,{"children":"Em sẽ học được"}],["$","ul",null,{"className":"gt-learn","children":[["$","li","0",{"children":"Hiểu khớp hông, vì sao ngồi nhiều làm hông bó và luật an toàn cho đầu gối"}],["$","li","1",{"children":"Mở hông khi ngồi với con bướm và góc rộng gập người, có kê gối đúng cách"}],["$","li","2",{"children":"Tập thằn lằn, bồ câu an toàn và biết khi nào chọn số 4 nằm ngửa thay thế"}],["$","li","3",{"children":"Lấy lại tư thế ngồi xổm yoga và làm đôi chân khoẻ, vững"}],["$","li","4",{"children":"Dùng yoga phục hồi có kê gối sau ngày tập nặng, ngày mệt hoặc trước khi ngủ"}],["$","li","5",{"children":"Tự tập trọn buổi 25 phút mở hông và phục hồi, xếp vào lịch tuần"}]]}]]}]
+28:["$","section",null,{"className":"gt-section","children":[["$","h2",null,{"children":"Các bài học (6)"}],["$","$L3c",null,{"listKey":"khoa:yoga-mo-hong-va-phuc-hoi","ids":["yoga-k67-1-hong-va-mo-hong-an-toan","yoga-k67-2-mo-hong-khi-ngoi","yoga-k67-3-mo-hong-khi-quy-va-chung-chan","yoga-k67-4-ngoi-xom-yoga","yoga-k67-5-yoga-phuc-hoi","yoga-k67-6-buoi-25-phut"],"as":"ol","className":"gt-lessons","numberBase":1,"children":[["$","li","yoga-k67-1-hong-va-mo-hong-an-toan",{"children":["$","$Lb",null,{"href":"/posts/yoga-k67-1-hong-va-mo-hong-an-toan/","children":[["$","span",null,{"className":"gt-step","children":["Bài"," ",1]}],["$","span",null,{"children":"Hông là gì, vì sao bó và mở hông an toàn"}]]}]}],["$","li","yoga-k67-2-mo-hong-khi-ngoi",{"children":["$","$Lb",null,{"href":"/posts/yoga-k67-2-mo-hong-khi-ngoi/","children":[["$","span",null,{"className":"gt-step","children":["Bài"," ",2]}],["$","span",null,{"children":"Mở hông khi ngồi: con bướm và góc rộng"}]]}]}],["$","li","yoga-k67-3-mo-hong-khi-quy-va-chung-chan",{"children":["$","$Lb",null,{"href":"/posts/yoga-k67-3-mo-hong-khi-quy-va-chung-chan/","children":[["$","span",null,{"className":"gt-step","children":["Bài"," ",3]}],["$","span",null,{"children":"Mở hông khi quỳ và chùng chân: thằn lằn, bồ câu"}]]}]}],["$","li","yoga-k67-4-ngoi-xom-yoga",{"children":["$","$Lb",null,{"href":"/posts/yoga-k67-4-ngoi-xom-yoga/","children":[["$","span",null,{"className":"gt-step","children":["Bài"," ",4]}],["$","span",null,{"children":"Ngồi xổm yoga và đôi chân khoẻ"}]]}]}],["$","li","yoga-k67-5-yoga-phuc-hoi",{"children":["$","$Lb",null,{"href":"/posts/yoga-k67-5-yoga-phuc-hoi/","children":[["$","span",null,{"className":"gt-step","children":["Bài"," ",5]}],["$","span",null,{"children":"Yoga phục hồi: kê gối, giữ lâu, thả lỏng"}]]}]}],["$","li","yoga-k67-6-buoi-25-phut",{"children":["$","$Lb",null,{"href":"/posts/yoga-k67-6-buoi-25-phut/","children":[["$","span",null,{"className":"gt-step","children":["Bài"," ",6]}],["$","span",null,{"children":"Buổi 25 phút mở hông và phục hồi trọn vẹn"}]]}]}]]}],["$","$L3d",null,{"courseNo":67,"courseName":"Yoga mở hông và phục hồi","courseSlug":"yoga-mo-hong-va-phuc-hoi","nextNo":7}]]}]
+29:["$","script","script-0",{"src":"/_next/static/chunks/23vbwzye7nhrp.js","async":true}]
+2a:["$","script","script-1",{"src":"/_next/static/chunks/305e0p3zvuuqk.js","async":true}]
+2b:["$","$L3e",null,{"children":["$","$31",null,{"name":"Next.MetadataOutlet","children":"$@3f"}]}]
+32:["$","meta","2",{"name":"application-name","content":"Học cùng Tuấn"}]
+33:["$","link","3",{"rel":"icon","href":"/icons/icon-192.png"}]
+34:["$","link","4",{"rel":"apple-touch-icon","href":"/icons/apple-180.png"}]
+35:["$","$L40","5",{}]
+1a:300
+3f:null
+38:true
+1a:C
+37:0
+1f:"$undefined"
+1c:"$undefined"
+19:"$undefined"
+36:"$undefined"
+2c:"$undefined"

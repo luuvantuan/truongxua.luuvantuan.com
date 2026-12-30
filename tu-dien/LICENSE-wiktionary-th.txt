@@ -1,0 +1,4 @@
+Dữ liệu từ điển Thái – Việt (public/tu-dien/th*) trích từ Wiktionary tiếng Anh và Wiktionary tiếng Việt qua kaikki.org.
+Giấy phép Creative Commons Attribution-ShareAlike 4.0: https://creativecommons.org/licenses/by-sa/4.0/
+Nguồn: https://en.wiktionary.org · https://vi.wiktionary.org · https://kaikki.org
+Nghĩa tiếng Việt gợi ý cho một phần mục từ lấy từ từ điển Anh – Việt OVDP (GPL v2), xem LICENSE-ovdp-anh-viet.txt.
