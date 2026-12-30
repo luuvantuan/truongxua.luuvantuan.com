@@ -1,10 +1,10 @@
 1:"$Sreact.fragment"
 2:"/_next/static/chunks/2z2vo1lybdy_3.js"
 3:"/_next/static/chunks/2t-3uhg1pvzdb.js"
-4:"/_next/static/chunks/1j5p9rzlac4y7.js"
-5:"/_next/static/chunks/029j7cf7sz3-b.js"
-6:"/_next/static/chunks/3_zso_rkk3i6o.js"
-7:"/_next/static/chunks/08hp28n918boe.js"
+4:"/_next/static/chunks/26uzivoqv6d41.js"
+5:"/_next/static/chunks/3tlr34k5j8nii.js"
+6:"/_next/static/chunks/41mlcq6rqctf5.js"
+7:"/_next/static/chunks/029j7cf7sz3-b.js"
 8:I[79520,["$2","$3","$4","$5","$6","$7"],""]
 9:"/_next/static/chunks/1c9kst75mglia.js"
 a:I[22016,["$2","$3","$4","$5","$6","$7","$9"],""]
@@ -19,34 +19,35 @@ f:I[39756,["$2","$3","$4","$5","$6","$7"],"default"]
 13:I[10867,["$2","$3","$4","$5","$6","$7"],"default"]
 14:I[99787,["$2","$3","$4","$5","$6","$7"],"default"]
 15:I[60717,["$2","$3","$4","$5","$6","$7"],"default"]
-16:I[93517,["$2","$3","$4","$5","$6","$7"],"default"]
-1d:"$Sreact.suspense"
-1e:"/_next/static/chunks/31q7h-sn029i9.js"
-1f:I[76351,["$2","$3","$4","$5","$6","$7","$1e"],"default"]
-20:I[97367,["$2","$3","$4","$5","$6","$7"],"OutletBoundary"]
-23:"ViewportBoundary"
-24:I[97367,["$2","$3","$4","$5","$6","$7"],"$23"]
-25:"MetadataBoundary"
-26:I[97367,["$2","$3","$4","$5","$6","$7"],"$25"]
+16:I[95840,["$2","$3","$4","$5","$6","$7"],"default"]
+17:I[93517,["$2","$3","$4","$5","$6","$7"],"default"]
+1e:"$Sreact.suspense"
+1f:"/_next/static/chunks/31q7h-sn029i9.js"
+20:I[76351,["$2","$3","$4","$5","$6","$7","$1f"],"default"]
+21:I[97367,["$2","$3","$4","$5","$6","$7"],"OutletBoundary"]
+24:"ViewportBoundary"
+25:I[97367,["$2","$3","$4","$5","$6","$7"],"$24"]
+26:"MetadataBoundary"
+27:I[97367,["$2","$3","$4","$5","$6","$7"],"$26"]
 :HL["/_next/static/chunks/2qut91fl4j7qn.css","style"]
 :HL["/_next/static/chunks/3e_i34e5rzdow.css","style"]
-18:X
-1b:X
-1b:C
-1c:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$1d",null,{"fallback":["$","p",null,{"className":"muted","children":"Đang mở…"}],"children":["$","$L1f",null,{}]}],[["$","script","script-0",{"src":"/_next/static/chunks/31q7h-sn029i9.js","async":true}]],["$","$L20",null,{"children":["$","$1d",null,{"name":"Next.MetadataOutlet","children":"$@21"}]}]]}],"p":"$@22","v":null,"s":"$18"}}]]
-19:[["children",{"s":"in-de","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$Lf",null,{"parallelRouterKey":"children","template":["$","$L10",null,{}]}]]}],"p":"$@1a","v":"$1b","s":"$18"},"c":"$Q1c"}]]
-0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2qut91fl4j7qn.css","precedence":"next"}],["$","link","1",{"rel":"stylesheet","href":"/_next/static/chunks/3e_i34e5rzdow.css","precedence":"next"}],["$","script","script-0",{"src":"/_next/static/chunks/2z2vo1lybdy_3.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/2t-3uhg1pvzdb.js","async":true}],["$","script","script-2",{"src":"/_next/static/chunks/1j5p9rzlac4y7.js","async":true}],["$","script","script-3",{"src":"/_next/static/chunks/029j7cf7sz3-b.js","async":true}],["$","script","script-4",{"src":"/_next/static/chunks/3_zso_rkk3i6o.js","async":true}],["$","script","script-5",{"src":"/_next/static/chunks/08hp28n918boe.js","async":true}]],["$","html",null,{"lang":"vi","suppressHydrationWarning":true,"children":[["$","head",null,{"children":["$","script",null,{"dangerouslySetInnerHTML":{"__html":"try{var t=localStorage.getItem(\"theme\");if(!t)t=matchMedia(\"(prefers-color-scheme: dark)\").matches?\"dark\":\"light\";document.documentElement.dataset.theme=t}catch(e){}"}}]}],["$","body",null,{"children":[["$","$L8",null,{"id":"google-tag-manager","strategy":"afterInteractive","children":"(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s);j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-PMQ7QDZH');"}],["$","header",null,{"className":"top","children":["$","div",null,{"className":"wrap","children":[["$","$La",null,{"href":"/","className":"logo","children":"Học cùng Tuấn"}],["$","$Lb",null,{"children":[["$","$La",null,{"href":"/truong-hoc/","children":"🏫 Trường học"}],["$","$La",null,{"href":"/lo-luyen/","children":"🔥 Lò luyện"}],["$","$La",null,{"href":"/cau-lac-bo/","children":"🌏 Câu lạc bộ"}],["$","$La",null,{"href":"/lop-gia-toc/","children":"🚀 Lớp gia tốc"}],["$","$La",null,{"href":"/on-tap/","children":"🔁 Ôn tập"}],["$","$La",null,{"href":"/vuon/","children":"🌳 Vườn"}],["$","$Lc",null,{}]]}],["$","$Ld",null,{}],["$","$Le",null,{}]]}]}],["$","main",null,{"children":["$","$Lf",null,{"parallelRouterKey":"children","template":["$","$L10",null,{}],"notFound":[["$","div",null,{"className":"wrap gt-page","children":[["$","$L11",null,{}],["$","h1",null,{"children":"Không tìm thấy trang"}],["$","p",null,{"className":"muted","children":["Trang này không có hoặc đã đổi chỗ. ",["$","$La",null,{"href":"/","children":"Về trang chủ"}]]}]]}],[]]}]}],["$","footer",null,{"children":["$","div",null,{"className":"wrap gt-foot","children":[["$","span",null,{"children":["© ",2026," ","Học cùng Tuấn"," · ",["$","$La",null,{"href":"/mien-tru-trach-nhiem/","children":"Miễn trừ trách nhiệm"}]]}],["$","$L12",null,{"ds":[{"icon":"home","ten":"Trang chủ luuvantuan.com","url":"https://luuvantuan.com"},{"icon":"facebook","ten":"Facebook @luuvantuandotcom","url":"https://www.facebook.com/luuvantuandotcom"},{"icon":"youtube","ten":"YouTube @luuvantuandotcom","url":"https://www.youtube.com/@luuvantuandotcom"},{"icon":"tiktok","ten":"TikTok @luuvantuandotcom","url":"https://www.tiktok.com/@luuvantuandotcom"},{"icon":"instagram","ten":"Instagram @luuvantuandotcom","url":"https://www.instagram.com/luuvantuandotcom"},{"icon":"threads","ten":"Threads @luuvantuandotcom","url":"https://www.threads.com/@luuvantuandotcom"},{"icon":"x","ten":"X @luuvantuan_com","url":"https://x.com/luuvantuan_com"},{"icon":"linkedin","ten":"LinkedIn @luuvantuan","url":"https://www.linkedin.com/in/luuvantuan"},{"icon":"shop","ten":"Shop LVT shop.luuvantuan.com","url":"https://shop.luuvantuan.com"},{"icon":"zalo","ten":"Zalo 0982310892","url":"https://zalo.me/0982310892"}],"nhan":"Theo dõi:"}]]}]}],["$","$L13",null,{}],["$","$L14",null,{}],["$","$L15",null,{}],["$","script",null,{"type":"application/json","id":"cau-cua-anh","dangerouslySetInnerHTML":{"__html":"{\"cau\":[],\"rieng\":false}"}}],["$","$L16",null,{}]]}]]}]]}],"p":"$@17","v":null,"s":"$18"},"c":"$Q19"},"h":{"r":["$","$1","h",{"children":[null,["$","$L24",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L26",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$1d",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"In đề | Học cùng Tuấn"}],["$","meta","1",{"name":"description","content":"Học cùng Tuấn bằng tiếng Việt: trường học lớp 1–12, câu lạc bộ ngoại ngữ, Calisthenics, Gym, Yoga, Thiền, Y học cổ truyền, lớp học gia tốc tư duy, kinh doanh, marketing. Miễn phí."}],"$L27","$L28","$L29","$L2a"]}]}],null]}],null]}],"p":"$@2b","v":null,"s":"$18"}},"a":"$@2c","u":"$@2d","b":"SeWKk7tbV2BYhxuB1fnZb"}
-2e:I[27201,["$2","$3","$4","$5","$6","$7"],"IconMark"]
-21:null
-27:["$","meta","2",{"name":"application-name","content":"Học cùng Tuấn"}]
-28:["$","link","3",{"rel":"icon","href":"/icons/icon-192.png"}]
-29:["$","link","4",{"rel":"apple-touch-icon","href":"/icons/apple-180.png"}]
-2a:["$","$L2e","5",{}]
-18:300
-2d:true
-18:C
-2c:0
-1a:"$undefined"
-17:"$undefined"
-2b:"$undefined"
-22:"$undefined"
+19:X
+1c:X
+1c:C
+1d:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$1e",null,{"fallback":["$","p",null,{"className":"muted","children":"Đang mở…"}],"children":["$","$L20",null,{}]}],[["$","script","script-0",{"src":"/_next/static/chunks/31q7h-sn029i9.js","async":true}]],["$","$L21",null,{"children":["$","$1e",null,{"name":"Next.MetadataOutlet","children":"$@22"}]}]]}],"p":"$@23","v":null,"s":"$19"}}]]
+1a:[["children",{"s":"in-de","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$Lf",null,{"parallelRouterKey":"children","template":["$","$L10",null,{}]}]]}],"p":"$@1b","v":"$1c","s":"$19"},"c":"$Q1d"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2qut91fl4j7qn.css","precedence":"next"}],["$","link","1",{"rel":"stylesheet","href":"/_next/static/chunks/3e_i34e5rzdow.css","precedence":"next"}],["$","script","script-0",{"src":"/_next/static/chunks/2z2vo1lybdy_3.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/2t-3uhg1pvzdb.js","async":true}],["$","script","script-2",{"src":"/_next/static/chunks/26uzivoqv6d41.js","async":true}],["$","script","script-3",{"src":"/_next/static/chunks/3tlr34k5j8nii.js","async":true}],["$","script","script-4",{"src":"/_next/static/chunks/41mlcq6rqctf5.js","async":true}],["$","script","script-5",{"src":"/_next/static/chunks/029j7cf7sz3-b.js","async":true}]],["$","html",null,{"lang":"vi","suppressHydrationWarning":true,"children":[["$","head",null,{"children":["$","script",null,{"dangerouslySetInnerHTML":{"__html":"try{var t=localStorage.getItem(\"theme\");if(!t)t=matchMedia(\"(prefers-color-scheme: dark)\").matches?\"dark\":\"light\";document.documentElement.dataset.theme=t}catch(e){}"}}]}],["$","body",null,{"children":[["$","$L8",null,{"id":"google-tag-manager","strategy":"afterInteractive","children":"(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s);j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-PMQ7QDZH');"}],["$","header",null,{"className":"top","children":["$","div",null,{"className":"wrap","children":[["$","$La",null,{"href":"/","className":"logo","children":"Học cùng Tuấn"}],["$","$Lb",null,{"children":[["$","$La",null,{"href":"/truong-hoc/","children":"🏫 Trường học"}],["$","$La",null,{"href":"/lo-luyen/","children":"🔥 Lò luyện"}],["$","$La",null,{"href":"/cau-lac-bo/","children":"🌏 Câu lạc bộ"}],["$","$La",null,{"href":"/lop-gia-toc/","children":"🚀 Lớp gia tốc"}],["$","$La",null,{"href":"/on-tap/","children":"🔁 Ôn tập"}],["$","$La",null,{"href":"/vuon/","children":"🌳 Vườn"}],["$","$Lc",null,{}]]}],["$","$Ld",null,{}],["$","$Le",null,{}]]}]}],["$","main",null,{"children":["$","$Lf",null,{"parallelRouterKey":"children","template":["$","$L10",null,{}],"notFound":[["$","div",null,{"className":"wrap gt-page","children":[["$","$L11",null,{}],["$","h1",null,{"children":"Không tìm thấy trang"}],["$","p",null,{"className":"muted","children":["Trang này không có hoặc đã đổi chỗ. ",["$","$La",null,{"href":"/","children":"Về trang chủ"}]]}]]}],[]]}]}],["$","footer",null,{"children":["$","div",null,{"className":"wrap gt-foot","children":[["$","span",null,{"children":["© ",2026," ","Học cùng Tuấn"," · ",["$","$La",null,{"href":"/mien-tru-trach-nhiem/","children":"Miễn trừ trách nhiệm"}]]}],["$","$L12",null,{"ds":[{"icon":"home","ten":"Trang chủ luuvantuan.com","url":"https://luuvantuan.com"},{"icon":"facebook","ten":"Facebook @luuvantuandotcom","url":"https://www.facebook.com/luuvantuandotcom"},{"icon":"youtube","ten":"YouTube @luuvantuandotcom","url":"https://www.youtube.com/@luuvantuandotcom"},{"icon":"tiktok","ten":"TikTok @luuvantuandotcom","url":"https://www.tiktok.com/@luuvantuandotcom"},{"icon":"instagram","ten":"Instagram @luuvantuandotcom","url":"https://www.instagram.com/luuvantuandotcom"},{"icon":"threads","ten":"Threads @luuvantuandotcom","url":"https://www.threads.com/@luuvantuandotcom"},{"icon":"x","ten":"X @luuvantuan_com","url":"https://x.com/luuvantuan_com"},{"icon":"linkedin","ten":"LinkedIn @luuvantuan","url":"https://www.linkedin.com/in/luuvantuan"},{"icon":"shop","ten":"Shop LVT shop.luuvantuan.com","url":"https://shop.luuvantuan.com"},{"icon":"zalo","ten":"Zalo 0982310892","url":"https://zalo.me/0982310892"}],"nhan":"Theo dõi:"}]]}]}],["$","$L13",null,{}],["$","$L14",null,{}],["$","$L15",null,{}],["$","$L16",null,{}],["$","script",null,{"type":"application/json","id":"cau-cua-anh","dangerouslySetInnerHTML":{"__html":"{\"cau\":[],\"rieng\":false}"}}],["$","$L17",null,{}]]}]]}]]}],"p":"$@18","v":null,"s":"$19"},"c":"$Q1a"},"h":{"r":["$","$1","h",{"children":[null,["$","$L25",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L27",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$1e",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"In đề | Học cùng Tuấn"}],["$","meta","1",{"name":"description","content":"Học cùng Tuấn bằng tiếng Việt: trường học lớp 1–12, câu lạc bộ ngoại ngữ, Calisthenics, Gym, Yoga, Thiền, Y học cổ truyền, lớp học gia tốc tư duy, kinh doanh, marketing. Miễn phí."}],"$L28","$L29","$L2a","$L2b"]}]}],null]}],null]}],"p":"$@2c","v":null,"s":"$19"}},"a":"$@2d","u":"$@2e","b":"CFmFt9b1G79EQazND9P_k"}
+2f:I[27201,["$2","$3","$4","$5","$6","$7"],"IconMark"]
+22:null
+28:["$","meta","2",{"name":"application-name","content":"Học cùng Tuấn"}]
+29:["$","link","3",{"rel":"icon","href":"/icons/icon-192.png"}]
+2a:["$","link","4",{"rel":"apple-touch-icon","href":"/icons/apple-180.png"}]
+2b:["$","$L2f","5",{}]
+19:300
+2e:true
+19:C
+2d:0
+1b:"$undefined"
+18:"$undefined"
+2c:"$undefined"
+23:"$undefined"

@@ -1,14 +1,14 @@
 1:"$Sreact.fragment"
 2:"/_next/static/chunks/2z2vo1lybdy_3.js"
 3:"/_next/static/chunks/2t-3uhg1pvzdb.js"
-4:"/_next/static/chunks/1j5p9rzlac4y7.js"
-5:"/_next/static/chunks/029j7cf7sz3-b.js"
-6:"/_next/static/chunks/3_zso_rkk3i6o.js"
-7:"/_next/static/chunks/08hp28n918boe.js"
+4:"/_next/static/chunks/26uzivoqv6d41.js"
+5:"/_next/static/chunks/3tlr34k5j8nii.js"
+6:"/_next/static/chunks/41mlcq6rqctf5.js"
+7:"/_next/static/chunks/029j7cf7sz3-b.js"
 8:I[79520,["$2","$3","$4","$5","$6","$7"],""]
 9:"/_next/static/chunks/2x0d5qsyswqhf.js"
 a:"/_next/static/chunks/267cghra8gdse.js"
-b:"/_next/static/chunks/0yoyejmq5mblt.js"
+b:"/_next/static/chunks/0w8tkhs-_mcef.js"
 c:"/_next/static/chunks/3p7x8ykkv3_o8.js"
 d:I[22016,["$2","$3","$4","$5","$6","$7","$9","$a","$b","$c"],""]
 e:I[65617,["$2","$3","$4","$5","$6","$7"],"default"]
@@ -23,43 +23,44 @@ f:I[8366,["$2","$3","$4","$5","$6","$7"],"default"]
 17:I[10867,["$2","$3","$4","$5","$6","$7"],"default"]
 18:I[99787,["$2","$3","$4","$5","$6","$7"],"default"]
 19:I[60717,["$2","$3","$4","$5","$6","$7"],"default"]
-1a:I[93517,["$2","$3","$4","$5","$6","$7"],"default"]
-2d:"ViewportBoundary"
-2e:I[97367,["$2","$3","$4","$5","$6","$7"],"$2d"]
-2f:"MetadataBoundary"
-30:I[97367,["$2","$3","$4","$5","$6","$7"],"$2f"]
-31:"$Sreact.suspense"
+1a:I[95840,["$2","$3","$4","$5","$6","$7"],"default"]
+1b:I[93517,["$2","$3","$4","$5","$6","$7"],"default"]
+2e:"ViewportBoundary"
+2f:I[97367,["$2","$3","$4","$5","$6","$7"],"$2e"]
+30:"MetadataBoundary"
+31:I[97367,["$2","$3","$4","$5","$6","$7"],"$30"]
+32:"$Sreact.suspense"
 :HL["/_next/static/chunks/2qut91fl4j7qn.css","style"]
 :HL["/_next/static/chunks/3e_i34e5rzdow.css","style"]
-1c:X
-1f:X
-1f:C
-22:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","div",null,{"className":"wrap gt-page gt-lesson area-ngoai-ngu gt-lang-tieng-nhat","children":[["$","p",null,{"className":"small","children":["$","$Ld",null,{"href":"/khoa/tieng-nhat-hiragana-va-katakana/","children":["← ","Tiếng Nhật: Hiragana và Katakana"]}]}],"$L23","$L24","$L25","$L26"]}],["$L27","$L28","$L29","$L2a"],"$L2b"]}],"p":"$@2c","v":null,"s":"$1c"}}]]
-20:[["children",{"s":{"n":"slug","t":"d","k":"nhat-k47-3-hang-ha-ma-ya-ra-wa","s":[]},"h":65632,"d":{"r":["$","$1","c",{"children":[null,["$","$L12",null,{"parallelRouterKey":"children","template":["$","$L13",null,{}]}]]}],"p":"$@21","v":"$1f","s":"$1c"},"c":"$Q22"}]]
-1d:[["children",{"s":"posts","h":131168,"d":{"r":["$","$1","c",{"children":[null,["$","$L12",null,{"parallelRouterKey":"children","template":["$","$L13",null,{}]}]]}],"p":"$@1e","v":"$1f","s":"$1c"},"c":"$Q20"}]]
-0:{"t":{"t":{"s":"","h":131152,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2qut91fl4j7qn.css","precedence":"next"}],["$","link","1",{"rel":"stylesheet","href":"/_next/static/chunks/3e_i34e5rzdow.css","precedence":"next"}],["$","script","script-0",{"src":"/_next/static/chunks/2z2vo1lybdy_3.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/2t-3uhg1pvzdb.js","async":true}],["$","script","script-2",{"src":"/_next/static/chunks/1j5p9rzlac4y7.js","async":true}],["$","script","script-3",{"src":"/_next/static/chunks/029j7cf7sz3-b.js","async":true}],["$","script","script-4",{"src":"/_next/static/chunks/3_zso_rkk3i6o.js","async":true}],["$","script","script-5",{"src":"/_next/static/chunks/08hp28n918boe.js","async":true}]],["$","html",null,{"lang":"vi","suppressHydrationWarning":true,"children":[["$","head",null,{"children":["$","script",null,{"dangerouslySetInnerHTML":{"__html":"try{var t=localStorage.getItem(\"theme\");if(!t)t=matchMedia(\"(prefers-color-scheme: dark)\").matches?\"dark\":\"light\";document.documentElement.dataset.theme=t}catch(e){}"}}]}],["$","body",null,{"children":[["$","$L8",null,{"id":"google-tag-manager","strategy":"afterInteractive","children":"(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s);j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-PMQ7QDZH');"}],["$","header",null,{"className":"top","children":["$","div",null,{"className":"wrap","children":[["$","$Ld",null,{"href":"/","className":"logo","children":"Học cùng Tuấn"}],["$","$Le",null,{"children":[["$","$Ld",null,{"href":"/truong-hoc/","children":"🏫 Trường học"}],["$","$Ld",null,{"href":"/lo-luyen/","children":"🔥 Lò luyện"}],["$","$Ld",null,{"href":"/cau-lac-bo/","children":"🌏 Câu lạc bộ"}],["$","$Ld",null,{"href":"/lop-gia-toc/","children":"🚀 Lớp gia tốc"}],["$","$Ld",null,{"href":"/on-tap/","children":"🔁 Ôn tập"}],["$","$Ld",null,{"href":"/vuon/","children":"🌳 Vườn"}],["$","$Lf",null,{}]]}],["$","$L10",null,{}],["$","$L11",null,{}]]}]}],["$","main",null,{"children":["$","$L12",null,{"parallelRouterKey":"children","template":["$","$L13",null,{}],"notFound":[["$","div",null,{"className":"wrap gt-page","children":[["$","$L15",null,{}],["$","h1",null,{"children":"Không tìm thấy trang"}],["$","p",null,{"className":"muted","children":["Trang này không có hoặc đã đổi chỗ. ",["$","$Ld",null,{"href":"/","children":"Về trang chủ"}]]}]]}],[]]}]}],["$","footer",null,{"children":["$","div",null,{"className":"wrap gt-foot","children":[["$","span",null,{"children":["© ",2026," ","Học cùng Tuấn"," · ",["$","$Ld",null,{"href":"/mien-tru-trach-nhiem/","children":"Miễn trừ trách nhiệm"}]]}],["$","$L16",null,{"ds":[{"icon":"home","ten":"Trang chủ luuvantuan.com","url":"https://luuvantuan.com"},{"icon":"facebook","ten":"Facebook @luuvantuandotcom","url":"https://www.facebook.com/luuvantuandotcom"},{"icon":"youtube","ten":"YouTube @luuvantuandotcom","url":"https://www.youtube.com/@luuvantuandotcom"},{"icon":"tiktok","ten":"TikTok @luuvantuandotcom","url":"https://www.tiktok.com/@luuvantuandotcom"},{"icon":"instagram","ten":"Instagram @luuvantuandotcom","url":"https://www.instagram.com/luuvantuandotcom"},{"icon":"threads","ten":"Threads @luuvantuandotcom","url":"https://www.threads.com/@luuvantuandotcom"},{"icon":"x","ten":"X @luuvantuan_com","url":"https://x.com/luuvantuan_com"},{"icon":"linkedin","ten":"LinkedIn @luuvantuan","url":"https://www.linkedin.com/in/luuvantuan"},{"icon":"shop","ten":"Shop LVT shop.luuvantuan.com","url":"https://shop.luuvantuan.com"},{"icon":"zalo","ten":"Zalo 0982310892","url":"https://zalo.me/0982310892"}],"nhan":"Theo dõi:"}]]}]}],["$","$L17",null,{}],["$","$L18",null,{}],["$","$L19",null,{}],["$","script",null,{"type":"application/json","id":"cau-cua-anh","dangerouslySetInnerHTML":{"__html":"{\"cau\":[],\"rieng\":false}"}}],["$","$L1a",null,{}]]}]]}]]}],"p":"$@1b","v":null,"s":"$1c"},"c":"$Q1d"},"h":{"r":["$","$1","h",{"children":[null,["$","$L2e",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L30",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$31",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Hàng ha, ma, ya, ra, wa · Tiếng Nhật: Hiragana và Katakana | Học cùng Tuấn"}],["$","meta","1",{"name":"description","content":"Hoàn thành 46 chữ Hiragana cơ bản."}],["$","meta","2",{"name":"application-name","content":"Học cùng Tuấn"}],"$L32","$L33","$L34"]}]}],null]}],null]}],"p":"$@35","v":null,"s":"$1c"}},"a":"$@36","u":"$@37","b":"SeWKk7tbV2BYhxuB1fnZb"}
-38:I[590,["$2","$3","$4","$5","$6","$7","$9","$a","$b","$c"],"default"]
-39:I[97367,["$2","$3","$4","$5","$6","$7"],"OutletBoundary"]
-3b:I[27201,["$2","$3","$4","$5","$6","$7"],"IconMark"]
-23:["$","h1",null,{"children":["Bài"," ",3,": ","Hàng ha, ma, ya, ra, wa"]}]
-24:["$","p",null,{"className":"muted","children":"Hoàn thành 46 chữ Hiragana cơ bản."}]
-25:["$","$L38",null,{"slug":"nhat-k47-3-hang-ha-ma-ya-ra-wa","courseSlug":"tieng-nhat-hiragana-va-katakana","title":"Bài 3: Hàng ha, ma, ya, ra, wa","courseName":"Tiếng Nhật: Hiragana và Katakana","shortTitle":"Hàng ha, ma, ya, ra, wa","slugs":["nhat-k47-1-phat-am-hang-a-ka","nhat-k47-2-hang-sa-ta-na","nhat-k47-3-hang-ha-ma-ya-ra-wa","nhat-k47-4-am-duc-am-ghep","nhat-k47-5-katakana-1","nhat-k47-6-katakana-2"],"courseHref":"/khoa/tieng-nhat-hiragana-va-katakana/","isLast":false,"lang":"tieng-nhat"}]
-26:["$","nav",null,{"className":"gt-prevnext","children":[["$","$Ld",null,{"className":"btn ghost","href":"/posts/nhat-k47-2-hang-sa-ta-na/","children":["← ","Bài"," ",2]}],["$","$Ld",null,{"className":"btn","href":"/posts/nhat-k47-4-am-duc-am-ghep/","children":["Bài"," ",4," →"]}]]}]
-27:["$","script","script-0",{"src":"/_next/static/chunks/2x0d5qsyswqhf.js","async":true}]
-28:["$","script","script-1",{"src":"/_next/static/chunks/267cghra8gdse.js","async":true}]
-29:["$","script","script-2",{"src":"/_next/static/chunks/0yoyejmq5mblt.js","async":true}]
-2a:["$","script","script-3",{"src":"/_next/static/chunks/3p7x8ykkv3_o8.js","async":true}]
-2b:["$","$L39",null,{"children":["$","$31",null,{"name":"Next.MetadataOutlet","children":"$@3a"}]}]
-32:["$","link","3",{"rel":"icon","href":"/icons/icon-192.png"}]
-33:["$","link","4",{"rel":"apple-touch-icon","href":"/icons/apple-180.png"}]
-34:["$","$L3b","5",{}]
-1c:300
-3a:null
-37:true
-1c:C
-36:0
-21:"$undefined"
-1e:"$undefined"
-1b:"$undefined"
-35:"$undefined"
-2c:"$undefined"
+1d:X
+20:X
+20:C
+23:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","div",null,{"className":"wrap gt-page gt-lesson area-ngoai-ngu gt-lang-tieng-nhat","children":[["$","p",null,{"className":"small","children":["$","$Ld",null,{"href":"/khoa/tieng-nhat-hiragana-va-katakana/","children":["← ","Tiếng Nhật: Hiragana và Katakana"]}]}],"$L24","$L25","$L26","$L27"]}],["$L28","$L29","$L2a","$L2b"],"$L2c"]}],"p":"$@2d","v":null,"s":"$1d"}}]]
+21:[["children",{"s":{"n":"slug","t":"d","k":"nhat-k47-3-hang-ha-ma-ya-ra-wa","s":[]},"h":65632,"d":{"r":["$","$1","c",{"children":[null,["$","$L12",null,{"parallelRouterKey":"children","template":["$","$L13",null,{}]}]]}],"p":"$@22","v":"$20","s":"$1d"},"c":"$Q23"}]]
+1e:[["children",{"s":"posts","h":131168,"d":{"r":["$","$1","c",{"children":[null,["$","$L12",null,{"parallelRouterKey":"children","template":["$","$L13",null,{}]}]]}],"p":"$@1f","v":"$20","s":"$1d"},"c":"$Q21"}]]
+0:{"t":{"t":{"s":"","h":131152,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2qut91fl4j7qn.css","precedence":"next"}],["$","link","1",{"rel":"stylesheet","href":"/_next/static/chunks/3e_i34e5rzdow.css","precedence":"next"}],["$","script","script-0",{"src":"/_next/static/chunks/2z2vo1lybdy_3.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/2t-3uhg1pvzdb.js","async":true}],["$","script","script-2",{"src":"/_next/static/chunks/26uzivoqv6d41.js","async":true}],["$","script","script-3",{"src":"/_next/static/chunks/3tlr34k5j8nii.js","async":true}],["$","script","script-4",{"src":"/_next/static/chunks/41mlcq6rqctf5.js","async":true}],["$","script","script-5",{"src":"/_next/static/chunks/029j7cf7sz3-b.js","async":true}]],["$","html",null,{"lang":"vi","suppressHydrationWarning":true,"children":[["$","head",null,{"children":["$","script",null,{"dangerouslySetInnerHTML":{"__html":"try{var t=localStorage.getItem(\"theme\");if(!t)t=matchMedia(\"(prefers-color-scheme: dark)\").matches?\"dark\":\"light\";document.documentElement.dataset.theme=t}catch(e){}"}}]}],["$","body",null,{"children":[["$","$L8",null,{"id":"google-tag-manager","strategy":"afterInteractive","children":"(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s);j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-PMQ7QDZH');"}],["$","header",null,{"className":"top","children":["$","div",null,{"className":"wrap","children":[["$","$Ld",null,{"href":"/","className":"logo","children":"Học cùng Tuấn"}],["$","$Le",null,{"children":[["$","$Ld",null,{"href":"/truong-hoc/","children":"🏫 Trường học"}],["$","$Ld",null,{"href":"/lo-luyen/","children":"🔥 Lò luyện"}],["$","$Ld",null,{"href":"/cau-lac-bo/","children":"🌏 Câu lạc bộ"}],["$","$Ld",null,{"href":"/lop-gia-toc/","children":"🚀 Lớp gia tốc"}],["$","$Ld",null,{"href":"/on-tap/","children":"🔁 Ôn tập"}],["$","$Ld",null,{"href":"/vuon/","children":"🌳 Vườn"}],["$","$Lf",null,{}]]}],["$","$L10",null,{}],["$","$L11",null,{}]]}]}],["$","main",null,{"children":["$","$L12",null,{"parallelRouterKey":"children","template":["$","$L13",null,{}],"notFound":[["$","div",null,{"className":"wrap gt-page","children":[["$","$L15",null,{}],["$","h1",null,{"children":"Không tìm thấy trang"}],["$","p",null,{"className":"muted","children":["Trang này không có hoặc đã đổi chỗ. ",["$","$Ld",null,{"href":"/","children":"Về trang chủ"}]]}]]}],[]]}]}],["$","footer",null,{"children":["$","div",null,{"className":"wrap gt-foot","children":[["$","span",null,{"children":["© ",2026," ","Học cùng Tuấn"," · ",["$","$Ld",null,{"href":"/mien-tru-trach-nhiem/","children":"Miễn trừ trách nhiệm"}]]}],["$","$L16",null,{"ds":[{"icon":"home","ten":"Trang chủ luuvantuan.com","url":"https://luuvantuan.com"},{"icon":"facebook","ten":"Facebook @luuvantuandotcom","url":"https://www.facebook.com/luuvantuandotcom"},{"icon":"youtube","ten":"YouTube @luuvantuandotcom","url":"https://www.youtube.com/@luuvantuandotcom"},{"icon":"tiktok","ten":"TikTok @luuvantuandotcom","url":"https://www.tiktok.com/@luuvantuandotcom"},{"icon":"instagram","ten":"Instagram @luuvantuandotcom","url":"https://www.instagram.com/luuvantuandotcom"},{"icon":"threads","ten":"Threads @luuvantuandotcom","url":"https://www.threads.com/@luuvantuandotcom"},{"icon":"x","ten":"X @luuvantuan_com","url":"https://x.com/luuvantuan_com"},{"icon":"linkedin","ten":"LinkedIn @luuvantuan","url":"https://www.linkedin.com/in/luuvantuan"},{"icon":"shop","ten":"Shop LVT shop.luuvantuan.com","url":"https://shop.luuvantuan.com"},{"icon":"zalo","ten":"Zalo 0982310892","url":"https://zalo.me/0982310892"}],"nhan":"Theo dõi:"}]]}]}],["$","$L17",null,{}],["$","$L18",null,{}],["$","$L19",null,{}],["$","$L1a",null,{}],["$","script",null,{"type":"application/json","id":"cau-cua-anh","dangerouslySetInnerHTML":{"__html":"{\"cau\":[],\"rieng\":false}"}}],["$","$L1b",null,{}]]}]]}]]}],"p":"$@1c","v":null,"s":"$1d"},"c":"$Q1e"},"h":{"r":["$","$1","h",{"children":[null,["$","$L2f",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L31",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$32",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Hàng ha, ma, ya, ra, wa · Tiếng Nhật: Hiragana và Katakana | Học cùng Tuấn"}],["$","meta","1",{"name":"description","content":"Hoàn thành 46 chữ Hiragana cơ bản."}],["$","meta","2",{"name":"application-name","content":"Học cùng Tuấn"}],"$L33","$L34","$L35"]}]}],null]}],null]}],"p":"$@36","v":null,"s":"$1d"}},"a":"$@37","u":"$@38","b":"CFmFt9b1G79EQazND9P_k"}
+39:I[590,["$2","$3","$4","$5","$6","$7","$9","$a","$b","$c"],"default"]
+3a:I[97367,["$2","$3","$4","$5","$6","$7"],"OutletBoundary"]
+3c:I[27201,["$2","$3","$4","$5","$6","$7"],"IconMark"]
+24:["$","h1",null,{"children":["Bài"," ",3,": ","Hàng ha, ma, ya, ra, wa"]}]
+25:["$","p",null,{"className":"muted","children":"Hoàn thành 46 chữ Hiragana cơ bản."}]
+26:["$","$L39",null,{"slug":"nhat-k47-3-hang-ha-ma-ya-ra-wa","courseSlug":"tieng-nhat-hiragana-va-katakana","title":"Bài 3: Hàng ha, ma, ya, ra, wa","courseName":"Tiếng Nhật: Hiragana và Katakana","shortTitle":"Hàng ha, ma, ya, ra, wa","slugs":["nhat-k47-1-phat-am-hang-a-ka","nhat-k47-2-hang-sa-ta-na","nhat-k47-3-hang-ha-ma-ya-ra-wa","nhat-k47-4-am-duc-am-ghep","nhat-k47-5-katakana-1","nhat-k47-6-katakana-2"],"courseHref":"/khoa/tieng-nhat-hiragana-va-katakana/","isLast":false,"lang":"tieng-nhat"}]
+27:["$","nav",null,{"className":"gt-prevnext","children":[["$","$Ld",null,{"className":"btn ghost","href":"/posts/nhat-k47-2-hang-sa-ta-na/","children":["← ","Bài"," ",2]}],["$","$Ld",null,{"className":"btn","href":"/posts/nhat-k47-4-am-duc-am-ghep/","children":["Bài"," ",4," →"]}]]}]
+28:["$","script","script-0",{"src":"/_next/static/chunks/2x0d5qsyswqhf.js","async":true}]
+29:["$","script","script-1",{"src":"/_next/static/chunks/267cghra8gdse.js","async":true}]
+2a:["$","script","script-2",{"src":"/_next/static/chunks/0w8tkhs-_mcef.js","async":true}]
+2b:["$","script","script-3",{"src":"/_next/static/chunks/3p7x8ykkv3_o8.js","async":true}]
+2c:["$","$L3a",null,{"children":["$","$32",null,{"name":"Next.MetadataOutlet","children":"$@3b"}]}]
+33:["$","link","3",{"rel":"icon","href":"/icons/icon-192.png"}]
+34:["$","link","4",{"rel":"apple-touch-icon","href":"/icons/apple-180.png"}]
+35:["$","$L3c","5",{}]
+1d:300
+3b:null
+38:true
+1d:C
+37:0
+22:"$undefined"
+1f:"$undefined"
+1c:"$undefined"
+36:"$undefined"
+2d:"$undefined"
