@@ -1,67 +1,69 @@
 1:"$Sreact.fragment"
-2:"/_next/static/chunks/2z2vo1lybdy_3.js"
+2:"/_next/static/chunks/3qfy96eoyh-ek.js"
 3:"/_next/static/chunks/2t-3uhg1pvzdb.js"
-4:"/_next/static/chunks/26uzivoqv6d41.js"
+4:"/_next/static/chunks/2z2vo1lybdy_3.js"
 5:"/_next/static/chunks/3tlr34k5j8nii.js"
-6:"/_next/static/chunks/41mlcq6rqctf5.js"
+6:"/_next/static/chunks/1dj0twketcfs_.js"
 7:"/_next/static/chunks/029j7cf7sz3-b.js"
-8:I[79520,["$2","$3","$4","$5","$6","$7"],""]
-9:"/_next/static/chunks/23vbwzye7nhrp.js"
-a:"/_next/static/chunks/305e0p3zvuuqk.js"
-b:I[22016,["$2","$3","$4","$5","$6","$7","$9","$a"],""]
-c:I[65617,["$2","$3","$4","$5","$6","$7"],"default"]
-d:I[8366,["$2","$3","$4","$5","$6","$7"],"default"]
-e:I[13567,["$2","$3","$4","$5","$6","$7"],"default"]
-f:I[62474,["$2","$3","$4","$5","$6","$7"],"default"]
-10:I[39756,["$2","$3","$4","$5","$6","$7"],"default"]
-11:I[37457,["$2","$3","$4","$5","$6","$7"],"default"]
-12:"/_next/static/chunks/1c9kst75mglia.js"
-13:I[49135,["$2","$3","$4","$5","$6","$7","$12"],"default"]
-14:I[73951,["$2","$3","$4","$5","$6","$7"],"default"]
-15:I[10867,["$2","$3","$4","$5","$6","$7"],"default"]
-16:I[99787,["$2","$3","$4","$5","$6","$7"],"default"]
-17:I[60717,["$2","$3","$4","$5","$6","$7"],"default"]
-18:I[95840,["$2","$3","$4","$5","$6","$7"],"default"]
-19:I[93517,["$2","$3","$4","$5","$6","$7"],"default"]
-2a:"ViewportBoundary"
-2b:I[97367,["$2","$3","$4","$5","$6","$7"],"$2a"]
-2c:"MetadataBoundary"
-2d:I[97367,["$2","$3","$4","$5","$6","$7"],"$2c"]
-2e:"$Sreact.suspense"
+8:"/_next/static/chunks/2_b9fch0wdc8k.js"
+9:I[79520,["$2","$3","$4","$5","$6","$7","$8"],""]
+a:"/_next/static/chunks/23vbwzye7nhrp.js"
+b:"/_next/static/chunks/305e0p3zvuuqk.js"
+c:I[22016,["$2","$3","$4","$5","$6","$7","$8","$a","$b"],""]
+d:I[65617,["$2","$3","$4","$5","$6","$7","$8"],"default"]
+e:I[8366,["$2","$3","$4","$5","$6","$7","$8"],"default"]
+f:I[13567,["$2","$3","$4","$5","$6","$7","$8"],"default"]
+10:I[62474,["$2","$3","$4","$5","$6","$7","$8"],"default"]
+11:I[39756,["$2","$3","$4","$5","$6","$7","$8"],"default"]
+12:I[37457,["$2","$3","$4","$5","$6","$7","$8"],"default"]
+13:"/_next/static/chunks/1c9kst75mglia.js"
+14:I[49135,["$2","$3","$4","$5","$6","$7","$8","$13"],"default"]
+15:I[73951,["$2","$3","$4","$5","$6","$7","$8"],"default"]
+16:I[10867,["$2","$3","$4","$5","$6","$7","$8"],"default"]
+17:I[99787,["$2","$3","$4","$5","$6","$7","$8"],"default"]
+18:I[60717,["$2","$3","$4","$5","$6","$7","$8"],"default"]
+19:I[95840,["$2","$3","$4","$5","$6","$7","$8"],"default"]
+1a:I[93517,["$2","$3","$4","$5","$6","$7","$8"],"default"]
+2c:"ViewportBoundary"
+2d:I[97367,["$2","$3","$4","$5","$6","$7","$8"],"$2c"]
+2e:"MetadataBoundary"
+2f:I[97367,["$2","$3","$4","$5","$6","$7","$8"],"$2e"]
+30:"$Sreact.suspense"
 :HL["/_next/static/chunks/2qut91fl4j7qn.css","style"]
-:HL["/_next/static/chunks/3e_i34e5rzdow.css","style"]
-1b:X
-1e:X
-1e:C
-21:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","div",null,{"className":"wrap gt-page area-ngoai-ngu gt-lang-tieng-thai","children":[["$","p",null,{"className":"small","children":["$","$Lb",null,{"href":"/cau-lac-bo/tieng-thai/","children":["← ","Câu lạc bộ"]}]}],"$L22","$L23","$L24","$L25"]}],["$L26","$L27"],"$L28"]}],"p":"$@29","v":null,"s":"$1b"}}]]
-1f:[["children",{"s":{"n":"slug","t":"d","k":"tieng-thai-tu-con-so-0","s":[]},"h":65632,"d":{"r":["$","$1","c",{"children":[null,["$","$L10",null,{"parallelRouterKey":"children","template":["$","$L11",null,{}]}]]}],"p":"$@20","v":"$1e","s":"$1b"},"c":"$Q21"}]]
-1c:[["children",{"s":"khoa","h":131168,"d":{"r":["$","$1","c",{"children":[null,["$","$L10",null,{"parallelRouterKey":"children","template":["$","$L11",null,{}]}]]}],"p":"$@1d","v":"$1e","s":"$1b"},"c":"$Q1f"}]]
-0:{"t":{"t":{"s":"","h":131152,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2qut91fl4j7qn.css","precedence":"next"}],["$","link","1",{"rel":"stylesheet","href":"/_next/static/chunks/3e_i34e5rzdow.css","precedence":"next"}],["$","script","script-0",{"src":"/_next/static/chunks/2z2vo1lybdy_3.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/2t-3uhg1pvzdb.js","async":true}],["$","script","script-2",{"src":"/_next/static/chunks/26uzivoqv6d41.js","async":true}],["$","script","script-3",{"src":"/_next/static/chunks/3tlr34k5j8nii.js","async":true}],["$","script","script-4",{"src":"/_next/static/chunks/41mlcq6rqctf5.js","async":true}],["$","script","script-5",{"src":"/_next/static/chunks/029j7cf7sz3-b.js","async":true}]],["$","html",null,{"lang":"vi","suppressHydrationWarning":true,"children":[["$","head",null,{"children":["$","script",null,{"dangerouslySetInnerHTML":{"__html":"try{var t=localStorage.getItem(\"theme\");if(!t)t=matchMedia(\"(prefers-color-scheme: dark)\").matches?\"dark\":\"light\";document.documentElement.dataset.theme=t}catch(e){}"}}]}],["$","body",null,{"children":[["$","$L8",null,{"id":"google-tag-manager","strategy":"afterInteractive","children":"(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s);j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-PMQ7QDZH');"}],["$","header",null,{"className":"top","children":["$","div",null,{"className":"wrap","children":[["$","$Lb",null,{"href":"/","className":"logo","children":"Học cùng Tuấn"}],["$","$Lc",null,{"children":[["$","$Lb",null,{"href":"/truong-hoc/","children":"🏫 Trường học"}],["$","$Lb",null,{"href":"/lo-luyen/","children":"🔥 Lò luyện"}],["$","$Lb",null,{"href":"/cau-lac-bo/","children":"🌏 Câu lạc bộ"}],["$","$Lb",null,{"href":"/lop-gia-toc/","children":"🚀 Lớp gia tốc"}],["$","$Lb",null,{"href":"/on-tap/","children":"🔁 Ôn tập"}],["$","$Lb",null,{"href":"/vuon/","children":"🌳 Vườn"}],["$","$Ld",null,{}]]}],["$","$Le",null,{}],["$","$Lf",null,{}]]}]}],["$","main",null,{"children":["$","$L10",null,{"parallelRouterKey":"children","template":["$","$L11",null,{}],"notFound":[["$","div",null,{"className":"wrap gt-page","children":[["$","$L13",null,{}],["$","h1",null,{"children":"Không tìm thấy trang"}],["$","p",null,{"className":"muted","children":["Trang này không có hoặc đã đổi chỗ. ",["$","$Lb",null,{"href":"/","children":"Về trang chủ"}]]}]]}],[]]}]}],["$","footer",null,{"children":["$","div",null,{"className":"wrap gt-foot","children":[["$","span",null,{"children":["© ",2026," ","Học cùng Tuấn"," · ",["$","$Lb",null,{"href":"/mien-tru-trach-nhiem/","children":"Miễn trừ trách nhiệm"}]]}],["$","$L14",null,{"ds":[{"icon":"home","ten":"Trang chủ luuvantuan.com","url":"https://luuvantuan.com"},{"icon":"facebook","ten":"Facebook @luuvantuandotcom","url":"https://www.facebook.com/luuvantuandotcom"},{"icon":"youtube","ten":"YouTube @luuvantuandotcom","url":"https://www.youtube.com/@luuvantuandotcom"},{"icon":"tiktok","ten":"TikTok @luuvantuandotcom","url":"https://www.tiktok.com/@luuvantuandotcom"},{"icon":"instagram","ten":"Instagram @luuvantuandotcom","url":"https://www.instagram.com/luuvantuandotcom"},{"icon":"threads","ten":"Threads @luuvantuandotcom","url":"https://www.threads.com/@luuvantuandotcom"},{"icon":"x","ten":"X @luuvantuan_com","url":"https://x.com/luuvantuan_com"},{"icon":"linkedin","ten":"LinkedIn @luuvantuan","url":"https://www.linkedin.com/in/luuvantuan"},{"icon":"shop","ten":"Shop LVT shop.luuvantuan.com","url":"https://shop.luuvantuan.com"},{"icon":"zalo","ten":"Zalo 0982310892","url":"https://zalo.me/0982310892"}],"nhan":"Theo dõi:"}]]}]}],["$","$L15",null,{}],["$","$L16",null,{}],["$","$L17",null,{}],["$","$L18",null,{}],["$","script",null,{"type":"application/json","id":"cau-cua-anh","dangerouslySetInnerHTML":{"__html":"{\"cau\":[],\"rieng\":false}"}}],["$","$L19",null,{}]]}]]}]]}],"p":"$@1a","v":null,"s":"$1b"},"c":"$Q1c"},"h":{"r":["$","$1","h",{"children":[null,["$","$L2b",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L2d",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$2e",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Tiếng Thái từ con số 0 | Học cùng Tuấn"}],["$","meta","1",{"name":"description","content":"Nhập môn tiếng Thái cho người Việt: 5 thanh điệu, chào hỏi, số đếm, mẫu câu, gọi món và hỏi đường."}],"$L2f","$L30","$L31","$L32"]}]}],null]}],null]}],"p":"$@33","v":null,"s":"$1b"}},"a":"$@34","u":"$@35","b":"gNuk59P96Ih2w8c9WD5Qb"}
-36:I[64150,["$2","$3","$4","$5","$6","$7","$9","$a"],"default"]
-37:I[17875,["$2","$3","$4","$5","$6","$7","$9","$a"],"CourseToolLinks"]
-38:I[79544,["$2","$3","$4","$5","$6","$7","$9","$a"],"CourseAdmin"]
-39:I[79544,["$2","$3","$4","$5","$6","$7","$9","$a"],"Sortable"]
-3a:I[79544,["$2","$3","$4","$5","$6","$7","$9","$a"],"AddLesson"]
-3b:I[97367,["$2","$3","$4","$5","$6","$7"],"OutletBoundary"]
-3d:I[27201,["$2","$3","$4","$5","$6","$7"],"IconMark"]
-22:["$","section",null,{"className":"gt-hero","children":[false,["$","h1",null,{"children":"Tiếng Thái từ con số 0"}],["$","p",null,{"className":"muted","children":"Nhập môn tiếng Thái cho người Việt: 5 thanh điệu, chào hỏi, số đếm, mẫu câu, gọi món và hỏi đường."}],["$","$Lb",null,{"className":"btn","href":"/posts/tha-k42-1-phat-am-thanh-dieu/","children":"Bắt đầu học"}],["$","$L36",null,{"slugs":["tha-k42-1-phat-am-thanh-dieu","tha-k42-2-chao-hoi-gioi-thieu","tha-k42-3-so-dem-mua-sam","tha-k42-4-mau-cau-co-ban","tha-k42-5-goi-mon","tha-k42-6-hoi-duong-khan-cap"]}],["$","$L37",null,{"slug":"tieng-thai-tu-con-so-0","school":false}]]}]
-23:["$","$L38",null,{"slug":"tieng-thai-tu-con-so-0","name":"Tiếng Thái từ con số 0","subtitle":"Nhập môn tiếng Thái cho người Việt: 5 thanh điệu, chào hỏi, số đếm, mẫu câu, gọi món và hỏi đường.","image":"","hidden":false}]
-24:["$","section",null,{"className":"gt-section","children":[["$","h2",null,{"children":"Em sẽ học được"}],["$","ul",null,{"className":"gt-learn","children":[["$","li","0",{"children":"Đọc phiên âm, phân biệt 5 thanh và nguyên âm dài ngắn"}],["$","li","1",{"children":"Chào hỏi, cảm ơn, xin lỗi, tự giới thiệu"}],["$","li","2",{"children":"Đếm số, hỏi giá và xin bớt ở chợ"}],["$","li","3",{"children":"Bốn mẫu câu cơ bản: kể, phủ định, hỏi có hay không, hỏi gì và ở đâu"}],["$","li","4",{"children":"Gọi món, dặn ít cay, tính tiền"}],["$","li","5",{"children":"Hỏi đường, đi taxi và gọi trợ giúp khi khẩn cấp"}]]}]]}]
-25:["$","section",null,{"className":"gt-section","children":[["$","h2",null,{"children":"Các bài học (6)"}],["$","$L39",null,{"listKey":"khoa:tieng-thai-tu-con-so-0","ids":["tha-k42-1-phat-am-thanh-dieu","tha-k42-2-chao-hoi-gioi-thieu","tha-k42-3-so-dem-mua-sam","tha-k42-4-mau-cau-co-ban","tha-k42-5-goi-mon","tha-k42-6-hoi-duong-khan-cap"],"as":"ol","className":"gt-lessons","numberBase":1,"children":[["$","li","tha-k42-1-phat-am-thanh-dieu",{"children":["$","$Lb",null,{"href":"/posts/tha-k42-1-phat-am-thanh-dieu/","children":[["$","span",null,{"className":"gt-step","children":["Bài"," ",1]}],["$","span",null,{"children":"Phát âm và 5 thanh điệu"}]]}]}],["$","li","tha-k42-2-chao-hoi-gioi-thieu",{"children":["$","$Lb",null,{"href":"/posts/tha-k42-2-chao-hoi-gioi-thieu/","children":[["$","span",null,{"className":"gt-step","children":["Bài"," ",2]}],["$","span",null,{"children":"Chào hỏi và giới thiệu bản thân"}]]}]}],["$","li","tha-k42-3-so-dem-mua-sam",{"children":["$","$Lb",null,{"href":"/posts/tha-k42-3-so-dem-mua-sam/","children":[["$","span",null,{"className":"gt-step","children":["Bài"," ",3]}],["$","span",null,{"children":"Số đếm, hỏi giá và mua sắm"}]]}]}],["$","li","tha-k42-4-mau-cau-co-ban",{"children":["$","$Lb",null,{"href":"/posts/tha-k42-4-mau-cau-co-ban/","children":[["$","span",null,{"className":"gt-step","children":["Bài"," ",4]}],["$","span",null,{"children":"Bốn mẫu câu cơ bản"}]]}]}],["$","li","tha-k42-5-goi-mon",{"children":["$","$Lb",null,{"href":"/posts/tha-k42-5-goi-mon/","children":[["$","span",null,{"className":"gt-step","children":["Bài"," ",5]}],["$","span",null,{"children":"Gọi món ăn"}]]}]}],["$","li","tha-k42-6-hoi-duong-khan-cap",{"children":["$","$Lb",null,{"href":"/posts/tha-k42-6-hoi-duong-khan-cap/","children":[["$","span",null,{"className":"gt-step","children":["Bài"," ",6]}],["$","span",null,{"children":"Hỏi đường, đi lại và khi khẩn cấp"}]]}]}]]}],["$","$L3a",null,{"courseNo":42,"courseName":"Tiếng Thái từ con số 0","courseSlug":"tieng-thai-tu-con-so-0","nextNo":7}]]}]
-26:["$","script","script-0",{"src":"/_next/static/chunks/23vbwzye7nhrp.js","async":true}]
-27:["$","script","script-1",{"src":"/_next/static/chunks/305e0p3zvuuqk.js","async":true}]
-28:["$","$L3b",null,{"children":["$","$2e",null,{"name":"Next.MetadataOutlet","children":"$@3c"}]}]
-2f:["$","meta","2",{"name":"application-name","content":"Học cùng Tuấn"}]
-30:["$","link","3",{"rel":"icon","href":"/icons/icon-192.png"}]
-31:["$","link","4",{"rel":"apple-touch-icon","href":"/icons/apple-180.png"}]
-32:["$","$L3d","5",{}]
-1b:300
-3c:null
-35:true
-1b:C
-34:0
-20:"$undefined"
-1d:"$undefined"
-1a:"$undefined"
-33:"$undefined"
-29:"$undefined"
+:HL["/_next/static/chunks/1l5_w7q8-tf3t.css","style"]
+1c:X
+1f:X
+1f:C
+22:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","div",null,{"className":"wrap gt-page area-ngoai-ngu gt-lang-tieng-thai","children":["$L23","$L24","$L25","$L26","$L27"]}],["$L28","$L29"],"$L2a"]}],"p":"$@2b","v":null,"s":"$1c"}}]]
+20:[["children",{"s":{"n":"slug","t":"d","k":"tieng-thai-tu-con-so-0","s":[]},"h":65632,"d":{"r":["$","$1","c",{"children":[null,["$","$L11",null,{"parallelRouterKey":"children","template":["$","$L12",null,{}]}]]}],"p":"$@21","v":"$1f","s":"$1c"},"c":"$Q22"}]]
+1d:[["children",{"s":"khoa","h":131168,"d":{"r":["$","$1","c",{"children":[null,["$","$L11",null,{"parallelRouterKey":"children","template":["$","$L12",null,{}]}]]}],"p":"$@1e","v":"$1f","s":"$1c"},"c":"$Q20"}]]
+0:{"t":{"t":{"s":"","h":131152,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2qut91fl4j7qn.css","precedence":"next"}],["$","link","1",{"rel":"stylesheet","href":"/_next/static/chunks/1l5_w7q8-tf3t.css","precedence":"next"}],["$","script","script-0",{"src":"/_next/static/chunks/3qfy96eoyh-ek.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/2t-3uhg1pvzdb.js","async":true}],["$","script","script-2",{"src":"/_next/static/chunks/2z2vo1lybdy_3.js","async":true}],["$","script","script-3",{"src":"/_next/static/chunks/3tlr34k5j8nii.js","async":true}],["$","script","script-4",{"src":"/_next/static/chunks/1dj0twketcfs_.js","async":true}],["$","script","script-5",{"src":"/_next/static/chunks/029j7cf7sz3-b.js","async":true}],["$","script","script-6",{"src":"/_next/static/chunks/2_b9fch0wdc8k.js","async":true}]],["$","html",null,{"lang":"vi","suppressHydrationWarning":true,"children":[["$","head",null,{"children":["$","script",null,{"dangerouslySetInnerHTML":{"__html":"try{var t=localStorage.getItem(\"theme\");if(!t)t=matchMedia(\"(prefers-color-scheme: dark)\").matches?\"dark\":\"light\";document.documentElement.dataset.theme=t}catch(e){}"}}]}],["$","body",null,{"children":[["$","$L9",null,{"id":"google-tag-manager","strategy":"afterInteractive","children":"(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s);j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-PMQ7QDZH');"}],["$","header",null,{"className":"top","children":["$","div",null,{"className":"wrap","children":[["$","$Lc",null,{"href":"/","className":"logo","children":"Học cùng Tuấn"}],["$","$Ld",null,{"children":[["$","$Lc",null,{"href":"/truong-hoc/","children":"🏫 Trường học"}],["$","$Lc",null,{"href":"/lo-luyen/","children":"🔥 Lò luyện"}],["$","$Lc",null,{"href":"/cau-lac-bo/","children":"🌏 Câu lạc bộ"}],["$","$Lc",null,{"href":"/lop-gia-toc/","children":"🚀 Lớp gia tốc"}],["$","$Lc",null,{"href":"/on-tap/","children":"🔁 Ôn tập"}],["$","$Lc",null,{"href":"/vuon/","children":"🌳 Vườn"}],["$","$Le",null,{}]]}],["$","$Lf",null,{}],["$","$L10",null,{}]]}]}],["$","main",null,{"children":["$","$L11",null,{"parallelRouterKey":"children","template":["$","$L12",null,{}],"notFound":[["$","div",null,{"className":"wrap gt-page","children":[["$","$L14",null,{}],["$","h1",null,{"children":"Không tìm thấy trang"}],["$","p",null,{"className":"muted","children":["Trang này không có hoặc đã đổi chỗ. ",["$","$Lc",null,{"href":"/","children":"Về trang chủ"}]]}]]}],[]]}]}],["$","footer",null,{"children":["$","div",null,{"className":"wrap gt-foot","children":[["$","span",null,{"children":["© ",2026," ","Học cùng Tuấn"," · ",["$","$Lc",null,{"href":"/mien-tru-trach-nhiem/","children":"Miễn trừ trách nhiệm"}]]}],["$","$L15",null,{"ds":[{"icon":"home","ten":"Trang chủ luuvantuan.com","url":"https://luuvantuan.com"},{"icon":"facebook","ten":"Facebook @luuvantuandotcom","url":"https://www.facebook.com/luuvantuandotcom"},{"icon":"youtube","ten":"YouTube @luuvantuandotcom","url":"https://www.youtube.com/@luuvantuandotcom"},{"icon":"tiktok","ten":"TikTok @luuvantuandotcom","url":"https://www.tiktok.com/@luuvantuandotcom"},{"icon":"instagram","ten":"Instagram @luuvantuandotcom","url":"https://www.instagram.com/luuvantuandotcom"},{"icon":"threads","ten":"Threads @luuvantuandotcom","url":"https://www.threads.com/@luuvantuandotcom"},{"icon":"x","ten":"X @luuvantuan_com","url":"https://x.com/luuvantuan_com"},{"icon":"linkedin","ten":"LinkedIn @luuvantuan","url":"https://www.linkedin.com/in/luuvantuan"},{"icon":"shop","ten":"Shop LVT shop.luuvantuan.com","url":"https://shop.luuvantuan.com"},{"icon":"zalo","ten":"Zalo 0982310892","url":"https://zalo.me/0982310892"}],"nhan":"Theo dõi:"}]]}]}],["$","$L16",null,{}],["$","$L17",null,{}],["$","$L18",null,{}],["$","$L19",null,{}],["$","script",null,{"type":"application/json","id":"cau-cua-anh","dangerouslySetInnerHTML":{"__html":"{\"cau\":[],\"rieng\":false,\"an\":[]}"}}],["$","$L1a",null,{}]]}]]}]]}],"p":"$@1b","v":null,"s":"$1c"},"c":"$Q1d"},"h":{"r":["$","$1","h",{"children":[null,["$","$L2d",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L2f",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$30",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Tiếng Thái từ con số 0 | Học cùng Tuấn"}],["$","meta","1",{"name":"description","content":"Nhập môn tiếng Thái cho người Việt: 5 thanh điệu, chào hỏi, số đếm, mẫu câu, gọi món và hỏi đường."}],"$L31","$L32","$L33","$L34"]}]}],null]}],null]}],"p":"$@35","v":null,"s":"$1c"}},"a":"$@36","u":"$@37","b":"WMS6PJcwFuP6ITphvvNfJ"}
+38:I[64150,["$2","$3","$4","$5","$6","$7","$8","$a","$b"],"default"]
+39:I[17875,["$2","$3","$4","$5","$6","$7","$8","$a","$b"],"CourseToolLinks"]
+3a:I[79544,["$2","$3","$4","$5","$6","$7","$8","$a","$b"],"CourseAdmin"]
+3b:I[79544,["$2","$3","$4","$5","$6","$7","$8","$a","$b"],"Sortable"]
+3c:I[79544,["$2","$3","$4","$5","$6","$7","$8","$a","$b"],"AddLesson"]
+3d:I[97367,["$2","$3","$4","$5","$6","$7","$8"],"OutletBoundary"]
+3f:I[27201,["$2","$3","$4","$5","$6","$7","$8"],"IconMark"]
+23:["$","p",null,{"className":"small","children":["$","$Lc",null,{"href":"/cau-lac-bo/tieng-thai/","children":["← ","Câu lạc bộ"]}]}]
+24:["$","section",null,{"className":"gt-hero","children":[false,["$","h1",null,{"children":"Tiếng Thái từ con số 0"}],["$","p",null,{"className":"muted","children":"Nhập môn tiếng Thái cho người Việt: 5 thanh điệu, chào hỏi, số đếm, mẫu câu, gọi món và hỏi đường."}],["$","$Lc",null,{"className":"btn","href":"/posts/tha-k42-1-phat-am-thanh-dieu/","children":"Bắt đầu học"}],["$","$L38",null,{"slugs":["tha-k42-1-phat-am-thanh-dieu","tha-k42-2-chao-hoi-gioi-thieu","tha-k42-3-so-dem-mua-sam","tha-k42-4-mau-cau-co-ban","tha-k42-5-goi-mon","tha-k42-6-hoi-duong-khan-cap"]}],["$","$L39",null,{"slug":"tieng-thai-tu-con-so-0","school":false}]]}]
+25:["$","$L3a",null,{"slug":"tieng-thai-tu-con-so-0","name":"Tiếng Thái từ con số 0","subtitle":"Nhập môn tiếng Thái cho người Việt: 5 thanh điệu, chào hỏi, số đếm, mẫu câu, gọi món và hỏi đường.","image":"","hidden":false}]
+26:["$","section",null,{"className":"gt-section","children":[["$","h2",null,{"children":"Em sẽ học được"}],["$","ul",null,{"className":"gt-learn","children":[["$","li","0",{"children":"Đọc phiên âm, phân biệt 5 thanh và nguyên âm dài ngắn"}],["$","li","1",{"children":"Chào hỏi, cảm ơn, xin lỗi, tự giới thiệu"}],["$","li","2",{"children":"Đếm số, hỏi giá và xin bớt ở chợ"}],["$","li","3",{"children":"Bốn mẫu câu cơ bản: kể, phủ định, hỏi có hay không, hỏi gì và ở đâu"}],["$","li","4",{"children":"Gọi món, dặn ít cay, tính tiền"}],["$","li","5",{"children":"Hỏi đường, đi taxi và gọi trợ giúp khi khẩn cấp"}]]}]]}]
+27:["$","section",null,{"className":"gt-section","children":[["$","h2",null,{"children":"Các bài học (6)"}],["$","$L3b",null,{"listKey":"khoa:tieng-thai-tu-con-so-0","ids":["tha-k42-1-phat-am-thanh-dieu","tha-k42-2-chao-hoi-gioi-thieu","tha-k42-3-so-dem-mua-sam","tha-k42-4-mau-cau-co-ban","tha-k42-5-goi-mon","tha-k42-6-hoi-duong-khan-cap"],"as":"ol","className":"gt-lessons","numberBase":1,"children":[["$","li","tha-k42-1-phat-am-thanh-dieu",{"children":["$","$Lc",null,{"href":"/posts/tha-k42-1-phat-am-thanh-dieu/","children":[["$","span",null,{"className":"gt-step","children":["Bài"," ",1]}],["$","span",null,{"children":"Phát âm và 5 thanh điệu"}]]}]}],["$","li","tha-k42-2-chao-hoi-gioi-thieu",{"children":["$","$Lc",null,{"href":"/posts/tha-k42-2-chao-hoi-gioi-thieu/","children":[["$","span",null,{"className":"gt-step","children":["Bài"," ",2]}],["$","span",null,{"children":"Chào hỏi và giới thiệu bản thân"}]]}]}],["$","li","tha-k42-3-so-dem-mua-sam",{"children":["$","$Lc",null,{"href":"/posts/tha-k42-3-so-dem-mua-sam/","children":[["$","span",null,{"className":"gt-step","children":["Bài"," ",3]}],["$","span",null,{"children":"Số đếm, hỏi giá và mua sắm"}]]}]}],["$","li","tha-k42-4-mau-cau-co-ban",{"children":["$","$Lc",null,{"href":"/posts/tha-k42-4-mau-cau-co-ban/","children":[["$","span",null,{"className":"gt-step","children":["Bài"," ",4]}],["$","span",null,{"children":"Bốn mẫu câu cơ bản"}]]}]}],["$","li","tha-k42-5-goi-mon",{"children":["$","$Lc",null,{"href":"/posts/tha-k42-5-goi-mon/","children":[["$","span",null,{"className":"gt-step","children":["Bài"," ",5]}],["$","span",null,{"children":"Gọi món ăn"}]]}]}],["$","li","tha-k42-6-hoi-duong-khan-cap",{"children":["$","$Lc",null,{"href":"/posts/tha-k42-6-hoi-duong-khan-cap/","children":[["$","span",null,{"className":"gt-step","children":["Bài"," ",6]}],["$","span",null,{"children":"Hỏi đường, đi lại và khi khẩn cấp"}]]}]}]]}],["$","$L3c",null,{"courseNo":42,"courseName":"Tiếng Thái từ con số 0","courseSlug":"tieng-thai-tu-con-so-0","nextNo":7}]]}]
+28:["$","script","script-0",{"src":"/_next/static/chunks/23vbwzye7nhrp.js","async":true}]
+29:["$","script","script-1",{"src":"/_next/static/chunks/305e0p3zvuuqk.js","async":true}]
+2a:["$","$L3d",null,{"children":["$","$30",null,{"name":"Next.MetadataOutlet","children":"$@3e"}]}]
+31:["$","meta","2",{"name":"application-name","content":"Học cùng Tuấn"}]
+32:["$","link","3",{"rel":"icon","href":"/icons/icon-192.png"}]
+33:["$","link","4",{"rel":"apple-touch-icon","href":"/icons/apple-180.png"}]
+34:["$","$L3f","5",{}]
+1c:300
+3e:null
+37:true
+1c:C
+36:0
+21:"$undefined"
+1e:"$undefined"
+1b:"$undefined"
+35:"$undefined"
+2b:"$undefined"
