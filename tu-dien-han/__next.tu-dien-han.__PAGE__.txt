@@ -1,10 +1,10 @@
 2:"$Sreact.fragment"
 3:"/_next/static/chunks/289u5wwy3x0f7.js"
-4:"/_next/static/chunks/3b6_4_n5-uxzh.js"
-5:"/_next/static/chunks/0scnyqcvyx36l.js"
-6:"/_next/static/chunks/3tlr34k5j8nii.js"
+4:"/_next/static/chunks/2t-3uhg1pvzdb.js"
+5:"/_next/static/chunks/2z2vo1lybdy_3.js"
+6:"/_next/static/chunks/00q_kpdp3znc1.js"
 7:"/_next/static/chunks/3tcwcywyzyj_n.js"
-8:"/_next/static/chunks/00q_kpdp3znc1.js"
+8:"/_next/static/chunks/3tlr34k5j8nii.js"
 9:"/_next/static/chunks/1lc79e-76w4fx.js"
 a:I[39756,["$3","$4","$5","$6","$7","$8","$9"],"default"]
 b:I[37457,["$3","$4","$5","$6","$7","$8","$9"],"default"]
@@ -22,7 +22,7 @@ d:C
 e:X
 f:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","div",null,{"className":"wrap narrow","children":[["$","h1",null,{"children":"🇰🇷 Từ điển Hàn – Việt – Hàn"}],["$","p",null,{"className":"muted","children":"Gõ chữ Hàn (학교), phiên âm Latinh (hakgyo), tiếng Việt (nên có dấu) hoặc tiếng Anh. Động từ, tính từ gõ dạng từ điển (먹다); gõ dạng chia như 먹어요, 갑니다 thì từ điển thử đưa về dạng gốc."}],["$","$L11",null,{}],["$","p",null,{"className":"small muted","children":["Dữ liệu chính: Từ điển tiếng Hàn cơ bản (한국어기초사전) của Viện Quốc ngữ Hàn Quốc, giấy phép CC BY-SA 2.0 KR, có sẵn nghĩa tiếng Việt. Từ bổ sung lấy từ kengdic (MPL 2.0) và chỉ có nghĩa tiếng Anh. Âm Hán Việt suy từ chữ Hán nên với chữ nhiều âm có thể lệch. Phiên âm Latinh theo cách Romaja quốc ngữ. ",["$","a",null,{"href":"/tu-dien/LICENSE-krdict.txt","children":"Xem giấy phép"}],". Phát âm bằng giọng đọc có sẵn của trình duyệt."]}]]}],[["$","script","script-0",{"src":"/_next/static/chunks/0f5e4fy5hj_42.js","async":true}]],["$","$L12",null,{"children":["$","$13",null,{"name":"Next.MetadataOutlet","children":"$@14"}]}]]}],"p":"$@15","v":null,"s":"$e"}}]]
 1:[["children",{"s":"tu-dien-han","h":64,"d":{"r":["$","$2","c",{"children":[null,["$","$La",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@c","v":"$d","s":"$e"},"c":"$Qf"}]]
-0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L17",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L19",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$13",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Từ điển Hàn – Việt, Việt – Hàn | Học cùng Tuấn"}],["$","meta","1",{"name":"description","content":"Tra hai chiều Hàn ⇄ Việt: hangul, phát âm, phiên âm Latinh, chữ Hán và âm Hán Việt, cấp độ, nghĩa tiếng Việt và tiếng Anh, có nút nghe đọc."}],["$","meta","2",{"name":"application-name","content":"Học cùng Tuấn"}],["$","link","3",{"rel":"icon","href":"/icons/icon-192.png"}],["$","link","4",{"rel":"apple-touch-icon","href":"/icons/apple-180.png"}],["$","$L1a","5",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@1b","v":null,"s":"$e"}},"a":"$@1c","u":"$@1d","b":"hyy8gvlEovUj-42uQrwvE"}
+0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L17",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L19",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$13",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Từ điển Hàn – Việt, Việt – Hàn | Học cùng Tuấn"}],["$","meta","1",{"name":"description","content":"Tra hai chiều Hàn ⇄ Việt: hangul, phát âm, phiên âm Latinh, chữ Hán và âm Hán Việt, cấp độ, nghĩa tiếng Việt và tiếng Anh, có nút nghe đọc."}],["$","meta","2",{"name":"application-name","content":"Học cùng Tuấn"}],["$","link","3",{"rel":"icon","href":"/icons/icon-192.png"}],["$","link","4",{"rel":"apple-touch-icon","href":"/icons/apple-180.png"}],["$","$L1a","5",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@1b","v":null,"s":"$e"}},"a":"$@1c","u":"$@1d","b":"qzBbsnbFFMX6VDVkLZvbT"}
 14:null
 1d:true
 e:300
