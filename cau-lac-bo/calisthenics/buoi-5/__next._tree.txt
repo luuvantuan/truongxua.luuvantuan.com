@@ -1,7 +1,8 @@
-:HL["/_next/static/chunks/11yyqrgwx4kda.css","style"]
-:HL["/_next/static/chunks/0lgog5e58dgje.css","style"]
+:HL["/_next/static/chunks/1ulisqjkj69k4.css","style"]
+:HL["/_next/static/chunks/28f6c2ennp3pg.css","style"]
+:HL["/_next/static/media/baloo2_800_vi-s.p.3lsdhouzt_-w-.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 4:[["children",{"s":"__PAGE__","h":160}]]
 3:[["children",{"s":{"n":"buoi","t":"d","k":"buoi-5","s":[]},"h":65632,"c":"$Q4"}]]
 2:[["children",{"s":"calisthenics","h":131168,"c":"$Q3"}]]
 1:[["children",{"s":"cau-lac-bo","h":131136,"c":"$Q2"}]]
-0:{"b":"egJLoa9sPwRFBffHU06ZZ","t":{"t":{"s":"","h":131088,"c":"$Q1"}}}
+0:{"b":"hyy8gvlEovUj-42uQrwvE","t":{"t":{"s":"","h":131088,"c":"$Q1"}}}
