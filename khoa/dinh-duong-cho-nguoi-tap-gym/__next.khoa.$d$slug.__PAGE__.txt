@@ -1,70 +1,46 @@
-1:"$Sreact.fragment"
-2:"/_next/static/chunks/3qfy96eoyh-ek.js"
-3:"/_next/static/chunks/2t-3uhg1pvzdb.js"
-4:"/_next/static/chunks/2z2vo1lybdy_3.js"
-5:"/_next/static/chunks/3tlr34k5j8nii.js"
-6:"/_next/static/chunks/36sltkelt7h-u.js"
-7:"/_next/static/chunks/029j7cf7sz3-b.js"
-8:"/_next/static/chunks/2_b9fch0wdc8k.js"
-9:I[79520,["$2","$3","$4","$5","$6","$7","$8"],""]
-a:"/_next/static/chunks/23vbwzye7nhrp.js"
-b:"/_next/static/chunks/305e0p3zvuuqk.js"
-c:I[22016,["$2","$3","$4","$5","$6","$7","$8","$a","$b"],""]
-d:I[65617,["$2","$3","$4","$5","$6","$7","$8"],"default"]
-e:I[8366,["$2","$3","$4","$5","$6","$7","$8"],"default"]
-f:I[13567,["$2","$3","$4","$5","$6","$7","$8"],"default"]
-10:I[62474,["$2","$3","$4","$5","$6","$7","$8"],"default"]
-11:I[39756,["$2","$3","$4","$5","$6","$7","$8"],"default"]
-12:I[37457,["$2","$3","$4","$5","$6","$7","$8"],"default"]
-13:"/_next/static/chunks/1c9kst75mglia.js"
-14:I[49135,["$2","$3","$4","$5","$6","$7","$8","$13"],"default"]
-15:I[73951,["$2","$3","$4","$5","$6","$7","$8"],"default"]
-16:I[10867,["$2","$3","$4","$5","$6","$7","$8"],"default"]
-17:I[99787,["$2","$3","$4","$5","$6","$7","$8"],"default"]
-18:I[60717,["$2","$3","$4","$5","$6","$7","$8"],"default"]
-19:I[95840,["$2","$3","$4","$5","$6","$7","$8"],"default"]
-1a:I[93517,["$2","$3","$4","$5","$6","$7","$8"],"default"]
-2c:"ViewportBoundary"
-2d:I[97367,["$2","$3","$4","$5","$6","$7","$8"],"$2c"]
-2e:"MetadataBoundary"
-2f:I[97367,["$2","$3","$4","$5","$6","$7","$8"],"$2e"]
-30:"$Sreact.suspense"
-:HL["/_next/static/chunks/11yyqrgwx4kda.css","style"]
-:HL["/_next/static/chunks/1l5_w7q8-tf3t.css","style"]
-1c:X
-1f:X
-1f:C
-22:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","div",null,{"className":"wrap gt-page area-gym-yoga","children":["$L23","$L24","$L25","$L26","$L27"]}],["$L28","$L29"],"$L2a"]}],"p":"$@2b","v":null,"s":"$1c"}}]]
-20:[["children",{"s":{"n":"slug","t":"d","k":"dinh-duong-cho-nguoi-tap-gym","s":[]},"h":65632,"d":{"r":["$","$1","c",{"children":[null,["$","$L11",null,{"parallelRouterKey":"children","template":["$","$L12",null,{}]}]]}],"p":"$@21","v":"$1f","s":"$1c"},"c":"$Q22"}]]
-1d:[["children",{"s":"khoa","h":131168,"d":{"r":["$","$1","c",{"children":[null,["$","$L11",null,{"parallelRouterKey":"children","template":["$","$L12",null,{}]}]]}],"p":"$@1e","v":"$1f","s":"$1c"},"c":"$Q20"}]]
-0:{"t":{"t":{"s":"","h":131152,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/11yyqrgwx4kda.css","precedence":"next"}],["$","link","1",{"rel":"stylesheet","href":"/_next/static/chunks/1l5_w7q8-tf3t.css","precedence":"next"}],["$","script","script-0",{"src":"/_next/static/chunks/3qfy96eoyh-ek.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/2t-3uhg1pvzdb.js","async":true}],["$","script","script-2",{"src":"/_next/static/chunks/2z2vo1lybdy_3.js","async":true}],["$","script","script-3",{"src":"/_next/static/chunks/3tlr34k5j8nii.js","async":true}],["$","script","script-4",{"src":"/_next/static/chunks/36sltkelt7h-u.js","async":true}],["$","script","script-5",{"src":"/_next/static/chunks/029j7cf7sz3-b.js","async":true}],["$","script","script-6",{"src":"/_next/static/chunks/2_b9fch0wdc8k.js","async":true}]],["$","html",null,{"lang":"vi","suppressHydrationWarning":true,"children":[["$","head",null,{"children":["$","script",null,{"dangerouslySetInnerHTML":{"__html":"try{var t=localStorage.getItem(\"theme\");if(!t)t=matchMedia(\"(prefers-color-scheme: dark)\").matches?\"dark\":\"light\";document.documentElement.dataset.theme=t}catch(e){}"}}]}],["$","body",null,{"children":[["$","$L9",null,{"id":"google-tag-manager","strategy":"afterInteractive","children":"(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s);j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-PMQ7QDZH');"}],["$","header",null,{"className":"top","children":["$","div",null,{"className":"wrap","children":[["$","$Lc",null,{"href":"/","className":"logo","children":"Học cùng Tuấn"}],["$","$Ld",null,{"children":[["$","$Lc",null,{"href":"/truong-hoc/","children":"🏫 Trường học"}],["$","$Lc",null,{"href":"/lo-luyen/","children":"🔥 Lò luyện"}],["$","$Lc",null,{"href":"/cau-lac-bo/","children":"🌏 Câu lạc bộ"}],["$","$Lc",null,{"href":"/lop-gia-toc/","children":"🚀 Lớp gia tốc"}],["$","$Lc",null,{"href":"/on-tap/","children":"🔁 Ôn tập"}],["$","$Lc",null,{"href":"/vuon/","children":"🌳 Vườn"}],["$","$Le",null,{}]]}],["$","$Lf",null,{}],["$","$L10",null,{}]]}]}],["$","main",null,{"children":["$","$L11",null,{"parallelRouterKey":"children","template":["$","$L12",null,{}],"notFound":[["$","div",null,{"className":"wrap gt-page","children":[["$","$L14",null,{}],["$","h1",null,{"children":"Không tìm thấy trang"}],["$","p",null,{"className":"muted","children":["Trang này không có hoặc đã đổi chỗ. ",["$","$Lc",null,{"href":"/","children":"Về trang chủ"}]]}]]}],[]]}]}],["$","footer",null,{"children":["$","div",null,{"className":"wrap gt-foot","children":[["$","span",null,{"children":["© ",2027," ","Học cùng Tuấn"," · ",["$","$Lc",null,{"href":"/mien-tru-trach-nhiem/","children":"Miễn trừ trách nhiệm"}]]}],["$","$L15",null,{"ds":[{"icon":"home","ten":"Trang chủ luuvantuan.com","url":"https://luuvantuan.com"},{"icon":"facebook","ten":"Facebook @luuvantuandotcom","url":"https://www.facebook.com/luuvantuandotcom"},{"icon":"youtube","ten":"YouTube @luuvantuandotcom","url":"https://www.youtube.com/@luuvantuandotcom"},{"icon":"tiktok","ten":"TikTok @luuvantuandotcom","url":"https://www.tiktok.com/@luuvantuandotcom"},{"icon":"instagram","ten":"Instagram @luuvantuandotcom","url":"https://www.instagram.com/luuvantuandotcom"},{"icon":"threads","ten":"Threads @luuvantuandotcom","url":"https://www.threads.com/@luuvantuandotcom"},{"icon":"x","ten":"X @luuvantuan_com","url":"https://x.com/luuvantuan_com"},{"icon":"linkedin","ten":"LinkedIn @luuvantuan","url":"https://www.linkedin.com/in/luuvantuan"},{"icon":"shop","ten":"Shop LVT shop.luuvantuan.com","url":"https://shop.luuvantuan.com"},{"icon":"zalo","ten":"Zalo 0982310892","url":"https://zalo.me/0982310892"}],"nhan":"Theo dõi:"}]]}]}],["$","$L16",null,{}],["$","$L17",null,{}],["$","$L18",null,{}],["$","$L19",null,{}],["$","script",null,{"type":"application/json","id":"cau-cua-anh","dangerouslySetInnerHTML":{"__html":"{\"cau\":[],\"rieng\":false,\"an\":[]}"}}],["$","$L1a",null,{}]]}]]}]]}],"p":"$@1b","v":null,"s":"$1c"},"c":"$Q1d"},"h":{"r":["$","$1","h",{"children":[null,["$","$L2d",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L2f",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$30",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Dinh dưỡng cho người tập gym | Học cùng Tuấn"}],["$","meta","1",{"name":"description","content":"Ăn đúng cho mục tiêu giảm mỡ hay tăng cơ bằng món Việt quen thuộc: tính năng lượng, đủ đạm, tinh bột và chất béo hợp lý, thực đơn và nấu sẵn cho tuần, ăn quanh buổi tập, và thực phẩm bổ sung nào thật sự đáng."}],"$L31","$L32","$L33","$L34"]}]}],"$L35"]}],null]}],"p":"$@36","v":null,"s":"$1c"}},"a":"$@37","u":"$@38","b":"gR45KwEIs4YoIA5DXEq1n"}
-39:I[64150,["$2","$3","$4","$5","$6","$7","$8","$a","$b"],"default"]
-3a:I[17875,["$2","$3","$4","$5","$6","$7","$8","$a","$b"],"CourseToolLinks"]
-3b:I[79544,["$2","$3","$4","$5","$6","$7","$8","$a","$b"],"CourseAdmin"]
-3c:I[79544,["$2","$3","$4","$5","$6","$7","$8","$a","$b"],"Sortable"]
-3d:I[79544,["$2","$3","$4","$5","$6","$7","$8","$a","$b"],"AddLesson"]
-3e:I[97367,["$2","$3","$4","$5","$6","$7","$8"],"OutletBoundary"]
-40:I[27201,["$2","$3","$4","$5","$6","$7","$8"],"IconMark"]
-23:["$","p",null,{"className":"small","children":["$","$Lc",null,{"href":"/cau-lac-bo/gym/","children":["← ","CLB Gym"]}]}]
-24:["$","section",null,{"className":"gt-hero","children":[false,["$","h1",null,{"children":"Dinh dưỡng cho người tập gym"}],["$","p",null,{"className":"muted","children":"Ăn đúng cho mục tiêu giảm mỡ hay tăng cơ bằng món Việt quen thuộc: tính năng lượng, đủ đạm, tinh bột và chất béo hợp lý, thực đơn và nấu sẵn cho tuần, ăn quanh buổi tập, và thực phẩm bổ sung nào thật sự đáng."}],["$","$Lc",null,{"className":"btn","href":"/posts/gym-k63-1-nang-luong-an-hut-an-du/","children":"Bắt đầu học"}],["$","$L39",null,{"slugs":["gym-k63-1-nang-luong-an-hut-an-du","gym-k63-2-dam-bao-nhieu-lay-tu-dau","gym-k63-3-tinh-bot-va-chat-beo","gym-k63-4-thuc-don-mon-viet-nau-san","gym-k63-5-an-truoc-sau-tap-nuoc-ruou-bia","gym-k63-6-thuc-pham-bo-sung"]}],["$","$L3a",null,{"slug":"dinh-duong-cho-nguoi-tap-gym","school":false}]]}]
-25:["$","$L3b",null,{"slug":"dinh-duong-cho-nguoi-tap-gym","name":"Dinh dưỡng cho người tập gym","subtitle":"Ăn đúng cho mục tiêu giảm mỡ hay tăng cơ bằng món Việt quen thuộc: tính năng lượng, đủ đạm, tinh bột và chất béo hợp lý, thực đơn và nấu sẵn cho tuần, ăn quanh buổi tập, và thực phẩm bổ sung nào thật sự đáng.","image":"","hidden":false}]
-26:["$","section",null,{"className":"gt-section","children":[["$","h2",null,{"children":"Em sẽ học được"}],["$","ul",null,{"className":"gt-learn","children":[["$","li","0",{"children":"Ước tính năng lượng cần mỗi ngày, chọn ăn hụt hay ăn dư"}],["$","li","1",{"children":"Ăn đủ 1,6–2,2 g đạm/kg từ món Việt, chia đều các bữa"}],["$","li","2",{"children":"Dùng tinh bột và chất béo đúng cách, không sợ cơm"}],["$","li","3",{"children":"Lên thực đơn một ngày, đi chợ và nấu sẵn cho cả tuần"}],["$","li","4",{"children":"Ăn trước và sau tập, uống đủ nước, hiểu tác hại của rượu bia"}],["$","li","5",{"children":"Chọn whey, creatine, caffeine có bằng chứng và đọc nhãn sản phẩm"}]]}]]}]
-27:["$","section",null,{"className":"gt-section","children":[["$","h2",null,{"children":"Các bài học (6)"}],["$","$L3c",null,{"listKey":"khoa:dinh-duong-cho-nguoi-tap-gym","ids":["gym-k63-1-nang-luong-an-hut-an-du","gym-k63-2-dam-bao-nhieu-lay-tu-dau","gym-k63-3-tinh-bot-va-chat-beo","gym-k63-4-thuc-don-mon-viet-nau-san","gym-k63-5-an-truoc-sau-tap-nuoc-ruou-bia","gym-k63-6-thuc-pham-bo-sung"],"as":"ol","className":"gt-lessons","numberBase":1,"children":[["$","li","gym-k63-1-nang-luong-an-hut-an-du",{"children":["$","$Lc",null,{"href":"/posts/gym-k63-1-nang-luong-an-hut-an-du/","children":[["$","span",null,{"className":"gt-step","children":["Bài"," ",1]}],["$","span",null,{"children":"Năng lượng: tính nhu cầu, ăn hụt hay ăn dư"}]]}]}],["$","li","gym-k63-2-dam-bao-nhieu-lay-tu-dau",{"children":["$","$Lc",null,{"href":"/posts/gym-k63-2-dam-bao-nhieu-lay-tu-dau/","children":[["$","span",null,{"className":"gt-step","children":["Bài"," ",2]}],["$","span",null,{"children":"Đạm: ăn bao nhiêu, lấy từ món Việt nào, chia bữa ra sao"}]]}]}],["$","li","gym-k63-3-tinh-bot-va-chat-beo",{"children":["$","$Lc",null,{"href":"/posts/gym-k63-3-tinh-bot-va-chat-beo/","children":[["$","span",null,{"className":"gt-step","children":["Bài"," ",3]}],["$","span",null,{"children":"Tinh bột và chất béo: không phải kẻ thù"}]]}]}],["$","li","gym-k63-4-thuc-don-mon-viet-nau-san",{"children":["$","$Lc",null,{"href":"/posts/gym-k63-4-thuc-don-mon-viet-nau-san/","children":[["$","span",null,{"className":"gt-step","children":["Bài"," ",4]}],["$","span",null,{"children":"Thực đơn một ngày bằng món Việt và nấu sẵn cho cả tuần"}]]}]}],["$","li","gym-k63-5-an-truoc-sau-tap-nuoc-ruou-bia",{"children":["$","$Lc",null,{"href":"/posts/gym-k63-5-an-truoc-sau-tap-nuoc-ruou-bia/","children":[["$","span",null,{"className":"gt-step","children":["Bài"," ",5]}],["$","span",null,{"children":"Ăn trước và sau buổi tập, uống nước, rượu bia"}]]}]}],["$","li","gym-k63-6-thuc-pham-bo-sung",{"children":["$","$Lc",null,{"href":"/posts/gym-k63-6-thuc-pham-bo-sung/","children":[["$","span",null,{"className":"gt-step","children":["Bài"," ",6]}],["$","span",null,{"children":"Thực phẩm bổ sung: cái nào đáng, cái nào bỏ, đọc nhãn thế nào"}]]}]}]]}],["$","$L3d",null,{"courseNo":63,"courseName":"Dinh dưỡng cho người tập gym","courseSlug":"dinh-duong-cho-nguoi-tap-gym","nextNo":7}]]}]
-28:["$","script","script-0",{"src":"/_next/static/chunks/23vbwzye7nhrp.js","async":true}]
-29:["$","script","script-1",{"src":"/_next/static/chunks/305e0p3zvuuqk.js","async":true}]
-2a:["$","$L3e",null,{"children":["$","$30",null,{"name":"Next.MetadataOutlet","children":"$@3f"}]}]
-31:["$","meta","2",{"name":"application-name","content":"Học cùng Tuấn"}]
-32:["$","link","3",{"rel":"icon","href":"/icons/icon-192.png"}]
-33:["$","link","4",{"rel":"apple-touch-icon","href":"/icons/apple-180.png"}]
-34:["$","$L40","5",{}]
-35:null
-1c:300
-3f:null
-38:true
-1c:C
-37:0
-21:"$undefined"
+2:"$Sreact.fragment"
+3:"/_next/static/chunks/3qfy96eoyh-ek.js"
+4:"/_next/static/chunks/2t-3uhg1pvzdb.js"
+5:"/_next/static/chunks/2z2vo1lybdy_3.js"
+6:"/_next/static/chunks/3tlr34k5j8nii.js"
+7:"/_next/static/chunks/43d1rhmxm5oa5.js"
+8:"/_next/static/chunks/029j7cf7sz3-b.js"
+9:"/_next/static/chunks/0z4nzbf2f5w3r.js"
+a:I[39756,["$3","$4","$5","$6","$7","$8","$9"],"default"]
+b:I[37457,["$3","$4","$5","$6","$7","$8","$9"],"default"]
+12:"/_next/static/chunks/23vbwzye7nhrp.js"
+13:"/_next/static/chunks/305e0p3zvuuqk.js"
+14:I[22016,["$3","$4","$5","$6","$7","$8","$9","$12","$13"],""]
+15:I[64150,["$3","$4","$5","$6","$7","$8","$9","$12","$13"],"default"]
+16:I[17875,["$3","$4","$5","$6","$7","$8","$9","$12","$13"],"CourseToolLinks"]
+17:I[79544,["$3","$4","$5","$6","$7","$8","$9","$12","$13"],"CourseAdmin"]
+18:I[79544,["$3","$4","$5","$6","$7","$8","$9","$12","$13"],"Sortable"]
+1f:"ViewportBoundary"
+20:I[97367,["$3","$4","$5","$6","$7","$8","$9"],"$1f"]
+21:"MetadataBoundary"
+22:I[97367,["$3","$4","$5","$6","$7","$8","$9"],"$21"]
+23:"$Sreact.suspense"
+24:I[27201,["$3","$4","$5","$6","$7","$8","$9"],"IconMark"]
+d:X
+d:C
+e:X
+11:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","div",null,{"className":"wrap gt-page area-gym-yoga","children":[["$","p",null,{"className":"small","children":["$","$L14",null,{"href":"/cau-lac-bo/gym/","children":["← ","CLB Gym"]}]}],["$","section",null,{"className":"gt-hero","children":[false,["$","h1",null,{"children":"Dinh dưỡng cho người tập gym"}],["$","p",null,{"className":"muted","children":"Ăn đúng cho mục tiêu giảm mỡ hay tăng cơ bằng món Việt quen thuộc: tính năng lượng, đủ đạm, tinh bột và chất béo hợp lý, thực đơn và nấu sẵn cho tuần, ăn quanh buổi tập, và thực phẩm bổ sung nào thật sự đáng."}],["$","$L14",null,{"className":"btn","href":"/posts/gym-k63-1-nang-luong-an-hut-an-du/","children":"Bắt đầu học"}],["$","$L15",null,{"slugs":["gym-k63-1-nang-luong-an-hut-an-du","gym-k63-2-dam-bao-nhieu-lay-tu-dau","gym-k63-3-tinh-bot-va-chat-beo","gym-k63-4-thuc-don-mon-viet-nau-san","gym-k63-5-an-truoc-sau-tap-nuoc-ruou-bia","gym-k63-6-thuc-pham-bo-sung"]}],["$","$L16",null,{"slug":"dinh-duong-cho-nguoi-tap-gym","school":false}]]}],["$","$L17",null,{"slug":"dinh-duong-cho-nguoi-tap-gym","name":"Dinh dưỡng cho người tập gym","subtitle":"Ăn đúng cho mục tiêu giảm mỡ hay tăng cơ bằng món Việt quen thuộc: tính năng lượng, đủ đạm, tinh bột và chất béo hợp lý, thực đơn và nấu sẵn cho tuần, ăn quanh buổi tập, và thực phẩm bổ sung nào thật sự đáng.","image":"","hidden":false}],["$","section",null,{"className":"gt-section","children":[["$","h2",null,{"children":"Em sẽ học được"}],["$","ul",null,{"className":"gt-learn","children":[["$","li","0",{"children":"Ước tính năng lượng cần mỗi ngày, chọn ăn hụt hay ăn dư"}],["$","li","1",{"children":"Ăn đủ 1,6–2,2 g đạm/kg từ món Việt, chia đều các bữa"}],["$","li","2",{"children":"Dùng tinh bột và chất béo đúng cách, không sợ cơm"}],["$","li","3",{"children":"Lên thực đơn một ngày, đi chợ và nấu sẵn cho cả tuần"}],["$","li","4",{"children":"Ăn trước và sau tập, uống đủ nước, hiểu tác hại của rượu bia"}],["$","li","5",{"children":"Chọn whey, creatine, caffeine có bằng chứng và đọc nhãn sản phẩm"}]]}]]}],["$","section",null,{"className":"gt-section","children":[["$","h2",null,{"children":"Các bài học (6)"}],["$","$L18",null,{"listKey":"khoa:dinh-duong-cho-nguoi-tap-gym","ids":["gym-k63-1-nang-luong-an-hut-an-du","gym-k63-2-dam-bao-nhieu-lay-tu-dau","gym-k63-3-tinh-bot-va-chat-beo","gym-k63-4-thuc-don-mon-viet-nau-san","gym-k63-5-an-truoc-sau-tap-nuoc-ruou-bia","gym-k63-6-thuc-pham-bo-sung"],"as":"ol","className":"gt-lessons","numberBase":1,"children":[["$","li","gym-k63-1-nang-luong-an-hut-an-du",{"children":["$","$L14",null,{"href":"/posts/gym-k63-1-nang-luong-an-hut-an-du/","children":[["$","span",null,{"className":"gt-step","children":["Bài"," ",1]}],["$","span",null,{"children":"Năng lượng: tính nhu cầu, ăn hụt hay ăn dư"}]]}]}],["$","li","gym-k63-2-dam-bao-nhieu-lay-tu-dau",{"children":["$","$L14",null,{"href":"/posts/gym-k63-2-dam-bao-nhieu-lay-tu-dau/","children":[["$","span",null,{"className":"gt-step","children":["Bài"," ",2]}],["$","span",null,{"children":"Đạm: ăn bao nhiêu, lấy từ món Việt nào, chia bữa ra sao"}]]}]}],["$","li","gym-k63-3-tinh-bot-va-chat-beo",{"children":["$","$L14",null,{"href":"/posts/gym-k63-3-tinh-bot-va-chat-beo/","children":[["$","span",null,{"className":"gt-step","children":["Bài"," ",3]}],["$","span",null,{"children":"Tinh bột và chất béo: không phải kẻ thù"}]]}]}],["$","li","gym-k63-4-thuc-don-mon-viet-nau-san",{"children":["$","$L14",null,{"href":"/posts/gym-k63-4-thuc-don-mon-viet-nau-san/","children":[["$","span",null,{"className":"gt-step","children":["Bài"," ",4]}],["$","span",null,{"children":"Thực đơn một ngày bằng món Việt và nấu sẵn cho cả tuần"}]]}]}],["$","li","gym-k63-5-an-truoc-sau-tap-nuoc-ruou-bia",{"children":["$","$L14",null,{"href":"/posts/gym-k63-5-an-truoc-sau-tap-nuoc-ruou-bia/","children":[["$","span",null,{"className":"gt-step","children":["Bài"," ",5]}],["$","span",null,{"children":"Ăn trước và sau buổi tập, uống nước, rượu bia"}]]}]}],"$L19"]}],"$L1a"]}]]}],["$L1b","$L1c"],"$L1d"]}],"p":"$@1e","v":null,"s":"$e"}}]]
+f:[["children",{"s":{"n":"slug","t":"d","k":"dinh-duong-cho-nguoi-tap-gym","s":[]},"h":65632,"d":{"r":["$","$2","c",{"children":[null,["$","$La",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@10","v":"$d","s":"$e"},"c":"$Q11"}]]
+1:[["children",{"s":"khoa","h":131136,"d":{"r":["$","$2","c",{"children":[null,["$","$La",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@c","v":"$d","s":"$e"},"c":"$Qf"}]]
+0:{"t":{"t":{"s":"","h":131088,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L20",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L22",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$23",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Dinh dưỡng cho người tập gym | Học cùng Tuấn"}],["$","meta","1",{"name":"description","content":"Ăn đúng cho mục tiêu giảm mỡ hay tăng cơ bằng món Việt quen thuộc: tính năng lượng, đủ đạm, tinh bột và chất béo hợp lý, thực đơn và nấu sẵn cho tuần, ăn quanh buổi tập, và thực phẩm bổ sung nào thật sự đáng."}],["$","meta","2",{"name":"application-name","content":"Học cùng Tuấn"}],["$","link","3",{"rel":"icon","href":"/icons/icon-192.png"}],["$","link","4",{"rel":"apple-touch-icon","href":"/icons/apple-180.png"}],["$","$L24","5",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@25","v":null,"s":"$e"}},"a":"$@26","u":"$@27","b":"gBcM2GhploNOX28A715u_"}
+28:I[79544,["$3","$4","$5","$6","$7","$8","$9","$12","$13"],"AddLesson"]
+29:I[97367,["$3","$4","$5","$6","$7","$8","$9"],"OutletBoundary"]
+19:["$","li","gym-k63-6-thuc-pham-bo-sung",{"children":["$","$L14",null,{"href":"/posts/gym-k63-6-thuc-pham-bo-sung/","children":[["$","span",null,{"className":"gt-step","children":["Bài"," ",6]}],["$","span",null,{"children":"Thực phẩm bổ sung: cái nào đáng, cái nào bỏ, đọc nhãn thế nào"}]]}]}]
+1a:["$","$L28",null,{"courseNo":63,"courseName":"Dinh dưỡng cho người tập gym","courseSlug":"dinh-duong-cho-nguoi-tap-gym","nextNo":7}]
+1b:["$","script","script-0",{"src":"/_next/static/chunks/23vbwzye7nhrp.js","async":true}]
+1c:["$","script","script-1",{"src":"/_next/static/chunks/305e0p3zvuuqk.js","async":true}]
+1d:["$","$L29",null,{"children":["$","$23",null,{"name":"Next.MetadataOutlet","children":"$@2a"}]}]
+27:true
+e:300
+2a:null
+e:C
+26:0
+10:"$undefined"
+c:"$undefined"
+25:"$undefined"
 1e:"$undefined"
-1b:"$undefined"
-36:"$undefined"
-2b:"$undefined"

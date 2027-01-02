@@ -1,69 +1,41 @@
-1:"$Sreact.fragment"
-2:"/_next/static/chunks/3qfy96eoyh-ek.js"
-3:"/_next/static/chunks/2t-3uhg1pvzdb.js"
-4:"/_next/static/chunks/2z2vo1lybdy_3.js"
-5:"/_next/static/chunks/3tlr34k5j8nii.js"
-6:"/_next/static/chunks/36sltkelt7h-u.js"
-7:"/_next/static/chunks/029j7cf7sz3-b.js"
-8:"/_next/static/chunks/2_b9fch0wdc8k.js"
-9:I[79520,["$2","$3","$4","$5","$6","$7","$8"],""]
-a:"/_next/static/chunks/23vbwzye7nhrp.js"
-b:"/_next/static/chunks/305e0p3zvuuqk.js"
-c:I[22016,["$2","$3","$4","$5","$6","$7","$8","$a","$b"],""]
-d:I[65617,["$2","$3","$4","$5","$6","$7","$8"],"default"]
-e:I[8366,["$2","$3","$4","$5","$6","$7","$8"],"default"]
-f:I[13567,["$2","$3","$4","$5","$6","$7","$8"],"default"]
-10:I[62474,["$2","$3","$4","$5","$6","$7","$8"],"default"]
-11:I[39756,["$2","$3","$4","$5","$6","$7","$8"],"default"]
-12:I[37457,["$2","$3","$4","$5","$6","$7","$8"],"default"]
-13:"/_next/static/chunks/1c9kst75mglia.js"
-14:I[49135,["$2","$3","$4","$5","$6","$7","$8","$13"],"default"]
-15:I[73951,["$2","$3","$4","$5","$6","$7","$8"],"default"]
-16:I[10867,["$2","$3","$4","$5","$6","$7","$8"],"default"]
-17:I[99787,["$2","$3","$4","$5","$6","$7","$8"],"default"]
-18:I[60717,["$2","$3","$4","$5","$6","$7","$8"],"default"]
-19:I[95840,["$2","$3","$4","$5","$6","$7","$8"],"default"]
-1a:I[93517,["$2","$3","$4","$5","$6","$7","$8"],"default"]
-2c:"ViewportBoundary"
-2d:I[97367,["$2","$3","$4","$5","$6","$7","$8"],"$2c"]
-2e:"MetadataBoundary"
-2f:I[97367,["$2","$3","$4","$5","$6","$7","$8"],"$2e"]
-30:"$Sreact.suspense"
-:HL["/_next/static/chunks/11yyqrgwx4kda.css","style"]
-:HL["/_next/static/chunks/1l5_w7q8-tf3t.css","style"]
-1c:X
-1f:X
-1f:C
-22:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","div",null,{"className":"wrap gt-page area-duong-sinh","children":[["$","p",null,{"className":"small","children":"$L23"}],"$L24","$L25","$L26","$L27"]}],["$L28","$L29"],"$L2a"]}],"p":"$@2b","v":null,"s":"$1c"}}]]
-20:[["children",{"s":{"n":"slug","t":"d","k":"duong-sinh-moi-ngay","s":[]},"h":65632,"d":{"r":["$","$1","c",{"children":[null,["$","$L11",null,{"parallelRouterKey":"children","template":["$","$L12",null,{}]}]]}],"p":"$@21","v":"$1f","s":"$1c"},"c":"$Q22"}]]
-1d:[["children",{"s":"khoa","h":131168,"d":{"r":["$","$1","c",{"children":[null,["$","$L11",null,{"parallelRouterKey":"children","template":["$","$L12",null,{}]}]]}],"p":"$@1e","v":"$1f","s":"$1c"},"c":"$Q20"}]]
-0:{"t":{"t":{"s":"","h":131152,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/11yyqrgwx4kda.css","precedence":"next"}],["$","link","1",{"rel":"stylesheet","href":"/_next/static/chunks/1l5_w7q8-tf3t.css","precedence":"next"}],["$","script","script-0",{"src":"/_next/static/chunks/3qfy96eoyh-ek.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/2t-3uhg1pvzdb.js","async":true}],["$","script","script-2",{"src":"/_next/static/chunks/2z2vo1lybdy_3.js","async":true}],["$","script","script-3",{"src":"/_next/static/chunks/3tlr34k5j8nii.js","async":true}],["$","script","script-4",{"src":"/_next/static/chunks/36sltkelt7h-u.js","async":true}],["$","script","script-5",{"src":"/_next/static/chunks/029j7cf7sz3-b.js","async":true}],["$","script","script-6",{"src":"/_next/static/chunks/2_b9fch0wdc8k.js","async":true}]],["$","html",null,{"lang":"vi","suppressHydrationWarning":true,"children":[["$","head",null,{"children":["$","script",null,{"dangerouslySetInnerHTML":{"__html":"try{var t=localStorage.getItem(\"theme\");if(!t)t=matchMedia(\"(prefers-color-scheme: dark)\").matches?\"dark\":\"light\";document.documentElement.dataset.theme=t}catch(e){}"}}]}],["$","body",null,{"children":[["$","$L9",null,{"id":"google-tag-manager","strategy":"afterInteractive","children":"(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s);j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-PMQ7QDZH');"}],["$","header",null,{"className":"top","children":["$","div",null,{"className":"wrap","children":[["$","$Lc",null,{"href":"/","className":"logo","children":"Học cùng Tuấn"}],["$","$Ld",null,{"children":[["$","$Lc",null,{"href":"/truong-hoc/","children":"🏫 Trường học"}],["$","$Lc",null,{"href":"/lo-luyen/","children":"🔥 Lò luyện"}],["$","$Lc",null,{"href":"/cau-lac-bo/","children":"🌏 Câu lạc bộ"}],["$","$Lc",null,{"href":"/lop-gia-toc/","children":"🚀 Lớp gia tốc"}],["$","$Lc",null,{"href":"/on-tap/","children":"🔁 Ôn tập"}],["$","$Lc",null,{"href":"/vuon/","children":"🌳 Vườn"}],["$","$Le",null,{}]]}],["$","$Lf",null,{}],["$","$L10",null,{}]]}]}],["$","main",null,{"children":["$","$L11",null,{"parallelRouterKey":"children","template":["$","$L12",null,{}],"notFound":[["$","div",null,{"className":"wrap gt-page","children":[["$","$L14",null,{}],["$","h1",null,{"children":"Không tìm thấy trang"}],["$","p",null,{"className":"muted","children":["Trang này không có hoặc đã đổi chỗ. ",["$","$Lc",null,{"href":"/","children":"Về trang chủ"}]]}]]}],[]]}]}],["$","footer",null,{"children":["$","div",null,{"className":"wrap gt-foot","children":[["$","span",null,{"children":["© ",2027," ","Học cùng Tuấn"," · ",["$","$Lc",null,{"href":"/mien-tru-trach-nhiem/","children":"Miễn trừ trách nhiệm"}]]}],["$","$L15",null,{"ds":[{"icon":"home","ten":"Trang chủ luuvantuan.com","url":"https://luuvantuan.com"},{"icon":"facebook","ten":"Facebook @luuvantuandotcom","url":"https://www.facebook.com/luuvantuandotcom"},{"icon":"youtube","ten":"YouTube @luuvantuandotcom","url":"https://www.youtube.com/@luuvantuandotcom"},{"icon":"tiktok","ten":"TikTok @luuvantuandotcom","url":"https://www.tiktok.com/@luuvantuandotcom"},{"icon":"instagram","ten":"Instagram @luuvantuandotcom","url":"https://www.instagram.com/luuvantuandotcom"},{"icon":"threads","ten":"Threads @luuvantuandotcom","url":"https://www.threads.com/@luuvantuandotcom"},{"icon":"x","ten":"X @luuvantuan_com","url":"https://x.com/luuvantuan_com"},{"icon":"linkedin","ten":"LinkedIn @luuvantuan","url":"https://www.linkedin.com/in/luuvantuan"},{"icon":"shop","ten":"Shop LVT shop.luuvantuan.com","url":"https://shop.luuvantuan.com"},{"icon":"zalo","ten":"Zalo 0982310892","url":"https://zalo.me/0982310892"}],"nhan":"Theo dõi:"}]]}]}],["$","$L16",null,{}],["$","$L17",null,{}],["$","$L18",null,{}],["$","$L19",null,{}],["$","script",null,{"type":"application/json","id":"cau-cua-anh","dangerouslySetInnerHTML":{"__html":"{\"cau\":[],\"rieng\":false,\"an\":[]}"}}],["$","$L1a",null,{}]]}]]}]]}],"p":"$@1b","v":null,"s":"$1c"},"c":"$Q1d"},"h":{"r":["$","$1","h",{"children":[null,["$","$L2d",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L2f",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$30",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Dưỡng sinh mỗi ngày | Học cùng Tuấn"}],["$","meta","1",{"name":"description","content":"Dưỡng sinh theo lời dạy của Nội Kinh, Tuệ Tĩnh, Lãn Ông và hiểu biết y học ngày nay: tự xoa bóp buổi sáng, thở bụng, vẩy tay, ăn ngủ điều độ, sống thuận bốn mùa"}],"$L31","$L32","$L33","$L34"]}]}],null]}],null]}],"p":"$@35","v":null,"s":"$1c"}},"a":"$@36","u":"$@37","b":"gR45KwEIs4YoIA5DXEq1n"}
-38:I[64150,["$2","$3","$4","$5","$6","$7","$8","$a","$b"],"default"]
-39:I[17875,["$2","$3","$4","$5","$6","$7","$8","$a","$b"],"CourseToolLinks"]
-3a:I[79544,["$2","$3","$4","$5","$6","$7","$8","$a","$b"],"CourseAdmin"]
-3b:I[79544,["$2","$3","$4","$5","$6","$7","$8","$a","$b"],"Sortable"]
-3c:I[79544,["$2","$3","$4","$5","$6","$7","$8","$a","$b"],"AddLesson"]
-3d:I[97367,["$2","$3","$4","$5","$6","$7","$8"],"OutletBoundary"]
-3f:I[27201,["$2","$3","$4","$5","$6","$7","$8"],"IconMark"]
-23:["$","$Lc",null,{"href":"/cau-lac-bo/y-hoc-co-truyen/","children":["← ","CLB Y học cổ truyền"]}]
-24:["$","section",null,{"className":"gt-hero","children":[false,["$","h1",null,{"children":"Dưỡng sinh mỗi ngày"}],["$","p",null,{"className":"muted","children":"Dưỡng sinh theo lời dạy của Nội Kinh, Tuệ Tĩnh, Lãn Ông và hiểu biết y học ngày nay: tự xoa bóp buổi sáng, thở bụng, vẩy tay, ăn ngủ điều độ, sống thuận bốn mùa"}],["$","$Lc",null,{"className":"btn","href":"/posts/ds-k14-1-duong-sinh-la-gi/","children":"Bắt đầu học"}],["$","$L38",null,{"slugs":["ds-k14-1-duong-sinh-la-gi","ds-k14-2-buoi-sang-10-phut","ds-k14-3-tho-bung","ds-k14-4-vay-tay","ds-k14-5-an-uong-ngu-nghi","ds-k14-6-lich-luyen-tap"]}],["$","$L39",null,{"slug":"duong-sinh-moi-ngay","school":false}]]}]
-25:["$","$L3a",null,{"slug":"duong-sinh-moi-ngay","name":"Dưỡng sinh mỗi ngày","subtitle":"Dưỡng sinh theo lời dạy của Nội Kinh, Tuệ Tĩnh, Lãn Ông và hiểu biết y học ngày nay: tự xoa bóp buổi sáng, thở bụng, vẩy tay, ăn ngủ điều độ, sống thuận bốn mùa","image":"","hidden":false}]
-26:["$","section",null,{"className":"gt-section","children":[["$","h2",null,{"children":"Em sẽ học được"}],["$","ul",null,{"className":"gt-learn","children":[["$","li","0",{"children":"Nguyên tắc dưỡng sinh: điều độ, thuận tự nhiên, giữ tâm bình"}],["$","li","1",{"children":"Chuỗi 10 phút tự xoa bóp trước khi rời giường"}],["$","li","2",{"children":"Thở bụng chậm, làm được ở bất cứ đâu"}],["$","li","3",{"children":"Vẩy tay và vận động nhẹ cho người ngồi nhiều"}],["$","li","4",{"children":"Ăn uống, ngủ nghỉ có điều độ"}],["$","li","5",{"children":"Sống thuận bốn mùa và lịch dưỡng sinh hằng ngày"}]]}]]}]
-27:["$","section",null,{"className":"gt-section","children":[["$","h2",null,{"children":"Các bài học (6)"}],["$","$L3b",null,{"listKey":"khoa:duong-sinh-moi-ngay","ids":["ds-k14-1-duong-sinh-la-gi","ds-k14-2-buoi-sang-10-phut","ds-k14-3-tho-bung","ds-k14-4-vay-tay","ds-k14-5-an-uong-ngu-nghi","ds-k14-6-lich-luyen-tap"],"as":"ol","className":"gt-lessons","numberBase":1,"children":[["$","li","ds-k14-1-duong-sinh-la-gi",{"children":["$","$Lc",null,{"href":"/posts/ds-k14-1-duong-sinh-la-gi/","children":[["$","span",null,{"className":"gt-step","children":["Bài"," ",1]}],["$","span",null,{"children":"Dưỡng sinh là gì: lời dạy của Nội Kinh, Tuệ Tĩnh và Lãn Ông"}]]}]}],["$","li","ds-k14-2-buoi-sang-10-phut",{"children":["$","$Lc",null,{"href":"/posts/ds-k14-2-buoi-sang-10-phut/","children":[["$","span",null,{"className":"gt-step","children":["Bài"," ",2]}],["$","span",null,{"children":"10 phút tự xoa bóp buổi sáng trước khi rời giường"}]]}]}],["$","li","ds-k14-3-tho-bung",{"children":["$","$Lc",null,{"href":"/posts/ds-k14-3-tho-bung/","children":[["$","span",null,{"className":"gt-step","children":["Bài"," ",3]}],["$","span",null,{"children":"Thở bụng chậm: cách nuôi khí đơn giản nhất"}]]}]}],["$","li","ds-k14-4-vay-tay",{"children":["$","$Lc",null,{"href":"/posts/ds-k14-4-vay-tay/","children":[["$","span",null,{"className":"gt-step","children":["Bài"," ",4]}],["$","span",null,{"children":"Vẩy tay và vận động nhẹ cho người ngồi nhiều"}]]}]}],["$","li","ds-k14-5-an-uong-ngu-nghi",{"children":["$","$Lc",null,{"href":"/posts/ds-k14-5-an-uong-ngu-nghi/","children":[["$","span",null,{"className":"gt-step","children":["Bài"," ",5]}],["$","span",null,{"children":"Ăn uống và ngủ nghỉ có tiết độ"}]]}]}],["$","li","ds-k14-6-lich-luyen-tap",{"children":["$","$Lc",null,{"href":"/posts/ds-k14-6-lich-luyen-tap/","children":[["$","span",null,{"className":"gt-step","children":["Bài"," ",6]}],["$","span",null,{"children":"Dưỡng sinh theo bốn mùa và lịch hằng ngày"}]]}]}]]}],["$","$L3c",null,{"courseNo":14,"courseName":"Dưỡng sinh mỗi ngày","courseSlug":"duong-sinh-moi-ngay","nextNo":7}]]}]
-28:["$","script","script-0",{"src":"/_next/static/chunks/23vbwzye7nhrp.js","async":true}]
-29:["$","script","script-1",{"src":"/_next/static/chunks/305e0p3zvuuqk.js","async":true}]
-2a:["$","$L3d",null,{"children":["$","$30",null,{"name":"Next.MetadataOutlet","children":"$@3e"}]}]
-31:["$","meta","2",{"name":"application-name","content":"Học cùng Tuấn"}]
-32:["$","link","3",{"rel":"icon","href":"/icons/icon-192.png"}]
-33:["$","link","4",{"rel":"apple-touch-icon","href":"/icons/apple-180.png"}]
-34:["$","$L3f","5",{}]
-1c:300
-3e:null
-37:true
-1c:C
-36:0
-21:"$undefined"
-1e:"$undefined"
-1b:"$undefined"
-35:"$undefined"
-2b:"$undefined"
+2:"$Sreact.fragment"
+3:"/_next/static/chunks/3qfy96eoyh-ek.js"
+4:"/_next/static/chunks/2t-3uhg1pvzdb.js"
+5:"/_next/static/chunks/2z2vo1lybdy_3.js"
+6:"/_next/static/chunks/3tlr34k5j8nii.js"
+7:"/_next/static/chunks/43d1rhmxm5oa5.js"
+8:"/_next/static/chunks/029j7cf7sz3-b.js"
+9:"/_next/static/chunks/0z4nzbf2f5w3r.js"
+a:I[39756,["$3","$4","$5","$6","$7","$8","$9"],"default"]
+b:I[37457,["$3","$4","$5","$6","$7","$8","$9"],"default"]
+12:"/_next/static/chunks/23vbwzye7nhrp.js"
+13:"/_next/static/chunks/305e0p3zvuuqk.js"
+14:I[22016,["$3","$4","$5","$6","$7","$8","$9","$12","$13"],""]
+15:I[64150,["$3","$4","$5","$6","$7","$8","$9","$12","$13"],"default"]
+16:I[17875,["$3","$4","$5","$6","$7","$8","$9","$12","$13"],"CourseToolLinks"]
+17:I[79544,["$3","$4","$5","$6","$7","$8","$9","$12","$13"],"CourseAdmin"]
+18:I[79544,["$3","$4","$5","$6","$7","$8","$9","$12","$13"],"Sortable"]
+19:I[79544,["$3","$4","$5","$6","$7","$8","$9","$12","$13"],"AddLesson"]
+1a:I[97367,["$3","$4","$5","$6","$7","$8","$9"],"OutletBoundary"]
+1b:"$Sreact.suspense"
+1e:"ViewportBoundary"
+1f:I[97367,["$3","$4","$5","$6","$7","$8","$9"],"$1e"]
+20:"MetadataBoundary"
+21:I[97367,["$3","$4","$5","$6","$7","$8","$9"],"$20"]
+22:I[27201,["$3","$4","$5","$6","$7","$8","$9"],"IconMark"]
+d:X
+d:C
+e:X
+11:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","div",null,{"className":"wrap gt-page area-duong-sinh","children":[["$","p",null,{"className":"small","children":["$","$L14",null,{"href":"/cau-lac-bo/y-hoc-co-truyen/","children":["← ","CLB Y học cổ truyền"]}]}],["$","section",null,{"className":"gt-hero","children":[false,["$","h1",null,{"children":"Dưỡng sinh mỗi ngày"}],["$","p",null,{"className":"muted","children":"Dưỡng sinh theo lời dạy của Nội Kinh, Tuệ Tĩnh, Lãn Ông và hiểu biết y học ngày nay: tự xoa bóp buổi sáng, thở bụng, vẩy tay, ăn ngủ điều độ, sống thuận bốn mùa"}],["$","$L14",null,{"className":"btn","href":"/posts/ds-k14-1-duong-sinh-la-gi/","children":"Bắt đầu học"}],["$","$L15",null,{"slugs":["ds-k14-1-duong-sinh-la-gi","ds-k14-2-buoi-sang-10-phut","ds-k14-3-tho-bung","ds-k14-4-vay-tay","ds-k14-5-an-uong-ngu-nghi","ds-k14-6-lich-luyen-tap"]}],["$","$L16",null,{"slug":"duong-sinh-moi-ngay","school":false}]]}],["$","$L17",null,{"slug":"duong-sinh-moi-ngay","name":"Dưỡng sinh mỗi ngày","subtitle":"Dưỡng sinh theo lời dạy của Nội Kinh, Tuệ Tĩnh, Lãn Ông và hiểu biết y học ngày nay: tự xoa bóp buổi sáng, thở bụng, vẩy tay, ăn ngủ điều độ, sống thuận bốn mùa","image":"","hidden":false}],["$","section",null,{"className":"gt-section","children":[["$","h2",null,{"children":"Em sẽ học được"}],["$","ul",null,{"className":"gt-learn","children":[["$","li","0",{"children":"Nguyên tắc dưỡng sinh: điều độ, thuận tự nhiên, giữ tâm bình"}],["$","li","1",{"children":"Chuỗi 10 phút tự xoa bóp trước khi rời giường"}],["$","li","2",{"children":"Thở bụng chậm, làm được ở bất cứ đâu"}],["$","li","3",{"children":"Vẩy tay và vận động nhẹ cho người ngồi nhiều"}],["$","li","4",{"children":"Ăn uống, ngủ nghỉ có điều độ"}],["$","li","5",{"children":"Sống thuận bốn mùa và lịch dưỡng sinh hằng ngày"}]]}]]}],["$","section",null,{"className":"gt-section","children":[["$","h2",null,{"children":"Các bài học (6)"}],["$","$L18",null,{"listKey":"khoa:duong-sinh-moi-ngay","ids":["ds-k14-1-duong-sinh-la-gi","ds-k14-2-buoi-sang-10-phut","ds-k14-3-tho-bung","ds-k14-4-vay-tay","ds-k14-5-an-uong-ngu-nghi","ds-k14-6-lich-luyen-tap"],"as":"ol","className":"gt-lessons","numberBase":1,"children":[["$","li","ds-k14-1-duong-sinh-la-gi",{"children":["$","$L14",null,{"href":"/posts/ds-k14-1-duong-sinh-la-gi/","children":[["$","span",null,{"className":"gt-step","children":["Bài"," ",1]}],["$","span",null,{"children":"Dưỡng sinh là gì: lời dạy của Nội Kinh, Tuệ Tĩnh và Lãn Ông"}]]}]}],["$","li","ds-k14-2-buoi-sang-10-phut",{"children":["$","$L14",null,{"href":"/posts/ds-k14-2-buoi-sang-10-phut/","children":[["$","span",null,{"className":"gt-step","children":["Bài"," ",2]}],["$","span",null,{"children":"10 phút tự xoa bóp buổi sáng trước khi rời giường"}]]}]}],["$","li","ds-k14-3-tho-bung",{"children":["$","$L14",null,{"href":"/posts/ds-k14-3-tho-bung/","children":[["$","span",null,{"className":"gt-step","children":["Bài"," ",3]}],["$","span",null,{"children":"Thở bụng chậm: cách nuôi khí đơn giản nhất"}]]}]}],["$","li","ds-k14-4-vay-tay",{"children":["$","$L14",null,{"href":"/posts/ds-k14-4-vay-tay/","children":[["$","span",null,{"className":"gt-step","children":["Bài"," ",4]}],["$","span",null,{"children":"Vẩy tay và vận động nhẹ cho người ngồi nhiều"}]]}]}],["$","li","ds-k14-5-an-uong-ngu-nghi",{"children":["$","$L14",null,{"href":"/posts/ds-k14-5-an-uong-ngu-nghi/","children":[["$","span",null,{"className":"gt-step","children":["Bài"," ",5]}],["$","span",null,{"children":"Ăn uống và ngủ nghỉ có tiết độ"}]]}]}],["$","li","ds-k14-6-lich-luyen-tap",{"children":["$","$L14",null,{"href":"/posts/ds-k14-6-lich-luyen-tap/","children":[["$","span",null,{"className":"gt-step","children":["Bài"," ",6]}],["$","span",null,{"children":"Dưỡng sinh theo bốn mùa và lịch hằng ngày"}]]}]}]]}],["$","$L19",null,{"courseNo":14,"courseName":"Dưỡng sinh mỗi ngày","courseSlug":"duong-sinh-moi-ngay","nextNo":7}]]}]]}],[["$","script","script-0",{"src":"/_next/static/chunks/23vbwzye7nhrp.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/305e0p3zvuuqk.js","async":true}]],["$","$L1a",null,{"children":["$","$1b",null,{"name":"Next.MetadataOutlet","children":"$@1c"}]}]]}],"p":"$@1d","v":null,"s":"$e"}}]]
+f:[["children",{"s":{"n":"slug","t":"d","k":"duong-sinh-moi-ngay","s":[]},"h":65632,"d":{"r":["$","$2","c",{"children":[null,["$","$La",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@10","v":"$d","s":"$e"},"c":"$Q11"}]]
+1:[["children",{"s":"khoa","h":131136,"d":{"r":["$","$2","c",{"children":[null,["$","$La",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@c","v":"$d","s":"$e"},"c":"$Qf"}]]
+0:{"t":{"t":{"s":"","h":131088,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L1f",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L21",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$1b",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Dưỡng sinh mỗi ngày | Học cùng Tuấn"}],["$","meta","1",{"name":"description","content":"Dưỡng sinh theo lời dạy của Nội Kinh, Tuệ Tĩnh, Lãn Ông và hiểu biết y học ngày nay: tự xoa bóp buổi sáng, thở bụng, vẩy tay, ăn ngủ điều độ, sống thuận bốn mùa"}],["$","meta","2",{"name":"application-name","content":"Học cùng Tuấn"}],["$","link","3",{"rel":"icon","href":"/icons/icon-192.png"}],["$","link","4",{"rel":"apple-touch-icon","href":"/icons/apple-180.png"}],["$","$L22","5",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@23","v":null,"s":"$e"}},"a":"$@24","u":"$@25","b":"gBcM2GhploNOX28A715u_"}
+1c:null
+25:true
+e:300
+e:C
+24:0
+10:"$undefined"
+c:"$undefined"
+23:"$undefined"
+1d:"$undefined"

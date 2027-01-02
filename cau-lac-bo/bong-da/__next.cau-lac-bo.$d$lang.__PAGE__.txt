@@ -1,65 +1,43 @@
-1:"$Sreact.fragment"
-2:"/_next/static/chunks/3qfy96eoyh-ek.js"
-3:"/_next/static/chunks/2t-3uhg1pvzdb.js"
-4:"/_next/static/chunks/2z2vo1lybdy_3.js"
-5:"/_next/static/chunks/3tlr34k5j8nii.js"
-6:"/_next/static/chunks/36sltkelt7h-u.js"
-7:"/_next/static/chunks/029j7cf7sz3-b.js"
-8:"/_next/static/chunks/2_b9fch0wdc8k.js"
-9:I[79520,["$2","$3","$4","$5","$6","$7","$8"],""]
-a:I[22016,["$2","$3","$4","$5","$6","$7","$8"],""]
-b:I[65617,["$2","$3","$4","$5","$6","$7","$8"],"default"]
-c:I[8366,["$2","$3","$4","$5","$6","$7","$8"],"default"]
-d:I[13567,["$2","$3","$4","$5","$6","$7","$8"],"default"]
-e:I[62474,["$2","$3","$4","$5","$6","$7","$8"],"default"]
-f:I[39756,["$2","$3","$4","$5","$6","$7","$8"],"default"]
-10:I[37457,["$2","$3","$4","$5","$6","$7","$8"],"default"]
-11:"/_next/static/chunks/1c9kst75mglia.js"
-12:I[49135,["$2","$3","$4","$5","$6","$7","$8","$11"],"default"]
-13:I[73951,["$2","$3","$4","$5","$6","$7","$8"],"default"]
-14:I[10867,["$2","$3","$4","$5","$6","$7","$8"],"default"]
-15:I[99787,["$2","$3","$4","$5","$6","$7","$8"],"default"]
-16:I[60717,["$2","$3","$4","$5","$6","$7","$8"],"default"]
-17:I[95840,["$2","$3","$4","$5","$6","$7","$8"],"default"]
-18:I[93517,["$2","$3","$4","$5","$6","$7","$8"],"default"]
-27:"ViewportBoundary"
-28:I[97367,["$2","$3","$4","$5","$6","$7","$8"],"$27"]
-29:"MetadataBoundary"
-2a:I[97367,["$2","$3","$4","$5","$6","$7","$8"],"$29"]
-2b:"$Sreact.suspense"
-:HL["/_next/static/chunks/11yyqrgwx4kda.css","style"]
-:HL["/_next/static/chunks/1l5_w7q8-tf3t.css","style"]
-1a:X
-1d:X
-1d:C
-20:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","div",null,{"className":"wrap gt-page area-bong-da","children":["$L21","$L22","$L23","$L24"]}],null,"$L25"]}],"p":"$@26","v":null,"s":"$1a"}}]]
-1e:[["children",{"s":{"n":"lang","t":"d","k":"bong-da","s":["calisthenics"]},"h":65632,"d":{"r":["$","$1","c",{"children":[null,["$","$Lf",null,{"parallelRouterKey":"children","template":["$","$L10",null,{}]}]]}],"p":"$@1f","v":"$1d","s":"$1a"},"c":"$Q20"}]]
-1b:[["children",{"s":"cau-lac-bo","h":131168,"d":{"r":["$","$1","c",{"children":[null,["$","$Lf",null,{"parallelRouterKey":"children","template":["$","$L10",null,{}]}]]}],"p":"$@1c","v":"$1d","s":"$1a"},"c":"$Q1e"}]]
-0:{"t":{"t":{"s":"","h":131152,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/11yyqrgwx4kda.css","precedence":"next"}],["$","link","1",{"rel":"stylesheet","href":"/_next/static/chunks/1l5_w7q8-tf3t.css","precedence":"next"}],["$","script","script-0",{"src":"/_next/static/chunks/3qfy96eoyh-ek.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/2t-3uhg1pvzdb.js","async":true}],["$","script","script-2",{"src":"/_next/static/chunks/2z2vo1lybdy_3.js","async":true}],["$","script","script-3",{"src":"/_next/static/chunks/3tlr34k5j8nii.js","async":true}],["$","script","script-4",{"src":"/_next/static/chunks/36sltkelt7h-u.js","async":true}],["$","script","script-5",{"src":"/_next/static/chunks/029j7cf7sz3-b.js","async":true}],["$","script","script-6",{"src":"/_next/static/chunks/2_b9fch0wdc8k.js","async":true}]],["$","html",null,{"lang":"vi","suppressHydrationWarning":true,"children":[["$","head",null,{"children":["$","script",null,{"dangerouslySetInnerHTML":{"__html":"try{var t=localStorage.getItem(\"theme\");if(!t)t=matchMedia(\"(prefers-color-scheme: dark)\").matches?\"dark\":\"light\";document.documentElement.dataset.theme=t}catch(e){}"}}]}],["$","body",null,{"children":[["$","$L9",null,{"id":"google-tag-manager","strategy":"afterInteractive","children":"(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s);j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-PMQ7QDZH');"}],["$","header",null,{"className":"top","children":["$","div",null,{"className":"wrap","children":[["$","$La",null,{"href":"/","className":"logo","children":"Học cùng Tuấn"}],["$","$Lb",null,{"children":[["$","$La",null,{"href":"/truong-hoc/","children":"🏫 Trường học"}],["$","$La",null,{"href":"/lo-luyen/","children":"🔥 Lò luyện"}],["$","$La",null,{"href":"/cau-lac-bo/","children":"🌏 Câu lạc bộ"}],["$","$La",null,{"href":"/lop-gia-toc/","children":"🚀 Lớp gia tốc"}],["$","$La",null,{"href":"/on-tap/","children":"🔁 Ôn tập"}],["$","$La",null,{"href":"/vuon/","children":"🌳 Vườn"}],["$","$Lc",null,{}]]}],["$","$Ld",null,{}],["$","$Le",null,{}]]}]}],["$","main",null,{"children":["$","$Lf",null,{"parallelRouterKey":"children","template":["$","$L10",null,{}],"notFound":[["$","div",null,{"className":"wrap gt-page","children":[["$","$L12",null,{}],["$","h1",null,{"children":"Không tìm thấy trang"}],["$","p",null,{"className":"muted","children":["Trang này không có hoặc đã đổi chỗ. ",["$","$La",null,{"href":"/","children":"Về trang chủ"}]]}]]}],[]]}]}],["$","footer",null,{"children":["$","div",null,{"className":"wrap gt-foot","children":[["$","span",null,{"children":["© ",2027," ","Học cùng Tuấn"," · ",["$","$La",null,{"href":"/mien-tru-trach-nhiem/","children":"Miễn trừ trách nhiệm"}]]}],["$","$L13",null,{"ds":[{"icon":"home","ten":"Trang chủ luuvantuan.com","url":"https://luuvantuan.com"},{"icon":"facebook","ten":"Facebook @luuvantuandotcom","url":"https://www.facebook.com/luuvantuandotcom"},{"icon":"youtube","ten":"YouTube @luuvantuandotcom","url":"https://www.youtube.com/@luuvantuandotcom"},{"icon":"tiktok","ten":"TikTok @luuvantuandotcom","url":"https://www.tiktok.com/@luuvantuandotcom"},{"icon":"instagram","ten":"Instagram @luuvantuandotcom","url":"https://www.instagram.com/luuvantuandotcom"},{"icon":"threads","ten":"Threads @luuvantuandotcom","url":"https://www.threads.com/@luuvantuandotcom"},{"icon":"x","ten":"X @luuvantuan_com","url":"https://x.com/luuvantuan_com"},{"icon":"linkedin","ten":"LinkedIn @luuvantuan","url":"https://www.linkedin.com/in/luuvantuan"},{"icon":"shop","ten":"Shop LVT shop.luuvantuan.com","url":"https://shop.luuvantuan.com"},{"icon":"zalo","ten":"Zalo 0982310892","url":"https://zalo.me/0982310892"}],"nhan":"Theo dõi:"}]]}]}],["$","$L14",null,{}],["$","$L15",null,{}],["$","$L16",null,{}],["$","$L17",null,{}],["$","script",null,{"type":"application/json","id":"cau-cua-anh","dangerouslySetInnerHTML":{"__html":"{\"cau\":[],\"rieng\":false,\"an\":[]}"}}],["$","$L18",null,{}]]}]]}]]}],"p":"$@19","v":null,"s":"$1a"},"c":"$Q1b"},"h":{"r":["$","$1","h",{"children":[null,["$","$L28",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L2a",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$2b",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Câu lạc bộ Bóng đá | Học cùng Tuấn"}],["$","meta","1",{"name":"description","content":"Học cùng Tuấn bằng tiếng Việt: trường học lớp 1–12, câu lạc bộ ngoại ngữ, Calisthenics, Gym, Yoga, Bóng đá, Thiền, Y học cổ truyền, lớp học gia tốc tư duy, kinh doanh, marketing. Miễn phí."}],"$L2c","$L2d","$L2e","$L2f"]}]}],null]}],null]}],"p":"$@30","v":null,"s":"$1a"}},"a":"$@31","u":"$@32","b":"gR45KwEIs4YoIA5DXEq1n"}
-33:I[79544,["$2","$3","$4","$5","$6","$7","$8"],"ClubAdmin"]
-34:I[79544,["$2","$3","$4","$5","$6","$7","$8"],"Sortable"]
-35:I[79544,["$2","$3","$4","$5","$6","$7","$8"],"CoverEdit"]
-36:I[79544,["$2","$3","$4","$5","$6","$7","$8"],"AddCourse"]
-38:I[97367,["$2","$3","$4","$5","$6","$7","$8"],"OutletBoundary"]
-3a:I[27201,["$2","$3","$4","$5","$6","$7","$8"],"IconMark"]
-21:["$","p",null,{"className":"small","children":["$","$La",null,{"href":"/cau-lac-bo/","children":"← Câu lạc bộ"}]}]
-22:["$","section",null,{"className":"gt-hero","children":[["$","h1",null,{"children":["CLB ","Bóng đá"]}],["$","p",null,{"className":"muted","children":"Bốn cấp từ người mới tới tập như nhà nghề, lấy cách Ronaldo tập luyện làm chuẩn. Đạt bài kiểm tra mới lên cấp sau."}],"$undefined"]}]
-23:["$","$L33",null,{"clubKey":"bong-da","name":"Bóng đá","desc":"Bốn cấp từ người mới tới tập như nhà nghề, lấy cách Ronaldo tập luyện làm chuẩn. Đạt bài kiểm tra mới lên cấp sau.","image":"","hidden":false}]
-24:["$","section",null,{"className":"gt-section","children":[["$","h2",null,{"children":"Lộ trình sinh hoạt"}],["$","$L34",null,{"listKey":"clb:bong-da","ids":["bong-da-cap-1-lam-chu-qua-bong","bong-da-cap-2-hai-chan-deu-kheo","bong-da-cap-3-vao-tran","bong-da-cap-4-tap-nhu-nha-nghe"],"as":"ol","className":"gt-path","numberBase":1,"children":[["$","li","bong-da-cap-1-lam-chu-qua-bong",{"children":[["$","span",null,{"className":"gt-step","children":1}],["$","$La",null,{"href":"/khoa/bong-da-cap-1-lam-chu-qua-bong/","className":"card gt-course area-bong-da","children":[[["$","span",null,{"className":"gt-ph","role":"img","aria-label":"Bóng đá cấp 1: đôi chân dẫn bóng qua hàng cọc","style":{"backgroundImage":"url(https://images.pexels.com/photos/7188095/pexels-photo-7188095.jpeg?auto=compress&cs=tinysrgb&w=900)"}}],["$","$L35",null,{"kind":"courses","id":"bong-da-cap-1-lam-chu-qua-bong","name":"bong-da-cap-1-lam-chu-qua-bong"}]],"$undefined",["$","b",null,{"children":"Bóng đá cấp 1: Làm chủ quả bóng"}],["$","span",null,{"className":"muted small","children":"Sáu tuần đầu với quả bóng: khởi động an toàn, tâng, dẫn, chuyền và đỡ bằng lòng trong. Cuối khoá có bài kiểm tra năm phần để lên cấp 2."}],["$","span",null,{"className":"gt-meta small","children":[6," ","bài"," · Mới bắt đầu"]}]]}]]}],["$","li","bong-da-cap-2-hai-chan-deu-kheo",{"children":[["$","span",null,{"className":"gt-step","children":2}],["$","$La",null,{"href":"/khoa/bong-da-cap-2-hai-chan-deu-kheo/","className":"card gt-course area-bong-da","children":[[["$","span",null,{"className":"gt-ph","role":"img","aria-label":"Bóng đá cấp 2: dẫn bóng qua cọc trong buổi tập","style":{"backgroundImage":"url(https://images.pexels.com/photos/30584994/pexels-photo-30584994.jpeg?auto=compress&cs=tinysrgb&w=900)"}}],["$","$L35",null,{"kind":"courses","id":"bong-da-cap-2-hai-chan-deu-kheo","name":"bong-da-cap-2-hai-chan-deu-kheo"}]],"$undefined",["$","b",null,{"children":"Bóng đá cấp 2: Hai chân đều khéo"}],["$","span",null,{"className":"muted small","children":"Tám tuần để hai chân đều dùng được: nhìn trước khi nhận, đỡ bước một, qua người, sút, chân không thuận và tốc độ. Đạt năm trên sáu phần thì lên cấp 3."}],["$","span",null,{"className":"gt-meta small","children":[6," ","bài"," · Đã đạt cấp 1"]}]]}]]}],["$","li","bong-da-cap-3-vao-tran",{"children":[["$","span",null,{"className":"gt-step","children":3}],["$","$La",null,{"href":"/khoa/bong-da-cap-3-vao-tran/","className":"card gt-course area-bong-da","children":[[["$","span",null,{"className":"gt-ph","role":"img","aria-label":"Bóng đá cấp 3: sút bóng giữa các đối thủ trong trận","style":{"backgroundImage":"url(https://images.pexels.com/photos/30726633/pexels-photo-30726633.jpeg?auto=compress&cs=tinysrgb&w=900)"}}],["$","$L35",null,{"kind":"courses","id":"bong-da-cap-3-vao-tran","name":"bong-da-cap-3-vao-tran"}]],"$undefined",["$","b",null,{"children":"Bóng đá cấp 3: Vào trận"}],["$","span",null,{"className":"muted small","children":"Mười tuần đưa kỹ thuật vào trận: chạy chỗ, bật tường, phòng ngự, đánh đầu theo tuổi, sức bền và sức mạnh."}],["$","span",null,{"className":"gt-meta small","children":[6," ","bài"," · Đã đạt cấp 2"]}]]}]]}],["$","li","bong-da-cap-4-tap-nhu-nha-nghe",{"children":[["$","span",null,{"className":"gt-step","children":4}],["$","$La",null,{"href":"/khoa/bong-da-cap-4-tap-nhu-nha-nghe/","className":"card gt-course area-bong-da","children":[[["$","span",null,{"className":"gt-ph","role":"img","aria-label":"Bóng đá cấp 4: bật cao tranh bóng trên sân vận động","style":{"backgroundImage":"url(https://images.pexels.com/photos/37335296/pexels-photo-37335296.jpeg?auto=compress&cs=tinysrgb&w=900)"}}],["$","$L35",null,{"kind":"courses","id":"bong-da-cap-4-tap-nhu-nha-nghe","name":"bong-da-cap-4-tap-nhu-nha-nghe"}]],"$undefined",["$","b",null,{"children":"Bóng đá cấp 4: Tập như nhà nghề"}],["$","span",null,{"className":"muted small","children":"Mười hai tuần tập theo nếp của cầu thủ nhà nghề: tập thêm có chủ đích, dứt điểm, bật cao, đá phạt, ăn ngủ và phục hồi, rồi bài kiểm tra tốt nghiệp."}],["$","span",null,{"className":"gt-meta small","children":[6," ","bài"," · Đã đạt cấp 3"]}]]}]]}]]}],["$","$L36",null,{"area":"bong-da","maxNo":3035,"label":"CLB Bóng đá"}],"$L37"]}]
-25:["$","$L38",null,{"children":["$","$2b",null,{"name":"Next.MetadataOutlet","children":"$@39"}]}]
-2c:["$","meta","2",{"name":"application-name","content":"Học cùng Tuấn"}]
-2d:["$","link","3",{"rel":"icon","href":"/icons/icon-192.png"}]
-2e:["$","link","4",{"rel":"apple-touch-icon","href":"/icons/apple-180.png"}]
-2f:["$","$L3a","5",{}]
-3b:I[79544,["$2","$3","$4","$5","$6","$7","$8"],"HiddenCourses"]
-1a:300
-37:["$","$L3b",null,{"list":[]}]
-39:null
-32:true
-1a:C
-31:0
-1f:"$undefined"
-1c:"$undefined"
-19:"$undefined"
-30:"$undefined"
-26:"$undefined"
+2:"$Sreact.fragment"
+3:"/_next/static/chunks/3qfy96eoyh-ek.js"
+4:"/_next/static/chunks/2t-3uhg1pvzdb.js"
+5:"/_next/static/chunks/2z2vo1lybdy_3.js"
+6:"/_next/static/chunks/3tlr34k5j8nii.js"
+7:"/_next/static/chunks/43d1rhmxm5oa5.js"
+8:"/_next/static/chunks/029j7cf7sz3-b.js"
+9:"/_next/static/chunks/0z4nzbf2f5w3r.js"
+a:I[39756,["$3","$4","$5","$6","$7","$8","$9"],"default"]
+b:I[37457,["$3","$4","$5","$6","$7","$8","$9"],"default"]
+12:I[22016,["$3","$4","$5","$6","$7","$8","$9"],""]
+13:I[79544,["$3","$4","$5","$6","$7","$8","$9"],"ClubAdmin"]
+14:I[79544,["$3","$4","$5","$6","$7","$8","$9"],"Sortable"]
+15:I[79544,["$3","$4","$5","$6","$7","$8","$9"],"CoverEdit"]
+1b:"ViewportBoundary"
+1c:I[97367,["$3","$4","$5","$6","$7","$8","$9"],"$1b"]
+1d:"MetadataBoundary"
+1e:I[97367,["$3","$4","$5","$6","$7","$8","$9"],"$1d"]
+1f:"$Sreact.suspense"
+20:I[27201,["$3","$4","$5","$6","$7","$8","$9"],"IconMark"]
+d:X
+d:C
+e:X
+11:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","div",null,{"className":"wrap gt-page area-bong-da","children":[["$","p",null,{"className":"small","children":["$","$L12",null,{"href":"/cau-lac-bo/","children":"← Câu lạc bộ"}]}],["$","section",null,{"className":"gt-hero","children":[["$","h1",null,{"children":["CLB ","Bóng đá"]}],["$","p",null,{"className":"muted","children":"Bốn cấp từ người mới tới tập như nhà nghề, lấy cách Ronaldo tập luyện làm chuẩn. Đạt bài kiểm tra mới lên cấp sau."}],"$undefined"]}],["$","$L13",null,{"clubKey":"bong-da","name":"Bóng đá","desc":"Bốn cấp từ người mới tới tập như nhà nghề, lấy cách Ronaldo tập luyện làm chuẩn. Đạt bài kiểm tra mới lên cấp sau.","image":"","hidden":false}],["$","section",null,{"className":"gt-section","children":[["$","h2",null,{"children":"Lộ trình sinh hoạt"}],["$","$L14",null,{"listKey":"clb:bong-da","ids":["bong-da-cap-1-lam-chu-qua-bong","bong-da-cap-2-hai-chan-deu-kheo","bong-da-cap-3-vao-tran","bong-da-cap-4-tap-nhu-nha-nghe"],"as":"ol","className":"gt-path","numberBase":1,"children":[["$","li","bong-da-cap-1-lam-chu-qua-bong",{"children":[["$","span",null,{"className":"gt-step","children":1}],["$","$L12",null,{"href":"/khoa/bong-da-cap-1-lam-chu-qua-bong/","className":"card gt-course area-bong-da","children":[[["$","span",null,{"className":"gt-ph","role":"img","aria-label":"Bóng đá cấp 1: đôi chân dẫn bóng qua hàng cọc","style":{"backgroundImage":"url(https://images.pexels.com/photos/7188095/pexels-photo-7188095.jpeg?auto=compress&cs=tinysrgb&w=900)"}}],["$","$L15",null,{"kind":"courses","id":"bong-da-cap-1-lam-chu-qua-bong","name":"bong-da-cap-1-lam-chu-qua-bong"}]],"$undefined",["$","b",null,{"children":"Bóng đá cấp 1: Làm chủ quả bóng"}],["$","span",null,{"className":"muted small","children":"Sáu tuần đầu với quả bóng: khởi động an toàn, tâng, dẫn, chuyền và đỡ bằng lòng trong. Cuối khoá có bài kiểm tra năm phần để lên cấp 2."}],["$","span",null,{"className":"gt-meta small","children":[6," ","bài"," · Mới bắt đầu"]}]]}]]}],["$","li","bong-da-cap-2-hai-chan-deu-kheo",{"children":[["$","span",null,{"className":"gt-step","children":2}],["$","$L12",null,{"href":"/khoa/bong-da-cap-2-hai-chan-deu-kheo/","className":"card gt-course area-bong-da","children":[[["$","span",null,{"className":"gt-ph","role":"img","aria-label":"Bóng đá cấp 2: dẫn bóng qua cọc trong buổi tập","style":{"backgroundImage":"url(https://images.pexels.com/photos/30584994/pexels-photo-30584994.jpeg?auto=compress&cs=tinysrgb&w=900)"}}],["$","$L15",null,{"kind":"courses","id":"bong-da-cap-2-hai-chan-deu-kheo","name":"bong-da-cap-2-hai-chan-deu-kheo"}]],"$undefined",["$","b",null,{"children":"Bóng đá cấp 2: Hai chân đều khéo"}],["$","span",null,{"className":"muted small","children":"Tám tuần để hai chân đều dùng được: nhìn trước khi nhận, đỡ bước một, qua người, sút, chân không thuận và tốc độ. Đạt năm trên sáu phần thì lên cấp 3."}],["$","span",null,{"className":"gt-meta small","children":[6," ","bài"," · Đã đạt cấp 1"]}]]}]]}],["$","li","bong-da-cap-3-vao-tran",{"children":[["$","span",null,{"className":"gt-step","children":3}],["$","$L12",null,{"href":"/khoa/bong-da-cap-3-vao-tran/","className":"card gt-course area-bong-da","children":[[["$","span",null,{"className":"gt-ph","role":"img","aria-label":"Bóng đá cấp 3: sút bóng giữa các đối thủ trong trận","style":{"backgroundImage":"url(https://images.pexels.com/photos/30726633/pexels-photo-30726633.jpeg?auto=compress&cs=tinysrgb&w=900)"}}],["$","$L15",null,{"kind":"courses","id":"bong-da-cap-3-vao-tran","name":"bong-da-cap-3-vao-tran"}]],"$undefined",["$","b",null,{"children":"Bóng đá cấp 3: Vào trận"}],["$","span",null,{"className":"muted small","children":"Mười tuần đưa kỹ thuật vào trận: chạy chỗ, bật tường, phòng ngự, đánh đầu theo tuổi, sức bền và sức mạnh."}],["$","span",null,{"className":"gt-meta small","children":[6," ","bài"," · Đã đạt cấp 2"]}]]}]]}],["$","li","bong-da-cap-4-tap-nhu-nha-nghe",{"children":[["$","span",null,{"className":"gt-step","children":4}],"$L16"]}]]}],"$L17","$L18"]}]]}],null,"$L19"]}],"p":"$@1a","v":null,"s":"$e"}}]]
+f:[["children",{"s":{"n":"lang","t":"d","k":"bong-da","s":["calisthenics"]},"h":65632,"d":{"r":["$","$2","c",{"children":[null,["$","$La",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@10","v":"$d","s":"$e"},"c":"$Q11"}]]
+1:[["children",{"s":"cau-lac-bo","h":131136,"d":{"r":["$","$2","c",{"children":[null,["$","$La",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@c","v":"$d","s":"$e"},"c":"$Qf"}]]
+0:{"t":{"t":{"s":"","h":131088,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L1c",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L1e",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$1f",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Câu lạc bộ Bóng đá | Học cùng Tuấn"}],["$","meta","1",{"name":"description","content":"Học cùng Tuấn bằng tiếng Việt: trường học lớp 1–12, câu lạc bộ ngoại ngữ, Calisthenics, Gym, Yoga, Bóng đá, Thiền, Y học cổ truyền, lớp học gia tốc tư duy, kinh doanh, marketing. Miễn phí."}],["$","meta","2",{"name":"application-name","content":"Học cùng Tuấn"}],["$","link","3",{"rel":"icon","href":"/icons/icon-192.png"}],["$","link","4",{"rel":"apple-touch-icon","href":"/icons/apple-180.png"}],["$","$L20","5",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@21","v":null,"s":"$e"}},"a":"$@22","u":"$@23","b":"gBcM2GhploNOX28A715u_"}
+24:I[79544,["$3","$4","$5","$6","$7","$8","$9"],"AddCourse"]
+25:I[79544,["$3","$4","$5","$6","$7","$8","$9"],"HiddenCourses"]
+26:I[97367,["$3","$4","$5","$6","$7","$8","$9"],"OutletBoundary"]
+16:["$","$L12",null,{"href":"/khoa/bong-da-cap-4-tap-nhu-nha-nghe/","className":"card gt-course area-bong-da","children":[[["$","span",null,{"className":"gt-ph","role":"img","aria-label":"Bóng đá cấp 4: bật cao tranh bóng trên sân vận động","style":{"backgroundImage":"url(https://images.pexels.com/photos/37335296/pexels-photo-37335296.jpeg?auto=compress&cs=tinysrgb&w=900)"}}],["$","$L15",null,{"kind":"courses","id":"bong-da-cap-4-tap-nhu-nha-nghe","name":"bong-da-cap-4-tap-nhu-nha-nghe"}]],"$undefined",["$","b",null,{"children":"Bóng đá cấp 4: Tập như nhà nghề"}],["$","span",null,{"className":"muted small","children":"Mười hai tuần tập theo nếp của cầu thủ nhà nghề: tập thêm có chủ đích, dứt điểm, bật cao, đá phạt, ăn ngủ và phục hồi, rồi bài kiểm tra tốt nghiệp."}],["$","span",null,{"className":"gt-meta small","children":[6," ","bài"," · Đã đạt cấp 3"]}]]}]
+17:["$","$L24",null,{"area":"bong-da","maxNo":3035,"label":"CLB Bóng đá"}]
+18:["$","$L25",null,{"list":[]}]
+19:["$","$L26",null,{"children":["$","$1f",null,{"name":"Next.MetadataOutlet","children":"$@27"}]}]
+23:true
+e:300
+27:null
+e:C
+22:0
+10:"$undefined"
+c:"$undefined"
+21:"$undefined"
+1a:"$undefined"

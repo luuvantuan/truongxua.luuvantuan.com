@@ -1,6 +1,6 @@
 :HL["/_next/static/chunks/11yyqrgwx4kda.css","style"]
-:HL["/_next/static/chunks/1l5_w7q8-tf3t.css","style"]
+:HL["/_next/static/chunks/3bkt16_9oijsy.css","style"]
 3:[["children",{"s":"__PAGE__","h":160}]]
 2:[["children",{"s":{"n":"slug","t":"d","k":"mkt-k7-1-marketing-that-ra-la-gi","s":[]},"h":65632,"c":"$Q3"}]]
-1:[["children",{"s":"posts","h":131168,"c":"$Q2"}]]
-0:{"b":"gR45KwEIs4YoIA5DXEq1n","t":{"t":{"s":"","h":131152,"c":"$Q1"}}}
+1:[["children",{"s":"posts","h":131136,"c":"$Q2"}]]
+0:{"b":"gBcM2GhploNOX28A715u_","t":{"t":{"s":"","h":131088,"c":"$Q1"}}}

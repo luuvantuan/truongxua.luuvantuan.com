@@ -1,70 +1,44 @@
-1:"$Sreact.fragment"
-2:"/_next/static/chunks/3qfy96eoyh-ek.js"
-3:"/_next/static/chunks/2t-3uhg1pvzdb.js"
-4:"/_next/static/chunks/2z2vo1lybdy_3.js"
-5:"/_next/static/chunks/3tlr34k5j8nii.js"
-6:"/_next/static/chunks/36sltkelt7h-u.js"
-7:"/_next/static/chunks/029j7cf7sz3-b.js"
-8:"/_next/static/chunks/2_b9fch0wdc8k.js"
-9:I[79520,["$2","$3","$4","$5","$6","$7","$8"],""]
-a:"/_next/static/chunks/23vbwzye7nhrp.js"
-b:"/_next/static/chunks/305e0p3zvuuqk.js"
-c:I[22016,["$2","$3","$4","$5","$6","$7","$8","$a","$b"],""]
-d:I[65617,["$2","$3","$4","$5","$6","$7","$8"],"default"]
-e:I[8366,["$2","$3","$4","$5","$6","$7","$8"],"default"]
-f:I[13567,["$2","$3","$4","$5","$6","$7","$8"],"default"]
-10:I[62474,["$2","$3","$4","$5","$6","$7","$8"],"default"]
-11:I[39756,["$2","$3","$4","$5","$6","$7","$8"],"default"]
-12:I[37457,["$2","$3","$4","$5","$6","$7","$8"],"default"]
-13:"/_next/static/chunks/1c9kst75mglia.js"
-14:I[49135,["$2","$3","$4","$5","$6","$7","$8","$13"],"default"]
-15:I[73951,["$2","$3","$4","$5","$6","$7","$8"],"default"]
-16:I[10867,["$2","$3","$4","$5","$6","$7","$8"],"default"]
-17:I[99787,["$2","$3","$4","$5","$6","$7","$8"],"default"]
-18:I[60717,["$2","$3","$4","$5","$6","$7","$8"],"default"]
-19:I[95840,["$2","$3","$4","$5","$6","$7","$8"],"default"]
-1a:I[93517,["$2","$3","$4","$5","$6","$7","$8"],"default"]
-2c:"ViewportBoundary"
-2d:I[97367,["$2","$3","$4","$5","$6","$7","$8"],"$2c"]
-2e:"MetadataBoundary"
-2f:I[97367,["$2","$3","$4","$5","$6","$7","$8"],"$2e"]
-30:"$Sreact.suspense"
-:HL["/_next/static/chunks/11yyqrgwx4kda.css","style"]
-:HL["/_next/static/chunks/1l5_w7q8-tf3t.css","style"]
-1c:X
-1f:X
-1f:C
-22:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","div",null,{"className":"wrap gt-page area-marketing","children":["$L23","$L24","$L25","$L26","$L27"]}],["$L28","$L29"],"$L2a"]}],"p":"$@2b","v":null,"s":"$1c"}}]]
-20:[["children",{"s":{"n":"slug","t":"d","k":"lich-su-de-hieu-hom-nay","s":[]},"h":65632,"d":{"r":["$","$1","c",{"children":[null,["$","$L11",null,{"parallelRouterKey":"children","template":["$","$L12",null,{}]}]]}],"p":"$@21","v":"$1f","s":"$1c"},"c":"$Q22"}]]
-1d:[["children",{"s":"khoa","h":131168,"d":{"r":["$","$1","c",{"children":[null,["$","$L11",null,{"parallelRouterKey":"children","template":["$","$L12",null,{}]}]]}],"p":"$@1e","v":"$1f","s":"$1c"},"c":"$Q20"}]]
-0:{"t":{"t":{"s":"","h":131152,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/11yyqrgwx4kda.css","precedence":"next"}],["$","link","1",{"rel":"stylesheet","href":"/_next/static/chunks/1l5_w7q8-tf3t.css","precedence":"next"}],["$","script","script-0",{"src":"/_next/static/chunks/3qfy96eoyh-ek.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/2t-3uhg1pvzdb.js","async":true}],["$","script","script-2",{"src":"/_next/static/chunks/2z2vo1lybdy_3.js","async":true}],["$","script","script-3",{"src":"/_next/static/chunks/3tlr34k5j8nii.js","async":true}],["$","script","script-4",{"src":"/_next/static/chunks/36sltkelt7h-u.js","async":true}],["$","script","script-5",{"src":"/_next/static/chunks/029j7cf7sz3-b.js","async":true}],["$","script","script-6",{"src":"/_next/static/chunks/2_b9fch0wdc8k.js","async":true}]],["$","html",null,{"lang":"vi","suppressHydrationWarning":true,"children":[["$","head",null,{"children":["$","script",null,{"dangerouslySetInnerHTML":{"__html":"try{var t=localStorage.getItem(\"theme\");if(!t)t=matchMedia(\"(prefers-color-scheme: dark)\").matches?\"dark\":\"light\";document.documentElement.dataset.theme=t}catch(e){}"}}]}],["$","body",null,{"children":[["$","$L9",null,{"id":"google-tag-manager","strategy":"afterInteractive","children":"(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s);j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-PMQ7QDZH');"}],["$","header",null,{"className":"top","children":["$","div",null,{"className":"wrap","children":[["$","$Lc",null,{"href":"/","className":"logo","children":"Học cùng Tuấn"}],["$","$Ld",null,{"children":[["$","$Lc",null,{"href":"/truong-hoc/","children":"🏫 Trường học"}],["$","$Lc",null,{"href":"/lo-luyen/","children":"🔥 Lò luyện"}],["$","$Lc",null,{"href":"/cau-lac-bo/","children":"🌏 Câu lạc bộ"}],["$","$Lc",null,{"href":"/lop-gia-toc/","children":"🚀 Lớp gia tốc"}],["$","$Lc",null,{"href":"/on-tap/","children":"🔁 Ôn tập"}],["$","$Lc",null,{"href":"/vuon/","children":"🌳 Vườn"}],["$","$Le",null,{}]]}],["$","$Lf",null,{}],["$","$L10",null,{}]]}]}],["$","main",null,{"children":["$","$L11",null,{"parallelRouterKey":"children","template":["$","$L12",null,{}],"notFound":[["$","div",null,{"className":"wrap gt-page","children":[["$","$L14",null,{}],["$","h1",null,{"children":"Không tìm thấy trang"}],["$","p",null,{"className":"muted","children":["Trang này không có hoặc đã đổi chỗ. ",["$","$Lc",null,{"href":"/","children":"Về trang chủ"}]]}]]}],[]]}]}],["$","footer",null,{"children":["$","div",null,{"className":"wrap gt-foot","children":[["$","span",null,{"children":["© ",2027," ","Học cùng Tuấn"," · ",["$","$Lc",null,{"href":"/mien-tru-trach-nhiem/","children":"Miễn trừ trách nhiệm"}]]}],["$","$L15",null,{"ds":[{"icon":"home","ten":"Trang chủ luuvantuan.com","url":"https://luuvantuan.com"},{"icon":"facebook","ten":"Facebook @luuvantuandotcom","url":"https://www.facebook.com/luuvantuandotcom"},{"icon":"youtube","ten":"YouTube @luuvantuandotcom","url":"https://www.youtube.com/@luuvantuandotcom"},{"icon":"tiktok","ten":"TikTok @luuvantuandotcom","url":"https://www.tiktok.com/@luuvantuandotcom"},{"icon":"instagram","ten":"Instagram @luuvantuandotcom","url":"https://www.instagram.com/luuvantuandotcom"},{"icon":"threads","ten":"Threads @luuvantuandotcom","url":"https://www.threads.com/@luuvantuandotcom"},{"icon":"x","ten":"X @luuvantuan_com","url":"https://x.com/luuvantuan_com"},{"icon":"linkedin","ten":"LinkedIn @luuvantuan","url":"https://www.linkedin.com/in/luuvantuan"},{"icon":"shop","ten":"Shop LVT shop.luuvantuan.com","url":"https://shop.luuvantuan.com"},{"icon":"zalo","ten":"Zalo 0982310892","url":"https://zalo.me/0982310892"}],"nhan":"Theo dõi:"}]]}]}],["$","$L16",null,{}],["$","$L17",null,{}],["$","$L18",null,{}],["$","$L19",null,{}],["$","script",null,{"type":"application/json","id":"cau-cua-anh","dangerouslySetInnerHTML":{"__html":"{\"cau\":[],\"rieng\":false,\"an\":[]}"}}],["$","$L1a",null,{}]]}]]}]]}],"p":"$@1b","v":null,"s":"$1c"},"c":"$Q1d"},"h":{"r":["$","$1","h",{"children":[null,["$","$L2d",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L2f",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$30",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Lịch sử để hiểu hôm nay | Học cùng Tuấn"}],["$","meta","1",{"name":"description","content":"Đọc lịch sử để ra quyết định làm ăn: thời bao cấp, Đổi mới 1986, hội nhập WTO và các hiệp định, doanh nghiệp lên xuống, và câu chuyện thật của nông sản quê mình."}],"$L31","$L32","$L33","$L34"]}]}],"$L35"]}],null]}],"p":"$@36","v":null,"s":"$1c"}},"a":"$@37","u":"$@38","b":"gR45KwEIs4YoIA5DXEq1n"}
-39:I[64150,["$2","$3","$4","$5","$6","$7","$8","$a","$b"],"default"]
-3a:I[17875,["$2","$3","$4","$5","$6","$7","$8","$a","$b"],"CourseToolLinks"]
-3b:I[79544,["$2","$3","$4","$5","$6","$7","$8","$a","$b"],"CourseAdmin"]
-3c:I[79544,["$2","$3","$4","$5","$6","$7","$8","$a","$b"],"Sortable"]
-3d:I[79544,["$2","$3","$4","$5","$6","$7","$8","$a","$b"],"AddLesson"]
-3e:I[97367,["$2","$3","$4","$5","$6","$7","$8"],"OutletBoundary"]
-40:I[27201,["$2","$3","$4","$5","$6","$7","$8"],"IconMark"]
-23:["$","p",null,{"className":"small","children":["$","$Lc",null,{"href":"/lop-gia-toc/","children":["← ","Lớp học gia tốc"]}]}]
-24:["$","section",null,{"className":"gt-hero gt-accel-hero","children":[["$","span",null,{"className":"gt-tag","children":["Lớp học gia tốc · ",6," chặng"]}],["$","h1",null,{"children":"Lịch sử để hiểu hôm nay"}],["$","p",null,{"className":"","children":"Đọc lịch sử để ra quyết định làm ăn: thời bao cấp, Đổi mới 1986, hội nhập WTO và các hiệp định, doanh nghiệp lên xuống, và câu chuyện thật của nông sản quê mình."}],["$","$Lc",null,{"className":"btn","href":"/posts/ls-k73-1-vi-sao-hoc-lich-su/","children":"Bắt đầu chặng 1"}],["$","$L39",null,{"slugs":["ls-k73-1-vi-sao-hoc-lich-su","ls-k73-2-kinh-te-truoc-doi-moi","ls-k73-3-doi-moi-1986","ls-k73-4-hoi-nhap-wto-va-fta","ls-k73-5-doanh-nghiep-len-va-xuong","ls-k73-6-lang-nghe-va-nong-san-que-minh"]}],["$","$L3a",null,{"slug":"lich-su-de-hieu-hom-nay","school":false}]]}]
-25:["$","$L3b",null,{"slug":"lich-su-de-hieu-hom-nay","name":"Lịch sử để hiểu hôm nay","subtitle":"Đọc lịch sử để ra quyết định làm ăn: thời bao cấp, Đổi mới 1986, hội nhập WTO và các hiệp định, doanh nghiệp lên xuống, và câu chuyện thật của nông sản quê mình.","image":"","hidden":false}]
-26:["$","section",null,{"className":"gt-section","children":[["$","h2",null,{"children":"Những điều em học được"}],["$","ul",null,{"className":"gt-learn","children":[["$","li","0",{"children":"Bốn câu hỏi để đọc một chuyện cũ"}],["$","li","1",{"children":"Giá là tín hiệu: bài học thời tem phiếu"}],["$","li","2",{"children":"Đổi mới 1986 và bài học về động lực"}],["$","li","3",{"children":"Các mốc hội nhập và luật vào cửa của mỗi hiệp định"}],["$","li","4",{"children":"Nhận ra sớm khi món mình bán lỗi thời"}],["$","li","5",{"children":"Viết câu chuyện sản phẩm có chi tiết, có nguồn"}]]}]]}]
-27:["$","section",null,{"className":"gt-section","children":[["$","h2",null,{"children":"Hành trình 6 chặng"}],["$","$L3c",null,{"listKey":"khoa:lich-su-de-hieu-hom-nay","ids":["ls-k73-1-vi-sao-hoc-lich-su","ls-k73-2-kinh-te-truoc-doi-moi","ls-k73-3-doi-moi-1986","ls-k73-4-hoi-nhap-wto-va-fta","ls-k73-5-doanh-nghiep-len-va-xuong","ls-k73-6-lang-nghe-va-nong-san-que-minh"],"as":"ol","className":"gt-journey","numberBase":1,"children":[["$","li","ls-k73-1-vi-sao-hoc-lich-su",{"children":["$","$Lc",null,{"href":"/posts/ls-k73-1-vi-sao-hoc-lich-su/","children":[["$","span",null,{"className":"gt-step","children":["Chặng"," ",1]}],["$","span",null,{"children":"Vì sao học lịch sử giúp ra quyết định"}]]}]}],["$","li","ls-k73-2-kinh-te-truoc-doi-moi",{"children":["$","$Lc",null,{"href":"/posts/ls-k73-2-kinh-te-truoc-doi-moi/","children":[["$","span",null,{"className":"gt-step","children":["Chặng"," ",2]}],["$","span",null,{"children":"Kinh tế Việt Nam trước Đổi mới"}]]}]}],["$","li","ls-k73-3-doi-moi-1986",{"children":["$","$Lc",null,{"href":"/posts/ls-k73-3-doi-moi-1986/","children":[["$","span",null,{"className":"gt-step","children":["Chặng"," ",3]}],["$","span",null,{"children":"Đổi mới 1986: thay đổi điều gì"}]]}]}],["$","li","ls-k73-4-hoi-nhap-wto-va-fta",{"children":["$","$Lc",null,{"href":"/posts/ls-k73-4-hoi-nhap-wto-va-fta/","children":[["$","span",null,{"className":"gt-step","children":["Chặng"," ",4]}],["$","span",null,{"children":"Việt Nam hội nhập: WTO và các hiệp định thương mại"}]]}]}],["$","li","ls-k73-5-doanh-nghiep-len-va-xuong",{"children":["$","$Lc",null,{"href":"/posts/ls-k73-5-doanh-nghiep-len-va-xuong/","children":[["$","span",null,{"className":"gt-step","children":["Chặng"," ",5]}],["$","span",null,{"children":"Những doanh nghiệp lên và xuống: bài học chung"}]]}]}],["$","li","ls-k73-6-lang-nghe-va-nong-san-que-minh",{"children":["$","$Lc",null,{"href":"/posts/ls-k73-6-lang-nghe-va-nong-san-que-minh/","children":[["$","span",null,{"className":"gt-step","children":["Chặng"," ",6]}],["$","span",null,{"children":"Lịch sử làng nghề và nông sản quê mình"}]]}]}]]}],["$","$L3d",null,{"courseNo":73,"courseName":"Lịch sử để hiểu hôm nay","courseSlug":"lich-su-de-hieu-hom-nay","nextNo":7}]]}]
-28:["$","script","script-0",{"src":"/_next/static/chunks/23vbwzye7nhrp.js","async":true}]
-29:["$","script","script-1",{"src":"/_next/static/chunks/305e0p3zvuuqk.js","async":true}]
-2a:["$","$L3e",null,{"children":["$","$30",null,{"name":"Next.MetadataOutlet","children":"$@3f"}]}]
-31:["$","meta","2",{"name":"application-name","content":"Học cùng Tuấn"}]
-32:["$","link","3",{"rel":"icon","href":"/icons/icon-192.png"}]
-33:["$","link","4",{"rel":"apple-touch-icon","href":"/icons/apple-180.png"}]
-34:["$","$L40","5",{}]
-35:null
-1c:300
-3f:null
-38:true
-1c:C
-37:0
-21:"$undefined"
-1e:"$undefined"
-1b:"$undefined"
-36:"$undefined"
-2b:"$undefined"
+2:"$Sreact.fragment"
+3:"/_next/static/chunks/3qfy96eoyh-ek.js"
+4:"/_next/static/chunks/2t-3uhg1pvzdb.js"
+5:"/_next/static/chunks/2z2vo1lybdy_3.js"
+6:"/_next/static/chunks/3tlr34k5j8nii.js"
+7:"/_next/static/chunks/43d1rhmxm5oa5.js"
+8:"/_next/static/chunks/029j7cf7sz3-b.js"
+9:"/_next/static/chunks/0z4nzbf2f5w3r.js"
+a:I[39756,["$3","$4","$5","$6","$7","$8","$9"],"default"]
+b:I[37457,["$3","$4","$5","$6","$7","$8","$9"],"default"]
+12:"/_next/static/chunks/23vbwzye7nhrp.js"
+13:"/_next/static/chunks/305e0p3zvuuqk.js"
+14:I[22016,["$3","$4","$5","$6","$7","$8","$9","$12","$13"],""]
+15:I[64150,["$3","$4","$5","$6","$7","$8","$9","$12","$13"],"default"]
+16:I[17875,["$3","$4","$5","$6","$7","$8","$9","$12","$13"],"CourseToolLinks"]
+17:I[79544,["$3","$4","$5","$6","$7","$8","$9","$12","$13"],"CourseAdmin"]
+18:I[79544,["$3","$4","$5","$6","$7","$8","$9","$12","$13"],"Sortable"]
+19:I[79544,["$3","$4","$5","$6","$7","$8","$9","$12","$13"],"AddLesson"]
+1e:"ViewportBoundary"
+1f:I[97367,["$3","$4","$5","$6","$7","$8","$9"],"$1e"]
+20:"MetadataBoundary"
+21:I[97367,["$3","$4","$5","$6","$7","$8","$9"],"$20"]
+22:"$Sreact.suspense"
+23:I[27201,["$3","$4","$5","$6","$7","$8","$9"],"IconMark"]
+d:X
+d:C
+e:X
+11:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","div",null,{"className":"wrap gt-page area-marketing","children":[["$","p",null,{"className":"small","children":["$","$L14",null,{"href":"/lop-gia-toc/","children":["← ","Lớp học gia tốc"]}]}],["$","section",null,{"className":"gt-hero gt-accel-hero","children":[["$","span",null,{"className":"gt-tag","children":["Lớp học gia tốc · ",6," chặng"]}],["$","h1",null,{"children":"Lịch sử để hiểu hôm nay"}],["$","p",null,{"className":"","children":"Đọc lịch sử để ra quyết định làm ăn: thời bao cấp, Đổi mới 1986, hội nhập WTO và các hiệp định, doanh nghiệp lên xuống, và câu chuyện thật của nông sản quê mình."}],["$","$L14",null,{"className":"btn","href":"/posts/ls-k73-1-vi-sao-hoc-lich-su/","children":"Bắt đầu chặng 1"}],["$","$L15",null,{"slugs":["ls-k73-1-vi-sao-hoc-lich-su","ls-k73-2-kinh-te-truoc-doi-moi","ls-k73-3-doi-moi-1986","ls-k73-4-hoi-nhap-wto-va-fta","ls-k73-5-doanh-nghiep-len-va-xuong","ls-k73-6-lang-nghe-va-nong-san-que-minh"]}],["$","$L16",null,{"slug":"lich-su-de-hieu-hom-nay","school":false}]]}],["$","$L17",null,{"slug":"lich-su-de-hieu-hom-nay","name":"Lịch sử để hiểu hôm nay","subtitle":"Đọc lịch sử để ra quyết định làm ăn: thời bao cấp, Đổi mới 1986, hội nhập WTO và các hiệp định, doanh nghiệp lên xuống, và câu chuyện thật của nông sản quê mình.","image":"","hidden":false}],["$","section",null,{"className":"gt-section","children":[["$","h2",null,{"children":"Những điều em học được"}],["$","ul",null,{"className":"gt-learn","children":[["$","li","0",{"children":"Bốn câu hỏi để đọc một chuyện cũ"}],["$","li","1",{"children":"Giá là tín hiệu: bài học thời tem phiếu"}],["$","li","2",{"children":"Đổi mới 1986 và bài học về động lực"}],["$","li","3",{"children":"Các mốc hội nhập và luật vào cửa của mỗi hiệp định"}],["$","li","4",{"children":"Nhận ra sớm khi món mình bán lỗi thời"}],["$","li","5",{"children":"Viết câu chuyện sản phẩm có chi tiết, có nguồn"}]]}]]}],["$","section",null,{"className":"gt-section","children":[["$","h2",null,{"children":"Hành trình 6 chặng"}],["$","$L18",null,{"listKey":"khoa:lich-su-de-hieu-hom-nay","ids":["ls-k73-1-vi-sao-hoc-lich-su","ls-k73-2-kinh-te-truoc-doi-moi","ls-k73-3-doi-moi-1986","ls-k73-4-hoi-nhap-wto-va-fta","ls-k73-5-doanh-nghiep-len-va-xuong","ls-k73-6-lang-nghe-va-nong-san-que-minh"],"as":"ol","className":"gt-journey","numberBase":1,"children":[["$","li","ls-k73-1-vi-sao-hoc-lich-su",{"children":["$","$L14",null,{"href":"/posts/ls-k73-1-vi-sao-hoc-lich-su/","children":[["$","span",null,{"className":"gt-step","children":["Chặng"," ",1]}],["$","span",null,{"children":"Vì sao học lịch sử giúp ra quyết định"}]]}]}],["$","li","ls-k73-2-kinh-te-truoc-doi-moi",{"children":["$","$L14",null,{"href":"/posts/ls-k73-2-kinh-te-truoc-doi-moi/","children":[["$","span",null,{"className":"gt-step","children":["Chặng"," ",2]}],["$","span",null,{"children":"Kinh tế Việt Nam trước Đổi mới"}]]}]}],["$","li","ls-k73-3-doi-moi-1986",{"children":["$","$L14",null,{"href":"/posts/ls-k73-3-doi-moi-1986/","children":[["$","span",null,{"className":"gt-step","children":["Chặng"," ",3]}],["$","span",null,{"children":"Đổi mới 1986: thay đổi điều gì"}]]}]}],["$","li","ls-k73-4-hoi-nhap-wto-va-fta",{"children":["$","$L14",null,{"href":"/posts/ls-k73-4-hoi-nhap-wto-va-fta/","children":[["$","span",null,{"className":"gt-step","children":["Chặng"," ",4]}],["$","span",null,{"children":"Việt Nam hội nhập: WTO và các hiệp định thương mại"}]]}]}],["$","li","ls-k73-5-doanh-nghiep-len-va-xuong",{"children":["$","$L14",null,{"href":"/posts/ls-k73-5-doanh-nghiep-len-va-xuong/","children":[["$","span",null,{"className":"gt-step","children":["Chặng"," ",5]}],["$","span",null,{"children":"Những doanh nghiệp lên và xuống: bài học chung"}]]}]}],["$","li","ls-k73-6-lang-nghe-va-nong-san-que-minh",{"children":["$","$L14",null,{"href":"/posts/ls-k73-6-lang-nghe-va-nong-san-que-minh/","children":[["$","span",null,{"className":"gt-step","children":["Chặng"," ",6]}],["$","span",null,{"children":"Lịch sử làng nghề và nông sản quê mình"}]]}]}]]}],["$","$L19",null,{"courseNo":73,"courseName":"Lịch sử để hiểu hôm nay","courseSlug":"lich-su-de-hieu-hom-nay","nextNo":7}]]}]]}],["$L1a","$L1b"],"$L1c"]}],"p":"$@1d","v":null,"s":"$e"}}]]
+f:[["children",{"s":{"n":"slug","t":"d","k":"lich-su-de-hieu-hom-nay","s":[]},"h":65632,"d":{"r":["$","$2","c",{"children":[null,["$","$La",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@10","v":"$d","s":"$e"},"c":"$Q11"}]]
+1:[["children",{"s":"khoa","h":131136,"d":{"r":["$","$2","c",{"children":[null,["$","$La",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@c","v":"$d","s":"$e"},"c":"$Qf"}]]
+0:{"t":{"t":{"s":"","h":131088,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L1f",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L21",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$22",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Lịch sử để hiểu hôm nay | Học cùng Tuấn"}],["$","meta","1",{"name":"description","content":"Đọc lịch sử để ra quyết định làm ăn: thời bao cấp, Đổi mới 1986, hội nhập WTO và các hiệp định, doanh nghiệp lên xuống, và câu chuyện thật của nông sản quê mình."}],["$","meta","2",{"name":"application-name","content":"Học cùng Tuấn"}],["$","link","3",{"rel":"icon","href":"/icons/icon-192.png"}],["$","link","4",{"rel":"apple-touch-icon","href":"/icons/apple-180.png"}],["$","$L23","5",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@24","v":null,"s":"$e"}},"a":"$@25","u":"$@26","b":"gBcM2GhploNOX28A715u_"}
+27:I[97367,["$3","$4","$5","$6","$7","$8","$9"],"OutletBoundary"]
+1a:["$","script","script-0",{"src":"/_next/static/chunks/23vbwzye7nhrp.js","async":true}]
+1b:["$","script","script-1",{"src":"/_next/static/chunks/305e0p3zvuuqk.js","async":true}]
+1c:["$","$L27",null,{"children":["$","$22",null,{"name":"Next.MetadataOutlet","children":"$@28"}]}]
+26:true
+e:300
+28:null
+e:C
+25:0
+10:"$undefined"
+c:"$undefined"
+24:"$undefined"
+1d:"$undefined"
