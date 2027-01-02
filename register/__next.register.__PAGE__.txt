@@ -5,7 +5,7 @@
 6:"/_next/static/chunks/3tlr34k5j8nii.js"
 7:"/_next/static/chunks/34lmbfyttn757.js"
 8:"/_next/static/chunks/029j7cf7sz3-b.js"
-9:"/_next/static/chunks/0z4nzbf2f5w3r.js"
+9:"/_next/static/chunks/246vfd7jpo58o.js"
 a:I[39756,["$3","$4","$5","$6","$7","$8","$9"],"default"]
 b:I[37457,["$3","$4","$5","$6","$7","$8","$9"],"default"]
 10:"/_next/static/chunks/11rzuh-_-8fvk.js"
@@ -22,7 +22,7 @@ d:C
 e:X
 f:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","div",null,{"className":"wrap gt-page","children":["$","$L11",null,{}]}],[["$","script","script-0",{"src":"/_next/static/chunks/11rzuh-_-8fvk.js","async":true}]],["$","$L12",null,{"children":["$","$13",null,{"name":"Next.MetadataOutlet","children":"$@14"}]}]]}],"p":"$@15","v":null,"s":"$e"}}]]
 1:[["children",{"s":"register","h":64,"d":{"r":["$","$2","c",{"children":[null,["$","$La",null,{"parallelRouterKey":"children","template":["$","$Lb",null,{}]}]]}],"p":"$@c","v":"$d","s":"$e"},"c":"$Qf"}]]
-0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L17",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L19",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$13",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Đăng ký | Học cùng Tuấn"}],["$","meta","1",{"name":"description","content":"Học cùng Tuấn bằng tiếng Việt: trường học lớp 1–12, câu lạc bộ ngoại ngữ, Calisthenics, Gym, Yoga, Bóng đá, Thiền, Y học cổ truyền, lớp học gia tốc tư duy, kinh doanh, marketing. Miễn phí."}],["$","meta","2",{"name":"application-name","content":"Học cùng Tuấn"}],["$","meta","3",{"name":"robots","content":"noindex"}],["$","link","4",{"rel":"icon","href":"/icons/icon-192.png"}],["$","link","5",{"rel":"apple-touch-icon","href":"/icons/apple-180.png"}],["$","$L1a","6",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@1b","v":null,"s":"$e"}},"a":"$@1c","u":"$@1d","b":"Vgf63sqTGgodhbmFtmtOw"}
+0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[null,["$","$L17",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L19",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$13",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Đăng ký | Học cùng Tuấn"}],["$","meta","1",{"name":"description","content":"Học cùng Tuấn bằng tiếng Việt: trường học lớp 1–12, câu lạc bộ ngoại ngữ, Calisthenics, Gym, Yoga, Bóng đá, Thiền, Y học cổ truyền, lớp học gia tốc tư duy, kinh doanh, marketing. Miễn phí."}],["$","meta","2",{"name":"application-name","content":"Học cùng Tuấn"}],["$","meta","3",{"name":"robots","content":"noindex"}],["$","link","4",{"rel":"icon","href":"/icons/icon-192.png"}],["$","link","5",{"rel":"apple-touch-icon","href":"/icons/apple-180.png"}],["$","$L1a","6",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@1b","v":null,"s":"$e"}},"a":"$@1c","u":"$@1d","b":"aoEiQ0ApMIaNpckeFnSzI"}
 14:null
 1d:true
 e:300
